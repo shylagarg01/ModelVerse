@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-11-27T14:16:42.625Z",
+  "updatedAt": "2026-11-28T13:32:42.163Z",
   "assets": [
     {
       "id": "polyfork:space-mine-3a1654",
@@ -60,23 +60,6 @@
       "polyCount": 1
     },
     {
-      "id": "kenney:space-station-kit",
-      "provider": "kenney",
-      "title": "Space Station Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/space-station-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/space-station-kit/a795b59757-1712749915/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "quaternius:ultimatespacekit",
       "provider": "quaternius",
       "title": "Ultimate Space Kit",
@@ -96,23 +79,6 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzMyODkzODQ5LnBuZw==/315x250%23c/Q6cFIe.png",
       "downloadable": false,
       "author": "Kay Lousberg",
-      "free": true
-    },
-    {
-      "id": "kenney:space-kit",
-      "provider": "kenney",
-      "title": "Space Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/space-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/space-kit/28e67de6d9-1677698968/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
       "free": true
     },
     {
@@ -136,23 +102,6 @@
         "glb"
       ],
       "polyCount": 512
-    },
-    {
-      "id": "kenney:modular-space-kit",
-      "provider": "kenney",
-      "title": "Modular Space Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/modular-space-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/modular-space-kit/0d6aef3da9-1771146082/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "itchio:cluly/space-eaters",
@@ -618,6 +567,56 @@
       ],
       "polyCount": 3052,
       "animated": true
+    },
+    {
+      "id": "opengameart:space-kit",
+      "provider": "opengameart",
+      "title": "Space Kit",
+      "type": "model",
+      "url": "https://opengameart.org/content/space-kit",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Preview_184.png",
+      "downloadable": true,
+      "author": "Kenney (Assets)",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "sketchfab:1a394494f2274d1ca6903c9ea75170ae",
+      "provider": "sketchfab",
+      "title": "Space Cast One",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1a394494f2274d1ca6903c9ea75170ae",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1a394494f2274d1ca6903c9ea75170ae/thumbnails/81d4c51d62bb4ff3a4de5d4b88f9b3fb/640x360.jpeg",
+      "downloadable": false,
+      "author": "The Cable Center",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 6667
+    },
+    {
+      "id": "opengameart:low-spec-airspace-fighter",
+      "provider": "opengameart",
+      "title": "Low-spec Air/Space Fighter",
+      "type": "model",
+      "url": "https://opengameart.org/content/low-spec-airspace-fighter",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/fighter_preview.png",
+      "downloadable": true,
+      "free": true
     }
   ]
 }

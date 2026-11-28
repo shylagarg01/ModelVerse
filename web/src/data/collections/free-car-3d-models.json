@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-11-27T14:15:41.435Z",
+  "updatedAt": "2026-11-28T13:31:46.415Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -646,21 +646,26 @@
       "rigged": true
     },
     {
-      "id": "kenney:car-kit",
-      "provider": "kenney",
-      "title": "Car Kit",
+      "id": "blenderkit:f491d9e7-d1fa-4b7e-adab-c7c3554bc881",
+      "provider": "blenderkit",
+      "title": "Car Scene - Wet Road at Sunset",
       "type": "model",
-      "url": "https://kenney.nl/assets/car-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/car-kit/81f9d77bc7-1775131953/preview-400x.png",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f491d9e7-d1fa-4b7e-adab-c7c3554bc881/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ae49bb7aaa8d426c9a6461a49ded0262/files/thumbnail_10e50030-bd31-4ad8-b71d-bf4fc89e133f.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
-      "author": "Kenney",
+      "author": "Ibrohim Toxirov",
       "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
         "commercialUse": true,
         "attributionRequired": false
       },
-      "free": true
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 2023073
     }
   ]
 }
