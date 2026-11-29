@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-11-28T13:31:46.415Z",
+  "updatedAt": "2026-11-29T13:43:35.384Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -507,16 +507,6 @@
       "polyCount": 13790
     },
     {
-      "id": "opengameart:lowpoly-car",
-      "provider": "opengameart",
-      "title": "lowpoly car",
-      "type": "model",
-      "url": "https://opengameart.org/content/lowpoly-car",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/1_69.png",
-      "downloadable": true,
-      "free": true
-    },
-    {
       "id": "sketchfab:b4f04ee32fce488ea88a1dbf600d4e05",
       "provider": "sketchfab",
       "title": "\"Doryphoros\" (carrying a spear)",
@@ -666,6 +656,22 @@
       ],
       "maxResolution": "4k",
       "polyCount": 2023073
+    },
+    {
+      "id": "cgtrader:cars-pack-41-objects-cars-tyres-trucks-lowpoly",
+      "provider": "cgtrader",
+      "title": "low poly cars vol 01 lowpoly",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/car/concept-car/cars-pack-41-objects-cars-tyres-trucks-lowpoly",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/zo5trzqdnomjkhq27lizpcc687nk/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/00.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "jpg",
+        "obj"
+      ]
     }
   ]
 }
