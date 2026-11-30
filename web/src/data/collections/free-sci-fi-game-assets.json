@@ -14,7 +14,7 @@
       "visualization"
     ]
   },
-  "updatedAt": "2026-11-27T14:16:37.470Z",
+  "updatedAt": "2026-11-30T16:05:45.460Z",
   "assets": [
     {
       "id": "itchio:penusbmic/sci-fi-character-pack-12",
@@ -150,29 +150,6 @@
       "author": "WelenWhite",
       "free": true,
       "animated": true
-    },
-    {
-      "id": "blenderkit:eb8d11d2-5ee1-43c6-8a75-5579fecb8f4e",
-      "provider": "blenderkit",
-      "title": "Sci-Fi-Crates",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/eb8d11d2-5ee1-43c6-8a75-5579fecb8f4e/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c215b23655a24025b4a46adca79225f7/files/thumbnail_6724b26d-99c8-4552-9fbc-588368e21f32.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Remon Gabriel",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "maxResolution": "2k",
-      "polyCount": 3956
     },
     {
       "id": "threedassets:arcology-towers-and-skyways-connector-cases-a476800b",
@@ -631,6 +608,29 @@
       ],
       "maxResolution": "4k",
       "polyCount": 136
+    },
+    {
+      "id": "sketchfab:517ee5643b5e4d05ac3a27e43992f717",
+      "provider": "sketchfab",
+      "title": "Sci-Fi Lighting Pylon",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-517ee5643b5e4d05ac3a27e43992f717",
+      "thumbnailUrl": "https://media.sketchfab.com/models/517ee5643b5e4d05ac3a27e43992f717/thumbnails/b37a905a091e421eb6c124eb41e546c6/103762352c714dfea6d69dac612e700e.jpeg",
+      "downloadable": false,
+      "author": "Noobozkurt",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29988
     }
   ]
 }

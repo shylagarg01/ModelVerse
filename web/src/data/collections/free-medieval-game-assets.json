@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-29T13:43:58.897Z",
+  "updatedAt": "2026-11-30T16:05:18.294Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -625,22 +625,14 @@
       ]
     },
     {
-      "id": "cgtrader:medieval-fantasy-castle-eaf4a5c4-ff3c-4891-9cfa-2f3fea5aa9d7",
-      "provider": "cgtrader",
-      "title": "Medieval Fantasy Castle",
+      "id": "opengameart:medieval-well",
+      "provider": "opengameart",
+      "title": "Medieval Well",
       "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/architectural/other/medieval-fantasy-castle-eaf4a5c4-ff3c-4891-9cfa-2f3fea5aa9d7",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/a2zwm9jbzvne1uy17zswato2yfgh/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/111%20%284%29.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "blend",
-        "obj",
-        "svg",
-        "ply",
-        "fbx",
-        "gltf"
-      ]
+      "url": "https://opengameart.org/content/medieval-well",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/daniel74_well_medium_3a06a64c34f14d71734410bbec55d36ccc28a9c5.jpg",
+      "downloadable": true,
+      "free": true
     }
   ]
 }

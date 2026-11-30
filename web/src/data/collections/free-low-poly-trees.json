@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-26T14:21:09.552Z",
+  "updatedAt": "2026-11-30T16:05:09.673Z",
   "assets": [
     {
       "id": "blenderkit:72fac4cb-901c-4a48-8fc8-84a0baa0bd21",
@@ -361,11 +361,10 @@
       "free": true,
       "formats": [
         "blend",
-        "obj",
-        "stl",
         "fbx",
-        "ply",
-        "dae"
+        "gltf",
+        "obj",
+        "stl"
       ]
     },
     {
