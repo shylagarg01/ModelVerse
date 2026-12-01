@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-11-26T14:20:57.989Z",
+  "updatedAt": "2026-12-01T23:03:34.679Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -408,17 +408,6 @@
       "polyCount": 715
     },
     {
-      "id": "itchio:amipolygon/3d-low-poly-food-pack",
-      "provider": "itchio",
-      "title": "3D Low Poly Food Pack",
-      "type": "model",
-      "url": "https://amipolygon.itch.io/3d-low-poly-food-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4MTYyNDQ0LnBuZw==/315x250%23c/JGv9Pp.png",
-      "downloadable": false,
-      "author": "AmiPolygon",
-      "free": true
-    },
-    {
       "id": "polyhaven:long_life_food",
       "provider": "polyhaven",
       "title": "Long Life Food",
@@ -711,6 +700,16 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzI5NzA0Mzc3LmpwZw==/315x250%23c/DrTit2.jpg",
       "downloadable": false,
       "author": "JJ's Blender Art",
+      "free": true
+    },
+    {
+      "id": "opengameart:food-props",
+      "provider": "opengameart",
+      "title": "Food Props",
+      "type": "model",
+      "url": "https://opengameart.org/content/food-props",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/1.PNG",
+      "downloadable": true,
       "free": true
     }
   ]

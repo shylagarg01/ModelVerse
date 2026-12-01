@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-27T14:16:12.789Z",
+  "updatedAt": "2026-12-01T23:03:48.773Z",
   "assets": [
     {
       "id": "polyhaven:marble_01",
@@ -530,27 +530,6 @@
       "free": true
     },
     {
-      "id": "blenderkit:68992d83-977c-4b60-ae4f-37ecd497b3cb",
-      "provider": "blenderkit",
-      "title": "Marble",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/68992d83-977c-4b60-ae4f-37ecd497b3cb/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5c27b4e415774fec8a76a1cfb639ef9f/files/thumbnail_136c1bd3-f5d4-4121-aa5e-32130d9d1d84.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Steffen",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
-    },
-    {
       "id": "itchio:tempisq/marble-palace-winter-pbr",
       "provider": "itchio",
       "title": "Marble Palace Winter PBR Materials",
@@ -642,6 +621,22 @@
       "url": "https://opengameart.org/content/4k-seamless-white-marble-stone-textures-public-domain",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/WhiteMarble_COLOR.jpg",
       "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtextures:green-marble-gold-encrusted-001",
+      "provider": "threedtextures",
+      "title": "Green Marble Gold Encrusted 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/09/02/green-marble-gold-encrusted-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2002.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
       "free": true
     }
   ]
