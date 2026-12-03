@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-11-26T14:21:29.281Z",
+  "updatedAt": "2026-12-03T04:14:12.904Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -560,17 +560,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "itchio:tempisq/rust-vol1",
-      "provider": "itchio",
-      "title": "Rusted Metal Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/rust-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MjMyLnBuZw==/315x250%23c/DoM14m.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "texturecan:611",
       "provider": "texturecan",
       "title": "Rusty and Oxidized Metal Plate with Rivets",
@@ -666,6 +655,22 @@
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:rusted_metal_paint_01",
+      "provider": "freestylized",
+      "title": "Rusted Metal Paint 01",
+      "type": "material",
+      "url": "https://freestylized.com/material/rusted_metal_paint_01/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2023/08/rusted_metal_paint_01_preview_hex151515_1024.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
         "commercialUse": true,
         "attributionRequired": false
       },
