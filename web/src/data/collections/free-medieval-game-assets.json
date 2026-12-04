@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-01T23:03:50.697Z",
+  "updatedAt": "2026-12-04T05:31:20.234Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -632,20 +632,7 @@
       "url": "https://opengameart.org/content/medieval-well",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/daniel74_well_medium_3a06a64c34f14d71734410bbec55d36ccc28a9c5.jpg",
       "downloadable": true,
-      "author": "Noobozkurt",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29642
+      "free": true
     }
   ]
 }

@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-01T23:03:34.679Z",
+  "updatedAt": "2026-12-04T05:31:06.800Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -347,17 +347,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 7748
-    },
-    {
-      "id": "itchio:gualtierisgg/low-poly-food",
-      "provider": "itchio",
-      "title": "3D Low Poly Food Assets",
-      "type": "model",
-      "url": "https://gualtierisgg.itch.io/low-poly-food",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzQ5MjYwNTEucG5n/315x250%23c/fEAkYP.png",
-      "downloadable": false,
-      "author": "GualtierisGG",
-      "free": true
     },
     {
       "id": "polyhaven:food_ginger_01",
@@ -710,6 +699,17 @@
       "url": "https://opengameart.org/content/food-props",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/1.PNG",
       "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "itchio:avianda/low-poly-food-lite",
+      "provider": "itchio",
+      "title": "Low-Poly Food Pack LITE - Free 3D Food",
+      "type": "model",
+      "url": "https://avianda.itch.io/low-poly-food-lite",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMjEyNzcyLnBuZw==/315x250%23c/c0vtib.png",
+      "downloadable": false,
+      "author": "Avianda",
       "free": true
     }
   ]

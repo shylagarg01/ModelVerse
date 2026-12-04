@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-28T13:32:00.909Z",
+  "updatedAt": "2026-12-04T05:31:09.419Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -618,12 +618,12 @@
       ]
     },
     {
-      "id": "opengameart:furniture-kit",
-      "provider": "opengameart",
+      "id": "kenney:furniture-kit",
+      "provider": "kenney",
       "title": "Furniture Kit",
       "type": "model",
-      "url": "https://opengameart.org/content/furniture-kit",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Sample_56.png",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample-400x.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
