@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-03T04:13:46.170Z",
+  "updatedAt": "2026-12-05T13:42:06.713Z",
   "assets": [
     {
       "id": "polyhaven:aerial_grass_rock",
@@ -676,13 +676,13 @@
       ]
     },
     {
-      "id": "opengameart:grass-1",
-      "provider": "opengameart",
-      "title": "grass",
+      "id": "texturescom:132474",
+      "provider": "texturescom",
+      "title": "Grass",
       "type": "texture",
-      "url": "https://opengameart.org/content/grass-1",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/grass_17.png",
-      "downloadable": true,
+      "url": "https://www.textures.com/download/3d-scanned-grass-atlas-12/132474",
+      "thumbnailUrl": "https://www.textures.com/system/gallery/photos/Nature/114636-Grass/ps132474/132474_thumbnail_small.jpg",
+      "downloadable": false,
       "license": {
         "name": "Textures.com License",
         "url": "https://www.textures.com/about/license",
