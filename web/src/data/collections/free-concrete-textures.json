@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-26T14:20:52.252Z",
+  "updatedAt": "2026-12-06T13:53:43.223Z",
   "assets": [
     {
       "id": "polyhaven:concrete_floor_worn_001",
@@ -594,26 +594,6 @@
       "free": true
     },
     {
-      "id": "blenderkit:e30e5153-a282-4b03-9ea3-130977a8e1f2",
-      "provider": "blenderkit",
-      "title": "Procedural Polished Concrete",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/e30e5153-a282-4b03-9ea3-130977a8e1f2/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/60e1b09c4a0946e3b47a4d4b3855ebc8/files/thumbnail_10d24ebd-4573-4883-89a4-dabc47482d1f.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "AR3Designs Digital Design Services",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ]
-    },
-    {
       "id": "opengameart:hires-concrete-seamless-tiling-textures",
       "provider": "opengameart",
       "title": "HiRes Concrete Seamless Tiling Textures",
@@ -633,6 +613,26 @@
       "downloadable": false,
       "author": "tempisq",
       "free": true
+    },
+    {
+      "id": "blenderkit:00100b6c-4b2e-4479-ad8d-183cd6a2b33e",
+      "provider": "blenderkit",
+      "title": "Procedural Polished Concrete",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/00100b6c-4b2e-4479-ad8d-183cd6a2b33e/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/d28ba068691f456d9295d807f9c73a71/files/thumbnail_2692b855-9b73-405c-9aeb-8e36fded19f3.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Matheus Godoi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
     }
   ]
 }
