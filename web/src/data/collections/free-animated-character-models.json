@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-30T16:04:16.807Z",
+  "updatedAt": "2026-12-07T16:07:20.736Z",
   "assets": [
     {
       "id": "kenney:animated-characters-protagonists",
@@ -413,31 +413,6 @@
       ],
       "polyCount": 8548,
       "animated": true
-    },
-    {
-      "id": "blenderkit:600db9c8-a249-403f-b5d7-f47089011796",
-      "provider": "blenderkit",
-      "title": "Symon - casual male character",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/600db9c8-a249-403f-b5d7-f47089011796/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/8eb3fe9ac1fb40f48e2e335fb9703bc5/files/thumbnail_416d2cfc-4597-452a-b8e5-2ab468b0a9e6.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Alexey Brodsky",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "maxResolution": "2k",
-      "polyCount": 2458,
-      "animated": true,
-      "rigged": true
     }
   ]
 }

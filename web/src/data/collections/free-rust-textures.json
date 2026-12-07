@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-03T04:14:12.904Z",
+  "updatedAt": "2026-12-07T16:08:28.874Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -404,27 +404,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:Rust006",
-      "provider": "ambientcg",
-      "title": "Rust 006",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust006",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust006.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "polyhaven:rusty_metal_04",
       "provider": "polyhaven",
       "title": "Rusty Metal 04",
@@ -674,6 +653,17 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "itchio:jkxt/rust-heron",
+      "provider": "itchio",
+      "title": "Rust Heron",
+      "type": "texture",
+      "url": "https://jkxt.itch.io/rust-heron",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMDYzNzY1LnBuZw==/315x250%23c/Bb2h4A.png",
+      "downloadable": false,
+      "author": "JKXT",
       "free": true
     }
   ]
