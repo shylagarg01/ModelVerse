@@ -3,12 +3,17 @@ import { mkdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import argon2 from "argon2";
-import { Hono } from "hono";
+import { Hono, type Context } from "hono";
 
-const databasePath = resolve(process.env.AUTH_DB_PATH ?? "data/modelverse-auth.sqlite");
-mkdirSync(dirname(databasePath), { recursive: true });
+const rawDatabasePath = process.env.AUTH_DB_PATH?.trim() || "data/modelverse-auth.sqlite";
+const isMemoryDatabase =
+  rawDatabasePath === ":memory:" || rawDatabasePath.startsWith("file::memory:");
+export const authDatabasePath = isMemoryDatabase ? rawDatabasePath : resolve(rawDatabasePath);
+if (!isMemoryDatabase) {
+  mkdirSync(dirname(authDatabasePath), { recursive: true });
+}
 
-export const db = new DatabaseSync(databasePath);
+export const db = new DatabaseSync(authDatabasePath);
 db.exec("PRAGMA busy_timeout = 10000;");
 db.exec(`
   PRAGMA foreign_keys = ON;
@@ -126,9 +131,28 @@ function hashToken(token: string): string {
   return createHash("sha256").update(token).digest("hex");
 }
 
-function cookie(value: string, maxAge: number): string {
-  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+function shouldUseSecureCookie(c?: Context): boolean {
+  if (process.env.NODE_ENV === "production") return true;
+  if (process.env.ASSET_SERVER_PUBLIC_URL?.startsWith("https://")) return true;
+  if (!c) return false;
+  const forwardedProto = c.req.header("x-forwarded-proto")?.split(",")[0]?.trim().toLowerCase();
+  return forwardedProto === "https" || c.req.url.startsWith("https://");
+}
+
+function cookie(value: string, maxAge: number, secureFlag = false): string {
+  const secure = secureFlag ? "; Secure" : "";
   return `${SESSION_COOKIE}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${maxAge}${secure}`;
+}
+
+function escapeLike(value: string): string {
+  return value.replace(/[\\%_]/g, "\\$&");
+}
+
+function tableExists(name: string): boolean {
+  const row = db
+    .prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?")
+    .get(name);
+  return Boolean(row);
 }
 
 function readCookie(header: string | undefined): string | undefined {
@@ -194,13 +218,12 @@ authRouter.post("/register", async (c) => {
       ? input.password
       : "";
 
-  // Accept only User or Seller during public registration.
-  const role = input.role === undefined ? "user" : input.role;
-
-  if (role !== "user" && role !== "seller") {
+  // Public registration always creates a standard 'user' account.
+  // Seller privileges are only granted through admin review.
+  if (input.role !== undefined && input.role !== "user") {
     return c.json({
-      error: "Account type must be either user or seller."
-    }, 400);
+      error: "Direct registration as seller or admin is not allowed. Register as a user and apply for seller access."
+    }, 403);
   }
 
   if (!validEmail(email)) {
@@ -218,11 +241,10 @@ authRouter.post("/register", async (c) => {
 
     const result = db.prepare(`
       INSERT INTO users (email, password_hash, role, created_at)
-      VALUES (?, ?, ?, ?)
+      VALUES (?, ?, 'user', ?)
     `).run(
       email,
       passwordHash,
-      role,
       Math.floor(Date.now() / 1000)
     );
 
@@ -230,13 +252,13 @@ authRouter.post("/register", async (c) => {
 
     const token = issueSession(userId);
 
-    c.header("Set-Cookie", cookie(token, SESSION_LIFETIME_SECONDS));
+    c.header("Set-Cookie", cookie(token, SESSION_LIFETIME_SECONDS, shouldUseSecureCookie(c)));
 
     return c.json({
       user: {
         id: userId,
         email,
-        role
+        role: "user"
       }
     }, 201);
 
@@ -286,7 +308,7 @@ authRouter.post("/login", async (c) => {
     .run(Math.floor(Date.now() / 1000));
 
   const token = issueSession(Number(row.id));
-  c.header("Set-Cookie", cookie(token, SESSION_LIFETIME_SECONDS));
+  c.header("Set-Cookie", cookie(token, SESSION_LIFETIME_SECONDS, shouldUseSecureCookie(c)));
   return c.json({ user: publicUser(row) });
 });
 
@@ -301,7 +323,7 @@ authRouter.post("/logout", (c) => {
   if (token) {
     db.prepare("DELETE FROM sessions WHERE token_hash = ?").run(hashToken(token));
   }
-  c.header("Set-Cookie", cookie("", 0));
+  c.header("Set-Cookie", cookie("", 0, shouldUseSecureCookie(c)));
   return c.json({ ok: true });
 });
 
@@ -342,9 +364,11 @@ authRouter.post("/seller/apply", async (c) => {
     "SELECT id, status FROM seller_applications WHERE user_id = ?"
   ).get(user.id) as { id: number; status: string } | undefined;
 
-  if (existing && existing.status !== "rejected") {
+  // Block only if an application is currently pending.
+  // Rejected users—or former sellers demoted back to 'user' by an admin—may reapply.
+  if (existing && existing.status === "pending") {
     return c.json({
-      error: "You already have a pending or approved application.",
+      error: "You already have a pending seller application.",
       status: existing.status,
     }, 409);
   }
@@ -473,9 +497,37 @@ authRouter.get("/admin/stats", (c) => {
   const totalSellers = (db.prepare("SELECT COUNT(*) AS count FROM users WHERE role = 'seller'").get() as { count: number }).count;
   const totalAdmins = (db.prepare("SELECT COUNT(*) AS count FROM users WHERE role = 'admin'").get() as { count: number }).count;
   const pendingApps = (db.prepare("SELECT COUNT(*) AS count FROM seller_applications WHERE status = 'pending'").get() as { count: number }).count;
-  const totalListings = (db.prepare("SELECT COUNT(*) AS count FROM marketplace_listings").get() as { count: number }).count;
-  const publishedListings = (db.prepare("SELECT COUNT(*) AS count FROM marketplace_listings WHERE status = 'active'").get() as { count: number }).count;
-  const purchasesRow = db.prepare("SELECT COUNT(*) AS count, COALESCE(SUM(amount_cents), 0) AS volume FROM marketplace_purchases").get() as { count: number; volume: number };
+
+  const hasListings = tableExists("marketplace_listings");
+  const hasPurchases = tableExists("marketplace_purchases");
+
+  const totalListings = hasListings
+    ? (db.prepare("SELECT COUNT(*) AS count FROM marketplace_listings WHERE status != 'archived'").get() as { count: number }).count
+    : 0;
+  const publishedListings = hasListings
+    ? (db.prepare("SELECT COUNT(*) AS count FROM marketplace_listings WHERE status = 'active'").get() as { count: number }).count
+    : 0;
+  const purchasesRow = hasPurchases
+    ? (db.prepare("SELECT COUNT(*) AS count, COALESCE(SUM(amount_cents), 0) AS volume FROM marketplace_purchases WHERE status = 'completed'").get() as { count: number; volume: number })
+    : { count: 0, volume: 0 };
+
+  const hasPaymentProviderCol = hasPurchases
+    ? (db.prepare("PRAGMA table_info(marketplace_purchases)").all() as Array<{ name: string }>).some(
+        (c) => c.name === "payment_provider"
+      )
+    : false;
+
+  const razorpayRow = hasPurchases && hasPaymentProviderCol
+    ? (db.prepare("SELECT COUNT(*) AS count, COALESCE(SUM(amount_cents), 0) AS volume FROM marketplace_purchases WHERE status = 'completed' AND payment_provider = 'razorpay'").get() as { count: number; volume: number })
+    : { count: 0, volume: 0 };
+
+  const simulatedRow = hasPurchases && hasPaymentProviderCol
+    ? (db.prepare("SELECT COUNT(*) AS count, COALESCE(SUM(amount_cents), 0) AS volume FROM marketplace_purchases WHERE status = 'completed' AND payment_provider = 'simulated'").get() as { count: number; volume: number })
+    : purchasesRow;
+
+  const freeClaimsRow = hasPurchases && hasPaymentProviderCol
+    ? (db.prepare("SELECT COUNT(*) AS count FROM marketplace_purchases WHERE status = 'completed' AND payment_provider = 'free'").get() as { count: number })
+    : { count: 0 };
 
   return c.json({
     stats: {
@@ -487,6 +539,11 @@ authRouter.get("/admin/stats", (c) => {
       published_listings: publishedListings,
       total_purchases: purchasesRow.count,
       total_volume_cents: purchasesRow.volume,
+      razorpay_purchases: razorpayRow.count,
+      razorpay_revenue_paise: razorpayRow.volume,
+      simulated_purchases: simulatedRow.count,
+      simulated_volume_paise: simulatedRow.volume,
+      free_claims: freeClaimsRow.count,
     }
   });
 });
@@ -499,13 +556,14 @@ authRouter.get("/admin/users", (c) => {
   }
 
   const search = c.req.query("q")?.trim() ?? "";
+  const escapedSearch = `%${escapeLike(search)}%`;
   const users = db.prepare(`
     SELECT id, email, role, created_at
     FROM users
-    WHERE (? = '' OR email LIKE ?)
+    WHERE (? = '' OR email LIKE ? ESCAPE '\\')
     ORDER BY created_at DESC
     LIMIT 200
-  `).all(search, `%${search}%`);
+  `).all(search, escapedSearch);
 
   return c.json({ users });
 });
@@ -538,12 +596,38 @@ authRouter.patch("/admin/users/:id/role", async (c) => {
     return c.json({ error: "Role must be 'user', 'seller', or 'admin'." }, 400);
   }
 
-  const target = db.prepare("SELECT id, email, role FROM users WHERE id = ?").get(targetId) as Record<string, unknown> | undefined;
+  const target = db.prepare("SELECT id, email, role FROM users WHERE id = ?").get(targetId) as { id: number; email: string; role: string } | undefined;
   if (!target) {
     return c.json({ error: "User not found." }, 404);
   }
 
-  db.prepare("UPDATE users SET role = ? WHERE id = ?").run(role, targetId);
+  const now = Math.floor(Date.now() / 1000);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    db.prepare("UPDATE users SET role = ? WHERE id = ?").run(role, targetId);
+
+    // If demoted to standard user, unpublish any active marketplace listings and
+    // reset an 'approved' application to 'rejected' so they can cleanly re-apply if desired.
+    if (role === "user" && target.role !== "user") {
+      if (tableExists("marketplace_listings")) {
+        db.prepare(`
+          UPDATE marketplace_listings
+          SET status = 'draft', updated_at = ?
+          WHERE seller_id = ? AND status = 'active'
+        `).run(now, targetId);
+      }
+      db.prepare(`
+        UPDATE seller_applications
+        SET status = 'rejected', reviewed_at = ?
+        WHERE user_id = ? AND status = 'approved'
+      `).run(now, targetId);
+    }
+
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
 
   return c.json({ success: true, message: `User role updated to ${role}.` });
 });
@@ -627,6 +711,7 @@ authRouter.get("/admin/downloads", (c) => {
   const limit = Math.min(Number(c.req.query("limit") ?? 100), 500);
   const offset = Math.max(Number(c.req.query("offset") ?? 0), 0);
   const q = c.req.query("q")?.trim() ?? "";
+  const escapedQ = `%${escapeLike(q)}%`;
   const provider = c.req.query("provider")?.trim() ?? "";
 
   const downloads = db.prepare(`
@@ -643,19 +728,19 @@ authRouter.get("/admin/downloads", (c) => {
       users.email AS user_email
     FROM asset_downloads
     JOIN users ON users.id = asset_downloads.user_id
-    WHERE (? = '' OR users.email LIKE ? OR asset_downloads.asset_title LIKE ?)
+    WHERE (? = '' OR users.email LIKE ? ESCAPE '\\' OR asset_downloads.asset_title LIKE ? ESCAPE '\\')
       AND (? = '' OR asset_downloads.provider = ?)
     ORDER BY asset_downloads.created_at DESC
     LIMIT ? OFFSET ?
-  `).all(q, `%${q}%`, `%${q}%`, provider, provider, limit, offset);
+  `).all(q, escapedQ, escapedQ, provider, provider, limit, offset);
 
   const total = (db.prepare(`
     SELECT COUNT(*) AS count
     FROM asset_downloads
     JOIN users ON users.id = asset_downloads.user_id
-    WHERE (? = '' OR users.email LIKE ? OR asset_downloads.asset_title LIKE ?)
+    WHERE (? = '' OR users.email LIKE ? ESCAPE '\\' OR asset_downloads.asset_title LIKE ? ESCAPE '\\')
       AND (? = '' OR asset_downloads.provider = ?)
-  `).get(q, `%${q}%`, `%${q}%`, provider, provider) as { count: number }).count;
+  `).get(q, escapedQ, escapedQ, provider, provider) as { count: number }).count;
 
   return c.json({ downloads, total, limit, offset });
 });

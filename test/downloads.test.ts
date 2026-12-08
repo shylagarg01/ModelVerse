@@ -15,20 +15,10 @@
  */
 
 import { randomBytes } from "node:crypto";
-import { DatabaseSync } from "node:sqlite";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 import { createApp } from "../src/api/app.js";
 import { AssetService } from "../src/core/service.js";
 import { bytesHttp, CRATE, fakeProvider } from "./fakes.js";
-
-// Use an in-memory SQLite database for tests (isolated from production data)
-const TEST_DB_PATH = `:memory:_test_${randomBytes(4).toString("hex")}`;
-
-// Override the AUTH_DB_PATH for the test process
-process.env.AUTH_DB_PATH = `data/test-downloads-${randomBytes(4).toString("hex")}.sqlite`;
-
-// We import auth *after* setting AUTH_DB_PATH so the module picks up the env var
-// (dynamic import is used to allow env override before module load)
 
 function makeApp() {
   const http = bytesHttp();
@@ -39,13 +29,12 @@ function makeApp() {
 // Helper: register a user and return the session cookie
 async function registerAndLogin(
   app: ReturnType<typeof makeApp>,
-  email: string,
-  role: "user" | "seller" = "user"
+  email: string
 ) {
   const reg = await app.request("/auth/register", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email, password: "TestPassword123!", role }),
+    body: JSON.stringify({ email, password: "TestPassword123!" }),
   });
   expect(reg.status).toBe(201);
   const cookie = reg.headers.get("set-cookie") ?? "";
@@ -244,7 +233,7 @@ describe("Phase 1 – Download Protection & History", () => {
   describe("admin download endpoint", () => {
     it("normal user receives 403 on /auth/admin/downloads", async () => {
       const email = `dl-normaluser-${randomBytes(3).toString("hex")}@example.com`;
-      const cookie = await registerAndLogin(app, email, "user");
+      const cookie = await registerAndLogin(app, email);
       const res = await app.request("/auth/admin/downloads", {
         headers: { cookie },
       });

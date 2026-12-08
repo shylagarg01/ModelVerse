@@ -77,12 +77,10 @@ describe.skipIf(!built)("built website", () => {
     expect(search).not.toMatch(/<button[^>]*role="switch"/); // switches are native, labelled checkboxes
   });
 
-  it("serves the product screenshot as AVIF and WebP with a PNG fallback", () => {
+  it("serves the product screenshot on the homepage", () => {
     const home = read("index.html");
-    expect(home).toContain('<source type="image/avif" srcset="/img/search-preview.avif"');
-    expect(home).toContain('<source type="image/webp" srcset="/img/search-preview.webp"');
-    expect(home).toMatch(/<img[^>]+src="\/img\/search-preview\.png"[^>]+width="1280"[^>]+height="800"/);
-    for (const ext of ["avif", "webp", "png"]) expect(existsSync(new URL(`img/search-preview.${ext}`, root))).toBe(true);
+    expect(home).toMatch(/<img[^>]+src="\/img\/modelverse-search-showcase\.jpeg"[^>]+width="1280"[^>]+height="800"/);
+    expect(existsSync(new URL("img/modelverse-search-showcase.jpeg", root))).toBe(true);
   });
 
   it("keeps the API playground out of crawls and renders the full reference statically", () => {

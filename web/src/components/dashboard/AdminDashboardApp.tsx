@@ -34,6 +34,11 @@ interface PlatformStats {
   published_listings: number;
   total_purchases: number;
   total_volume_cents: number;
+  razorpay_purchases?: number;
+  razorpay_revenue_paise?: number;
+  simulated_purchases?: number;
+  simulated_volume_paise?: number;
+  free_claims?: number;
 }
 
 interface SellerApplication {
@@ -57,14 +62,17 @@ interface AdminListing {
   price_cents: number;
   thumbnail_url: string | null;
   asset_url: string;
-  status: "active" | "draft";
+  status: "active" | "draft" | "archived";
   created_at: number;
 }
 
 interface AdminPurchase {
   id: number;
   amount_cents: number;
+  currency?: string;
   status: string;
+  payment_provider?: "simulated" | "razorpay" | "free";
+  payment_id?: string | null;
   created_at: number;
   listing_id: number;
   listing_title: string;
@@ -255,9 +263,26 @@ export default function AdminDashboardApp() {
     }
   }
 
+  async function loadAdminUsers(query = userSearch) {
+    try {
+      const params = new URLSearchParams();
+      if (query.trim()) params.set("q", query.trim());
+      const qs = params.toString() ? `?${params.toString()}` : "";
+      const res = await fetch(`/auth/admin/users${qs}`, { credentials: "include" });
+      if (res.ok) {
+        const u = await res.json();
+        setUsers(u.users ?? []);
+      }
+    } catch (err) {
+      console.error("Error searching users:", err);
+    }
+  }
+
   // Toggle Listing Status
-  async function handleToggleListingStatus(listingId: number, currentStatus: "active" | "draft") {
+  async function handleToggleListingStatus(listingId: number, currentStatus: "active" | "draft" | "archived") {
+    if (currentStatus === "archived") return;
     const nextStatus = currentStatus === "active" ? "draft" : "active";
+    setActionMessage(null);
     try {
       const res = await fetch(`/marketplace-api/admin/listings/${listingId}/status`, {
         method: "PATCH",
@@ -265,32 +290,46 @@ export default function AdminDashboardApp() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ status: nextStatus }),
       });
+      const data = await res.json().catch(() => ({}));
 
-      if (res.ok) {
-        setListings((prev) =>
-          prev.map((l) => (l.id === listingId ? { ...l, status: nextStatus } : l))
-        );
+      if (!res.ok) {
+        setActionMessage({ text: data.error || "Error updating listing status.", error: true });
+        return;
       }
+
+      setActionMessage({ text: `Listing status updated to ${nextStatus}.`, error: false });
+      await refreshAllData();
     } catch {
-      alert("Error updating listing status.");
+      setActionMessage({ text: "Error updating listing status.", error: true });
     }
   }
 
-  // Delete Listing
+  // Delete (or archive if purchased) Listing
   async function handleDeleteListing(listingId: number, title: string) {
-    if (!confirm(`Delete listing "${title}" from the platform?`)) return;
+    if (!confirm(`Delete or archive listing "${title}" from the platform?`)) return;
+    setActionMessage(null);
 
     try {
       const res = await fetch(`/marketplace-api/admin/listings/${listingId}`, {
         method: "DELETE",
         credentials: "include",
       });
+      const data = await res.json().catch(() => ({}));
 
-      if (res.ok) {
-        setListings((prev) => prev.filter((l) => l.id !== listingId));
+      if (!res.ok) {
+        setActionMessage({ text: data.error || "Error deleting listing.", error: true });
+        return;
       }
+
+      setActionMessage({
+        text: data.archived
+          ? `Listing "${title}" archived (existing purchases preserved).`
+          : `Listing "${title}" deleted.`,
+        error: false,
+      });
+      await refreshAllData();
     } catch {
-      alert("Error deleting listing.");
+      setActionMessage({ text: "Error deleting listing.", error: true });
     }
   }
 
@@ -428,13 +467,15 @@ export default function AdminDashboardApp() {
 
           <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
             <div className="flex items-center justify-between text-muted-foreground">
-              <span className="text-xs font-semibold uppercase tracking-wider">Simulated Volume</span>
+              <span className="text-xs font-semibold uppercase tracking-wider">Razorpay Revenue</span>
               <DollarSign size={18} className="text-primary" />
             </div>
             <p className="mt-2 text-2xl font-black text-primary">
-              {money(stats.total_volume_cents)}
+              {money(stats.razorpay_revenue_paise ?? 0)}
             </p>
-            <p className="mt-1 text-xs text-muted-foreground">{stats.total_purchases} total orders</p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              {stats.razorpay_purchases ?? 0} verified orders · Demo: {money(stats.simulated_volume_paise ?? 0)}
+            </p>
           </div>
         </div>
       )}
@@ -621,15 +662,27 @@ export default function AdminDashboardApp() {
           <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
             <h2 className="text-base font-bold text-foreground">Registered User Directory</h2>
 
-            <div className="relative max-w-xs">
-              <Search size={14} className="absolute left-3 top-3 text-muted-foreground" />
-              <input
-                type="text"
-                placeholder="Search by email..."
-                value={userSearch}
-                onChange={(e) => setUserSearch(e.target.value)}
-                className="w-full rounded-xl border border-border bg-background py-2 pl-9 pr-3 text-xs text-foreground outline-none focus:border-primary"
-              />
+            <div className="flex items-center gap-2">
+              <div className="relative max-w-xs">
+                <Search size={14} className="absolute left-3 top-3 text-muted-foreground" />
+                <input
+                  type="text"
+                  placeholder="Search by email..."
+                  value={userSearch}
+                  onChange={(e) => setUserSearch(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") void loadAdminUsers(userSearch);
+                  }}
+                  className="w-full rounded-xl border border-border bg-background py-2 pl-9 pr-3 text-xs text-foreground outline-none focus:border-primary"
+                />
+              </div>
+              <button
+                type="button"
+                onClick={() => void loadAdminUsers(userSearch)}
+                className="rounded-xl border border-border bg-card px-3 py-2 text-xs font-semibold text-foreground hover:bg-accent transition"
+              >
+                Search
+              </button>
             </div>
           </div>
 
@@ -749,22 +802,26 @@ export default function AdminDashboardApp() {
                         </span>
                       </td>
                       <td className="p-3.5 text-right">
-                        <div className="flex items-center justify-end gap-1.5">
-                          <button
-                            onClick={() => handleToggleListingStatus(item.id, item.status)}
-                            className="rounded-lg border border-border px-2.5 py-1 text-xs font-semibold hover:bg-accent transition"
-                            title={item.status === "active" ? "Unpublish" : "Publish"}
-                          >
-                            {item.status === "active" ? "Unpublish" : "Publish"}
-                          </button>
-                          <button
-                            onClick={() => handleDeleteListing(item.id, item.title)}
-                            className="rounded-lg border border-destructive/20 p-1 text-destructive hover:bg-destructive/10 transition"
-                            title="Delete Listing"
-                          >
-                            <Trash2 size={14} />
-                          </button>
-                        </div>
+                        {item.status !== "archived" ? (
+                          <div className="flex items-center justify-end gap-1.5">
+                            <button
+                              onClick={() => handleToggleListingStatus(item.id, item.status)}
+                              className="rounded-lg border border-border px-2.5 py-1 text-xs font-semibold hover:bg-accent transition"
+                              title={item.status === "active" ? "Unpublish" : "Publish"}
+                            >
+                              {item.status === "active" ? "Unpublish" : "Publish"}
+                            </button>
+                            <button
+                              onClick={() => handleDeleteListing(item.id, item.title)}
+                              className="rounded-lg border border-destructive/20 p-1 text-destructive hover:bg-destructive/10 transition"
+                              title="Delete Listing"
+                            >
+                              <Trash2 size={14} />
+                            </button>
+                          </div>
+                        ) : (
+                          <span className="text-[11px] italic text-muted-foreground">Archived (Purchased)</span>
+                        )}
                       </td>
                     </tr>
                   ))}
@@ -798,6 +855,7 @@ export default function AdminDashboardApp() {
                     <th className="p-3.5">Buyer</th>
                     <th className="p-3.5">Seller</th>
                     <th className="p-3.5">Amount</th>
+                    <th className="p-3.5">Provider</th>
                     <th className="p-3.5">Status</th>
                     <th className="p-3.5">Date</th>
                   </tr>
@@ -811,7 +869,18 @@ export default function AdminDashboardApp() {
                       <td className="p-3.5 text-muted-foreground">{p.seller_email}</td>
                       <td className="p-3.5 font-bold text-primary">{money(p.amount_cents)}</td>
                       <td className="p-3.5">
-                        <span className="rounded-md bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">
+                        <span className="rounded-md bg-muted px-2 py-0.5 text-[10px] font-bold uppercase text-foreground">
+                          {p.payment_provider ?? "simulated"}
+                        </span>
+                      </td>
+                      <td className="p-3.5">
+                        <span
+                          className={`rounded-md px-2 py-0.5 text-[10px] font-bold ${
+                            p.status === "completed"
+                              ? "bg-primary/10 text-primary"
+                              : "bg-destructive/10 text-destructive"
+                          }`}
+                        >
                           {p.status.toUpperCase()}
                         </span>
                       </td>

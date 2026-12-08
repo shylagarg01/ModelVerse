@@ -28,12 +28,15 @@ interface UserProfile {
 interface Purchase {
   purchase_id: number;
   amount_cents: number;
+  currency?: string;
   status: string;
+  payment_provider?: "simulated" | "razorpay" | "free";
   created_at: number;
   listing_id: number;
   title: string;
   thumbnail_url: string | null;
-  asset_url: string;
+  download_url: string | null;
+  download_count?: number;
   seller_email: string;
 }
 
@@ -102,6 +105,10 @@ export default function UserDashboardApp() {
   const [appDescription, setAppDescription] = useState("");
   const [submittingApp, setSubmittingApp] = useState(false);
   const [appMessage, setAppMessage] = useState<{ text: string; error?: boolean } | null>(null);
+
+  // Protected marketplace purchase download state
+  const [downloadingPurchaseId, setDownloadingPurchaseId] = useState<number | null>(null);
+  const [purchaseDownloadError, setPurchaseDownloadError] = useState<string | null>(null);
 
   async function checkAuthAndLoadData() {
     setLoading(true);
@@ -222,6 +229,65 @@ export default function UserDashboardApp() {
     }
   }
 
+  function extractDownloadFilename(headerValue: string | null, fallbackTitle: string): string {
+    if (headerValue) {
+      const match = /filename="?([^";\r\n]+)"?/i.exec(headerValue);
+      if (match?.[1]) return match[1].trim();
+    }
+    const cleanTitle = fallbackTitle
+      .trim()
+      .replace(/[^\w.-]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+    return cleanTitle || `purchase-asset`;
+  }
+
+  async function handleDownloadPurchase(purchase: Purchase) {
+    if (purchase.status !== "completed" || !purchase.download_url) return;
+    setDownloadingPurchaseId(purchase.purchase_id);
+    setPurchaseDownloadError(null);
+
+    try {
+      const res = await fetch(purchase.download_url, {
+        method: "GET",
+        credentials: "include",
+      });
+
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        setPurchaseDownloadError(
+          (data as { error?: string }).error || `Download failed (HTTP ${res.status}).`
+        );
+        return;
+      }
+
+      const blob = await res.blob();
+      const filename = extractDownloadFilename(
+        res.headers.get("content-disposition"),
+        purchase.title
+      );
+      const objectUrl = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = objectUrl;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(objectUrl);
+
+      setPurchases((prev) =>
+        prev.map((item) =>
+          item.purchase_id === purchase.purchase_id
+            ? { ...item, download_count: (item.download_count ?? 0) + 1 }
+            : item
+        )
+      );
+    } catch {
+      setPurchaseDownloadError("Connection error while downloading your purchased asset.");
+    } finally {
+      setDownloadingPurchaseId(null);
+    }
+  }
+
   if (loading) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
@@ -235,7 +301,13 @@ export default function UserDashboardApp() {
 
   if (!user) return null;
 
-  const totalSpent = purchases.reduce((acc, p) => acc + p.amount_cents, 0);
+  const completedPurchases = purchases.filter((p) => p.status === "completed");
+  const razorpaySpent = completedPurchases
+    .filter((p) => p.payment_provider === "razorpay")
+    .reduce((acc, p) => acc + p.amount_cents, 0);
+  const simulatedSpent = completedPurchases
+    .filter((p) => (p.payment_provider ?? "simulated") === "simulated")
+    .reduce((acc, p) => acc + p.amount_cents, 0);
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
@@ -313,11 +385,13 @@ export default function UserDashboardApp() {
 
         <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
           <div className="flex items-center justify-between text-muted-foreground">
-            <span className="text-xs font-semibold uppercase tracking-wider">Simulated Spend</span>
+            <span className="text-xs font-semibold uppercase tracking-wider">Verified Spend</span>
             <ShoppingBag size={18} className="text-primary" />
           </div>
-          <p className="mt-2 text-2xl font-black text-primary">{money(totalSpent)}</p>
-          <p className="mt-1 text-xs text-muted-foreground">Recorded in demo checkout</p>
+          <p className="mt-2 text-2xl font-black text-primary">{money(razorpaySpent)}</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            Razorpay INR · Simulated demo: {money(simulatedSpent)}
+          </p>
         </div>
 
         <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
@@ -522,7 +596,7 @@ export default function UserDashboardApp() {
             <div>
               <h2 className="text-lg font-bold text-foreground">Your Purchased 3D Assets</h2>
               <p className="text-xs text-muted-foreground">
-                Assets acquired via the ModelVerse simulated marketplace. Instant access guaranteed.
+                Assets acquired via the ModelVerse marketplace. Protected downloads verify ownership before delivery.
               </p>
             </div>
             <a
@@ -533,6 +607,25 @@ export default function UserDashboardApp() {
               <span>Browse Marketplace</span>
             </a>
           </div>
+
+          {purchaseDownloadError && (
+            <div
+              role="alert"
+              className="flex items-center justify-between gap-3 rounded-xl border border-destructive/30 bg-destructive/10 p-3.5 text-xs text-destructive"
+            >
+              <div className="flex items-center gap-2">
+                <AlertCircle size={16} className="shrink-0" />
+                <span>{purchaseDownloadError}</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setPurchaseDownloadError(null)}
+                className="font-bold hover:underline shrink-0"
+              >
+                Dismiss
+              </button>
+            </div>
+          )}
 
           {purchases.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-border bg-card p-12 text-center">
@@ -569,8 +662,18 @@ export default function UserDashboardApp() {
                           <Box size={28} className="text-primary/60" />
                         </div>
                       )}
-                      <span className="absolute right-2.5 top-2.5 rounded-md bg-background/90 px-2 py-0.5 text-[10px] font-bold text-primary backdrop-blur-sm">
-                        Purchased
+                      <span
+                        className={`absolute right-2.5 top-2.5 rounded-md bg-background/90 px-2 py-0.5 text-[10px] font-bold backdrop-blur-sm ${
+                          p.status === "completed" ? "text-primary" : "text-destructive"
+                        }`}
+                      >
+                        {p.status === "completed"
+                          ? p.payment_provider === "free"
+                            ? "Free Claim"
+                            : p.payment_provider === "razorpay"
+                              ? "Paid"
+                              : "Demo"
+                          : p.status.toUpperCase()}
                       </span>
                     </div>
 
@@ -587,15 +690,23 @@ export default function UserDashboardApp() {
 
                   <div className="mt-4 flex items-center justify-between border-t border-border/60 pt-3">
                     <span className="font-bold text-primary">{money(p.amount_cents)}</span>
-                    <a
-                      href={p.asset_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 rounded-lg bg-primary/10 border border-primary/20 px-3 py-1.5 text-xs font-bold text-primary hover:bg-primary/20 transition"
-                    >
-                      <span>Access Asset</span>
-                      <ExternalLink size={12} />
-                    </a>
+                    {p.status === "completed" && p.download_url ? (
+                      <button
+                        type="button"
+                        onClick={() => void handleDownloadPurchase(p)}
+                        disabled={downloadingPurchaseId === p.purchase_id}
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-primary/10 border border-primary/20 px-3 py-1.5 text-xs font-bold text-primary hover:bg-primary/20 transition disabled:opacity-60"
+                      >
+                        <Download size={12} />
+                        <span>
+                          {downloadingPurchaseId === p.purchase_id ? "Downloading..." : "Download Asset"}
+                        </span>
+                      </button>
+                    ) : (
+                      <span className="rounded-lg border border-destructive/20 bg-destructive/10 px-2.5 py-1 text-[11px] font-semibold text-destructive">
+                        {p.status === "refunded" ? "Refunded" : "Unavailable"}
+                      </span>
+                    )}
                   </div>
                 </div>
               ))}
@@ -638,7 +749,7 @@ export default function UserDashboardApp() {
             <div className="flex items-center justify-center rounded-2xl border border-border bg-card p-12">
               <div className="flex flex-col items-center gap-3">
                 <div className="size-8 animate-spin rounded-full border-3 border-primary border-t-transparent"></div>
-                <p className="text-sm text-muted-foreground">Loading download historyâ€¦</p>
+                <p className="text-sm text-muted-foreground">Loading download history…</p>
               </div>
             </div>
           )}
@@ -701,8 +812,8 @@ export default function UserDashboardApp() {
                         </span>
                         <span className="block font-mono text-[10px] text-muted-foreground">{d.asset_id}</span>
                       </td>
-                      <td className="p-3.5 text-muted-foreground capitalize">{d.provider ?? "â€”"}</td>
-                      <td className="p-3.5 text-muted-foreground capitalize">{d.asset_type ?? "â€”"}</td>
+                      <td className="p-3.5 text-muted-foreground capitalize">{d.provider ?? "—"}</td>
+                      <td className="p-3.5 text-muted-foreground capitalize">{d.asset_type ?? "—"}</td>
                       <td className="p-3.5 text-muted-foreground font-mono">{d.format ?? "auto"}</td>
                       <td className="p-3.5 text-muted-foreground font-mono">{d.resolution ?? "auto"}</td>
                       <td className="p-3.5">
@@ -783,6 +894,11 @@ export default function UserDashboardApp() {
                 {application?.status === "rejected" && (
                   <div className="mt-3 rounded-xl border border-destructive/30 bg-destructive/10 p-3 text-xs text-destructive">
                     Your previous application was not accepted. You may review your information and re-apply below.
+                  </div>
+                )}
+                {application?.status === "approved" && user.role === "user" && (
+                  <div className="mt-3 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-xs text-amber-700 dark:text-amber-300">
+                    Your account role was updated to standard user by an administrator. You may submit a new seller application below.
                   </div>
                 )}
               </div>

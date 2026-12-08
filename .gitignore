@@ -158,4 +158,7 @@ collection-ideas.json
 review-input.json
 review.json
 
-data/modelverse-auth.sqlite
+# Local SQLite databases and backups
+data/*.sqlite
+data/*.sqlite-*
+data/*.db

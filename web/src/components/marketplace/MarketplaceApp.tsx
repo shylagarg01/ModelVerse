@@ -12,10 +12,84 @@ import {
   Tag,
   User,
   CheckCircle2,
+  Sun,
+  Users,
+  Mountain,
+  Shapes,
+  AlertCircle,
 } from "lucide-react";
+
+interface RazorpayCheckoutInstance {
+  open(): void;
+  on(event: string, handler: (response: Record<string, unknown>) => void): void;
+}
+
+interface RazorpayCheckoutOptions {
+  key: string;
+  amount: number;
+  currency: string;
+  name: string;
+  description: string;
+  order_id: string;
+  prefill?: { email?: string };
+  theme?: { color?: string };
+  handler: (response: {
+    razorpay_order_id: string;
+    razorpay_payment_id: string;
+    razorpay_signature: string;
+  }) => void | Promise<void>;
+  modal?: { ondismiss?: () => void };
+}
+
+declare global {
+  interface Window {
+    Razorpay?: new (options: RazorpayCheckoutOptions) => RazorpayCheckoutInstance;
+  }
+}
+
+let razorpayScriptPromise: Promise<void> | null = null;
+
+function loadRazorpayCheckout(): Promise<void> {
+  if (typeof window === "undefined") {
+    return Promise.reject(new Error("Browser environment required"));
+  }
+  if (window.Razorpay) {
+    return Promise.resolve();
+  }
+  if (razorpayScriptPromise) {
+    return razorpayScriptPromise;
+  }
+
+  razorpayScriptPromise = new Promise((resolve, reject) => {
+    const existing = document.querySelector<HTMLScriptElement>(
+      'script[src="https://checkout.razorpay.com/v1/checkout.js"]'
+    );
+    if (existing) {
+      existing.addEventListener("load", () => resolve(), { once: true });
+      existing.addEventListener("error", () => {
+        razorpayScriptPromise = null;
+        reject(new Error("Failed to load Razorpay Checkout script."));
+      }, { once: true });
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "https://checkout.razorpay.com/v1/checkout.js";
+    script.async = true;
+    script.onload = () => resolve();
+    script.onerror = () => {
+      razorpayScriptPromise = null;
+      reject(new Error("Could not load Razorpay Checkout. Check your network or CSP settings."));
+    };
+    document.head.appendChild(script);
+  });
+
+  return razorpayScriptPromise;
+}
 
 interface Listing {
   id: number;
+  seller_id?: number;
   title: string;
   description: string;
   category: string;
@@ -37,6 +111,10 @@ const CATEGORIES = [
   { name: "Textures", icon: Image },
   { name: "Materials", icon: Sparkles },
   { name: "Asset Packs", icon: Package },
+  { name: "HDRIs", icon: Sun },
+  { name: "Characters", icon: Users },
+  { name: "Environments", icon: Mountain },
+  { name: "Props", icon: Shapes },
 ];
 
 const money = (paise: number) =>
@@ -56,7 +134,13 @@ export default function MarketplaceApp() {
   const [currentUser, setCurrentUser] = useState<CurrentUser | null>(null);
   const [purchasedListingIds, setPurchasedListingIds] = useState<Set<number>>(new Set());
   const [checkingOutId, setCheckingOutId] = useState<number | null>(null);
-  const [checkoutSuccess, setCheckoutSuccess] = useState<{ title: string; price_cents: number } | null>(null);
+  const [verifyingPayment, setVerifyingPayment] = useState(false);
+  const [checkoutError, setCheckoutError] = useState<{ listing: Listing; message: string } | null>(null);
+  const [checkoutSuccess, setCheckoutSuccess] = useState<{
+    title: string;
+    price_cents: number;
+    mode: "razorpay" | "free";
+  } | null>(null);
 
   async function loadUserAndPurchases() {
     try {
@@ -69,7 +153,11 @@ export default function MarketplaceApp() {
             const pRes = await fetch("/marketplace-api/my-purchases", { credentials: "include" });
             if (pRes.ok) {
               const pData = await pRes.json();
-              const ids = new Set<number>((pData.purchases ?? []).map((p: { listing_id: number }) => p.listing_id));
+              const ids = new Set<number>(
+                (pData.purchases ?? [])
+                  .filter((p: { status?: string }) => p.status === "completed")
+                  .map((p: { listing_id: number }) => p.listing_id)
+              );
               setPurchasedListingIds(ids);
             }
           } catch {
@@ -132,32 +220,191 @@ export default function MarketplaceApp() {
       return;
     }
 
-    if (currentUser.email === listing.seller_email) {
-      alert("You cannot purchase your own asset listing.");
+    if (checkingOutId !== null || verifyingPayment) {
       return;
     }
 
-    setCheckingOutId(listing.id);
-    try {
-      const res = await fetch(`/marketplace-api/checkout/${listing.id}`, {
-        method: "POST",
-        credentials: "include",
-      });
+    const ownsListing =
+      listing.seller_id !== undefined
+        ? currentUser.id === listing.seller_id
+        : currentUser.email === listing.seller_email;
 
-      const data = await res.json();
-      if (!res.ok) {
-        alert(data.error || "Checkout failed");
+    if (ownsListing) {
+      setCheckoutError({ listing, message: "You cannot purchase your own asset listing." });
+      return;
+    }
+
+    setCheckoutError(null);
+    setCheckingOutId(listing.id);
+
+    // Free assets (0 INR) use the free-claim endpoint instead of Razorpay.
+    if (listing.price_cents === 0) {
+      try {
+        const res = await fetch(`/marketplace-api/listings/${listing.id}/claim`, {
+          method: "POST",
+          credentials: "include",
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          setCheckoutError({ listing, message: data.error || "Unable to claim free asset." });
+          return;
+        }
+        setPurchasedListingIds((prev) => new Set([...prev, listing.id]));
+        setCheckoutSuccess({ title: listing.title, price_cents: 0, mode: "free" });
+        setTimeout(() => {
+          window.location.href = "/dashboard?tab=purchases";
+        }, 1500);
+      } catch {
+        setCheckoutError({ listing, message: "Connection error while claiming free asset." });
+      } finally {
+        setCheckingOutId(null);
+      }
+      return;
+    }
+
+    const idempotencyKey =
+      typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
+        ? crypto.randomUUID()
+        : `mv-${listing.id}-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+
+    try {
+      const [orderRes] = await Promise.all([
+        fetch("/marketplace-api/orders", {
+          method: "POST",
+          credentials: "include",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            listing_id: listing.id,
+            idempotency_key: idempotencyKey,
+          }),
+        }),
+        loadRazorpayCheckout(),
+      ]);
+
+      const orderData = await orderRes.json().catch(() => ({}));
+      if (!orderRes.ok) {
+        setCheckoutError({
+          listing,
+          message: orderData.error || "Unable to initialize Razorpay order.",
+        });
+        setCheckingOutId(null);
         return;
       }
 
-      setPurchasedListingIds((prev) => new Set([...prev, listing.id]));
-      setCheckoutSuccess({
-        title: listing.title,
-        price_cents: listing.price_cents,
+      if (!window.Razorpay) {
+        setCheckoutError({
+          listing,
+          message: "Razorpay Checkout failed to initialize in your browser.",
+        });
+        setCheckingOutId(null);
+        return;
+      }
+
+      const rzp = new window.Razorpay({
+        key: orderData.key_id,
+        amount: orderData.amount_paise,
+        currency: orderData.currency,
+        name: "ModelVerse",
+        description: listing.title,
+        order_id: orderData.razorpay_order_id,
+        prefill: orderData.prefill,
+        theme: { color: "#547A24" },
+        handler: async (paymentResponse) => {
+          setVerifyingPayment(true);
+          setCheckoutError(null);
+          try {
+            const verifyRes = await fetch("/marketplace-api/payments/verify", {
+              method: "POST",
+              credentials: "include",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                razorpay_order_id: paymentResponse.razorpay_order_id,
+                razorpay_payment_id: paymentResponse.razorpay_payment_id,
+                razorpay_signature: paymentResponse.razorpay_signature,
+              }),
+            });
+
+            const verifyData = await verifyRes.json().catch(() => ({}));
+            if (!verifyRes.ok || !verifyData.success) {
+              setCheckoutError({
+                listing,
+                message:
+                  verifyData.error ||
+                  "Payment could not be verified on the server. Please contact support or retry.",
+              });
+              return;
+            }
+
+            setPurchasedListingIds((prev) => new Set([...prev, listing.id]));
+            setCheckoutSuccess({
+              title: listing.title,
+              price_cents: listing.price_cents,
+              mode: "razorpay",
+            });
+            setTimeout(() => {
+              window.location.href = "/dashboard?tab=purchases";
+            }, 1500);
+          } catch {
+            setCheckoutError({
+              listing,
+              message: "Network error while verifying payment. Please check your dashboard before retrying.",
+            });
+          } finally {
+            setVerifyingPayment(false);
+            setCheckingOutId(null);
+          }
+        },
+        modal: {
+          ondismiss: () => {
+            setCheckingOutId(null);
+          },
+        },
       });
-    } catch {
-      alert("Connection error during checkout.");
-    } finally {
+
+      rzp.on("payment.failed", async (failEvent) => {
+        const errInfo =
+          failEvent.error && typeof failEvent.error === "object"
+            ? (failEvent.error as Record<string, unknown>)
+            : {};
+        const reason =
+          typeof errInfo.description === "string"
+            ? errInfo.description
+            : "Payment was declined or cancelled.";
+        const code = typeof errInfo.code === "string" ? errInfo.code : undefined;
+        const meta =
+          errInfo.metadata && typeof errInfo.metadata === "object"
+            ? (errInfo.metadata as Record<string, unknown>)
+            : {};
+        const failedOrderId =
+          typeof meta.order_id === "string" ? meta.order_id : orderData.razorpay_order_id;
+        const failedPaymentId =
+          typeof meta.payment_id === "string" ? meta.payment_id : undefined;
+
+        void fetch("/marketplace-api/payments/failure", {
+          method: "POST",
+          credentials: "include",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            razorpay_order_id: failedOrderId,
+            razorpay_payment_id: failedPaymentId,
+            reason,
+            code,
+          }),
+        }).catch(() => undefined);
+
+        setCheckoutError({
+          listing,
+          message: `Payment failed: ${reason}. You can retry safely.`,
+        });
+        setCheckingOutId(null);
+      });
+
+      rzp.open();
+    } catch (err) {
+      setCheckoutError({
+        listing,
+        message: err instanceof Error ? err.message : "Connection error during checkout.",
+      });
       setCheckingOutId(null);
     }
   }
@@ -276,6 +523,38 @@ export default function MarketplaceApp() {
           </span>
         </div>
 
+        {/* Checkout Error State */}
+        {checkoutError && (
+          <div
+            role="alert"
+            className="mb-6 flex flex-col justify-between gap-3 rounded-2xl border border-destructive/30 bg-destructive/10 p-4 text-xs text-destructive sm:flex-row sm:items-center"
+          >
+            <div className="flex items-start gap-2.5">
+              <AlertCircle size={16} className="mt-0.5 shrink-0" />
+              <div>
+                <p className="font-bold">Checkout could not be completed for {checkoutError.listing.title}</p>
+                <p className="mt-0.5 opacity-90">{checkoutError.message}</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={() => void handleCheckout(checkoutError.listing)}
+                className="rounded-lg bg-destructive px-3 py-1.5 font-bold text-white hover:opacity-90 transition"
+              >
+                Retry Payment
+              </button>
+              <button
+                type="button"
+                onClick={() => setCheckoutError(null)}
+                className="rounded-lg border border-destructive/30 px-3 py-1.5 font-semibold hover:bg-destructive/10 transition"
+              >
+                Dismiss
+              </button>
+            </div>
+          </div>
+        )}
+
         {/* Error State */}
         {error && (
           <div className="rounded-2xl border border-destructive/30 bg-destructive/10 p-5 text-sm text-destructive shadow-xs">
@@ -313,7 +592,11 @@ export default function MarketplaceApp() {
         {!loading && !error && listings.length > 0 && (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {listings.map((listing) => {
-              const isOwner = currentUser?.email === listing.seller_email;
+              const isOwner =
+                currentUser !== null &&
+                (listing.seller_id !== undefined
+                  ? currentUser.id === listing.seller_id
+                  : currentUser.email === listing.seller_email);
               const isPurchased = purchasedListingIds.has(listing.id);
 
               return (
@@ -374,7 +657,7 @@ export default function MarketplaceApp() {
                         <span className="truncate">{listing.seller_email}</span>
                       </span>
                       <span className="font-mono text-[10px]">
-                        {new Date(listing.created_at).toLocaleDateString()}
+                        {new Date(listing.created_at * 1000).toLocaleDateString()}
                       </span>
                     </div>
 
@@ -382,7 +665,7 @@ export default function MarketplaceApp() {
                     <div className="mt-3.5 border-t border-border/40 pt-3">
                       {isPurchased ? (
                         <a
-                          href="/dashboard"
+                          href="/dashboard?tab=purchases"
                           className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-primary/15 py-2 text-xs font-bold text-primary transition hover:bg-primary/20"
                         >
                           <CheckCircle2 size={14} />
@@ -398,11 +681,19 @@ export default function MarketplaceApp() {
                       ) : (
                         <button
                           onClick={() => handleCheckout(listing)}
-                          disabled={checkingOutId === listing.id}
+                          disabled={checkingOutId !== null || verifyingPayment}
                           className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-primary py-2 text-xs font-bold text-primary-foreground shadow-xs transition hover:opacity-95 disabled:opacity-50"
                         >
                           <ShoppingBag size={14} />
-                          <span>{checkingOutId === listing.id ? "Processing..." : "Buy Asset (Demo)"}</span>
+                          <span>
+                            {checkingOutId === listing.id
+                              ? verifyingPayment
+                                ? "Verifying payment..."
+                                : "Opening checkout..."
+                              : listing.price_cents === 0
+                                ? "Claim Free Asset"
+                                : "Buy with Razorpay"}
+                          </span>
                         </button>
                       )}
                     </div>
@@ -495,31 +786,40 @@ export default function MarketplaceApp() {
         </div>
       </section>
 
-      {/* Simulated Checkout Success Modal */}
+      {/* Verified Checkout Success Modal */}
       {checkoutSuccess && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm">
           <div className="w-full max-w-md rounded-3xl border border-primary/30 bg-card p-6 shadow-2xl text-center">
             <div className="mx-auto mb-3 flex size-14 items-center justify-center rounded-2xl bg-primary/15 text-primary">
-              <Sparkles size={28} />
+              <CheckCircle2 size={28} />
             </div>
             <h3 className="text-xl font-bold text-foreground">
-              Simulated Purchase Recorded!
+              {checkoutSuccess.mode === "free" ? "Free Asset Claimed!" : "Payment Verified & Unlocked!"}
             </h3>
             <p className="mt-1 text-sm font-semibold text-primary">
               {checkoutSuccess.title}
             </p>
             <div className="my-4 rounded-xl border border-primary/20 bg-primary/10 p-3 text-xs text-muted-foreground text-left leading-relaxed">
-              <span className="font-semibold text-foreground">Demo Transaction:</span> No payment card was charged. The simulated order was logged in the database and instant asset access has been added to your dashboard.
+              {checkoutSuccess.mode === "free" ? (
+                <>
+                  <span className="font-semibold text-foreground">Free Claim Confirmed:</span> This asset has been added to your Buyer Dashboard. Redirecting you to your downloads…
+                </>
+              ) : (
+                <>
+                  <span className="font-semibold text-foreground">Verified Razorpay Transaction:</span> Your payment of{" "}
+                  <span className="font-bold text-foreground">{money(checkoutSuccess.price_cents)}</span> was captured and verified. Redirecting you to your Buyer Dashboard…
+                </>
+              )}
             </div>
             <div className="flex gap-2">
               <button
                 onClick={() => setCheckoutSuccess(null)}
                 className="flex-1 rounded-xl border border-border py-2.5 text-xs font-semibold text-foreground hover:bg-accent"
               >
-                Continue Browsing
+                Stay Here
               </button>
               <a
-                href="/dashboard"
+                href="/dashboard?tab=purchases"
                 className="flex-1 rounded-xl bg-primary py-2.5 text-xs font-bold text-primary-foreground hover:opacity-95 transition"
               >
                 Go to Dashboard →

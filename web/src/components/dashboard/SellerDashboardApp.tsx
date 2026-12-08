@@ -30,7 +30,7 @@ interface Listing {
   price_cents: number;
   thumbnail_url: string | null;
   asset_url: string;
-  status: "active" | "draft";
+  status: "active" | "draft" | "archived";
   created_at: number;
   updated_at: number;
 }
@@ -38,11 +38,22 @@ interface Listing {
 interface Sale {
   purchase_id: number;
   amount_cents: number;
+  currency?: string;
   status: string;
+  payment_provider?: "simulated" | "razorpay" | "free";
+  payment_id?: string | null;
   created_at: number;
   listing_id: number;
   title: string;
   buyer_email: string;
+}
+
+interface SalesSummary {
+  razorpay_sales_count: number;
+  razorpay_earnings_paise: number;
+  simulated_sales_count: number;
+  simulated_earnings_paise: number;
+  free_claims_count: number;
 }
 
 const CATEGORY_OPTIONS = [
@@ -68,6 +79,7 @@ export default function SellerDashboardApp() {
   const [loading, setLoading] = useState(true);
   const [listings, setListings] = useState<Listing[]>([]);
   const [sales, setSales] = useState<Sale[]>([]);
+  const [salesSummary, setSalesSummary] = useState<SalesSummary | null>(null);
   const [activeTab, setActiveTab] = useState<"listings" | "sales" | "profile">("listings");
 
   // Create / Edit modal state
@@ -121,6 +133,7 @@ export default function SellerDashboardApp() {
       if (sRes.ok) {
         const sData = await sRes.json();
         setSales(sData.sales ?? []);
+        setSalesSummary(sData.summary ?? null);
       }
     } catch (err) {
       console.error("Error loading seller data:", err);
@@ -145,6 +158,7 @@ export default function SellerDashboardApp() {
   }
 
   function openEditModal(listing: Listing) {
+    if (listing.status === "archived") return;
     setEditingId(listing.id);
     setFormTitle(listing.title);
     setFormDesc(listing.description);
@@ -152,7 +166,7 @@ export default function SellerDashboardApp() {
     setFormPriceINR((listing.price_cents / 100).toString());
     setFormAssetUrl(listing.asset_url);
     setFormThumbnailUrl(listing.thumbnail_url ?? "");
-    setFormStatus(listing.status);
+    setFormStatus(listing.status === "draft" ? "draft" : "active");
     setFormError("");
     setShowFormModal(true);
   }
@@ -213,18 +227,26 @@ export default function SellerDashboardApp() {
   }
 
   async function handleDeleteListing(id: number, title: string) {
-    if (!confirm(`Are you sure you want to delete the listing "${title}"?`)) return;
+    if (!confirm(`Are you sure you want to delete or archive the listing "${title}"?`)) return;
 
     try {
       const res = await fetch(`/marketplace-api/listings/${id}`, {
         method: "DELETE",
         credentials: "include",
       });
+      const data = await res.json().catch(() => ({}));
 
       if (res.ok) {
-        setListings((prev) => prev.filter((item) => item.id !== id));
+        if (data.archived) {
+          setListings((prev) =>
+            prev.map((item) => (item.id === id ? { ...item, status: "archived" } : item))
+          );
+          alert("This listing has existing purchases, so it has been archived instead of deleted to preserve buyer access.");
+        } else {
+          setListings((prev) => prev.filter((item) => item.id !== id));
+        }
       } else {
-        alert("Unable to delete listing.");
+        alert(data.error || "Unable to delete listing.");
       }
     } catch {
       alert("Connection error while deleting listing.");
@@ -276,7 +298,23 @@ export default function SellerDashboardApp() {
     );
   }
 
-  const totalEarnings = sales.reduce((acc, s) => acc + s.amount_cents, 0);
+  const completedSales = sales.filter((s) => s.status === "completed");
+  const razorpayEarnings =
+    salesSummary?.razorpay_earnings_paise ??
+    completedSales
+      .filter((s) => s.payment_provider === "razorpay")
+      .reduce((acc, s) => acc + s.amount_cents, 0);
+  const razorpaySalesCount =
+    salesSummary?.razorpay_sales_count ??
+    completedSales.filter((s) => s.payment_provider === "razorpay").length;
+  const simulatedEarnings =
+    salesSummary?.simulated_earnings_paise ??
+    completedSales
+      .filter((s) => (s.payment_provider ?? "simulated") === "simulated")
+      .reduce((acc, s) => acc + s.amount_cents, 0);
+  const simulatedSalesCount =
+    salesSummary?.simulated_sales_count ??
+    completedSales.filter((s) => (s.payment_provider ?? "simulated") === "simulated").length;
   const activeListingsCount = listings.filter((l) => l.status === "active").length;
 
   return (
@@ -335,37 +373,41 @@ export default function SellerDashboardApp() {
 
         <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
           <div className="flex items-center justify-between text-muted-foreground">
-            <span className="text-xs font-semibold uppercase tracking-wider">Total Sales</span>
+            <span className="text-xs font-semibold uppercase tracking-wider">Completed Sales</span>
             <TrendingUp size={18} className="text-primary" />
           </div>
-          <p className="mt-2 text-2xl font-black text-foreground">{sales.length}</p>
-          <p className="mt-1 text-xs text-muted-foreground">Simulated demo checkouts</p>
+          <p className="mt-2 text-2xl font-black text-foreground">{completedSales.length}</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            {razorpaySalesCount} Razorpay · {simulatedSalesCount} simulated
+          </p>
         </div>
 
         <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
           <div className="flex items-center justify-between text-muted-foreground">
-            <span className="text-xs font-semibold uppercase tracking-wider">Simulated Earnings</span>
+            <span className="text-xs font-semibold uppercase tracking-wider">Tracked Razorpay Earnings</span>
             <DollarSign size={18} className="text-primary" />
           </div>
-          <p className="mt-2 text-2xl font-black text-primary">{money(totalEarnings)}</p>
-          <p className="mt-1 text-xs text-muted-foreground">From recorded asset checkouts</p>
+          <p className="mt-2 text-2xl font-black text-primary">{money(razorpayEarnings)}</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            Platform ledger only (not paid-out funds)
+          </p>
         </div>
 
         <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-xs">
           <div className="flex items-center justify-between text-muted-foreground">
-            <span className="text-xs font-semibold uppercase tracking-wider">Seller Status</span>
-            <CheckCircle2 size={18} className="text-primary" />
+            <span className="text-xs font-semibold uppercase tracking-wider">Simulated Demo Volume</span>
+            <CheckCircle2 size={18} className="text-muted-foreground" />
           </div>
-          <p className="mt-2 text-sm font-bold text-foreground">Verified Creator</p>
-          <p className="mt-1 text-xs text-muted-foreground">Instant asset delivery</p>
+          <p className="mt-2 text-xl font-black text-foreground">{money(simulatedEarnings)}</p>
+          <p className="mt-1 text-xs text-muted-foreground">Historical demo records (non-cash)</p>
         </div>
       </div>
 
-      {/* Simulated Marketplace Notice Banner */}
+      {/* Payment Ledger & Payout Scope Notice */}
       <div className="mb-8 flex items-start gap-3 rounded-2xl border border-primary/20 bg-primary/10 p-4 text-xs text-muted-foreground">
         <Info size={18} className="shrink-0 text-primary mt-0.5" />
         <div>
-          <span className="font-bold text-foreground">Simulated Transactions Notice:</span> ModelVerse operates an interactive demo marketplace where buyers test instant asset checkouts without collecting real payment card data. All earnings and orders displayed reflect actual recorded database transactions.
+          <span className="font-bold text-foreground">Earnings Ledger Notice:</span> Tracked Razorpay Earnings reflect captured buyer payments recorded in SQLite and exclude historical simulated demo purchases. Automated seller bank payouts (Razorpay Route) are not enabled yet—funds settle to the platform merchant account.
         </div>
       </div>
 
@@ -477,20 +519,26 @@ export default function SellerDashboardApp() {
                         {money(item.price_cents)}
                       </span>
                       <div className="flex items-center gap-1.5">
-                        <button
-                          onClick={() => openEditModal(item)}
-                          className="rounded-lg border border-border p-1.5 text-muted-foreground hover:bg-accent hover:text-foreground transition"
-                          title="Edit Listing"
-                        >
-                          <Edit2 size={14} />
-                        </button>
-                        <button
-                          onClick={() => handleDeleteListing(item.id, item.title)}
-                          className="rounded-lg border border-destructive/20 p-1.5 text-destructive hover:bg-destructive/10 transition"
-                          title="Delete Listing"
-                        >
-                          <Trash2 size={14} />
-                        </button>
+                        {item.status !== "archived" ? (
+                          <>
+                            <button
+                              onClick={() => openEditModal(item)}
+                              className="rounded-lg border border-border p-1.5 text-muted-foreground hover:bg-accent hover:text-foreground transition"
+                              title="Edit Listing"
+                            >
+                              <Edit2 size={14} />
+                            </button>
+                            <button
+                              onClick={() => handleDeleteListing(item.id, item.title)}
+                              className="rounded-lg border border-destructive/20 p-1.5 text-destructive hover:bg-destructive/10 transition"
+                              title="Delete Listing"
+                            >
+                              <Trash2 size={14} />
+                            </button>
+                          </>
+                        ) : (
+                          <span className="text-[11px] font-medium text-muted-foreground">Archived</span>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -528,6 +576,7 @@ export default function SellerDashboardApp() {
                     <th className="p-3.5">Asset Title</th>
                     <th className="p-3.5">Buyer Email</th>
                     <th className="p-3.5">Amount</th>
+                    <th className="p-3.5">Mode</th>
                     <th className="p-3.5">Status</th>
                     <th className="p-3.5">Date</th>
                   </tr>
@@ -542,7 +591,18 @@ export default function SellerDashboardApp() {
                       <td className="p-3.5 text-muted-foreground">{s.buyer_email}</td>
                       <td className="p-3.5 font-bold text-primary">{money(s.amount_cents)}</td>
                       <td className="p-3.5">
-                        <span className="rounded-md bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">
+                        <span className="rounded-md bg-muted px-2 py-0.5 text-[10px] font-bold uppercase text-foreground">
+                          {s.payment_provider ?? "simulated"}
+                        </span>
+                      </td>
+                      <td className="p-3.5">
+                        <span
+                          className={`rounded-md px-2 py-0.5 text-[10px] font-bold ${
+                            s.status === "completed"
+                              ? "bg-primary/10 text-primary"
+                              : "bg-destructive/10 text-destructive"
+                          }`}
+                        >
                           {s.status.toUpperCase()}
                         </span>
                       </td>
@@ -662,7 +722,7 @@ export default function SellerDashboardApp() {
                   <input
                     type="number"
                     min="0"
-                    step="1"
+                    step="0.01"
                     required
                     placeholder="499"
                     value={formPriceINR}
