@@ -1,5 +1,6 @@
 import { authRouter, getUserFromCookieHeader, recordDownload } from "./auth.js";
-import { marketplaceRouter } from "./marketplace.js";
+import { createMarketplaceRouter } from "./marketplace.js";
+import type { RazorpayGateway } from "./razorpay.js";
 import { interpretPrompt, analyzeImage } from "../ai/prompt-interpreter.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { randomBytes } from "node:crypto";
@@ -60,6 +61,18 @@ export interface AppOptions {
    * a restart then count as `bad_session`.
    */
   mcpSessionSecret?: string;
+  /** Allowed CORS origins for credentialed /auth and /marketplace-api requests. */
+  corsOrigins?: string[];
+  /** Per-client rate limit on /auth/login and /auth/register. Set limit <= 0 to disable. */
+  authRateLimit?: RateLimitOptions;
+  /** Per-client rate limit on /marketplace-api/checkout/*. Set limit <= 0 to disable. */
+  checkoutRateLimit?: RateLimitOptions;
+  /** Custom fetch implementation for protected marketplace asset proxying (used in tests). */
+  marketplaceFetch?: typeof fetch;
+  /** Timeout in milliseconds for proxying marketplace asset downloads. */
+  marketplaceDownloadTimeoutMs?: number;
+  /** Optional Razorpay gateway override (used in tests; null simulates unconfigured Razorpay). */
+  razorpayGateway?: RazorpayGateway | null;
 }
 
 /** Short, guessable URLs for developer resources. */
@@ -152,6 +165,7 @@ function pageRewrite(route: string, params: URLSearchParams, origin: string, pre
     };
   }
   if (route === "/docs/api/playground") return (html) => ({ html, inlineStyles: true });
+  if (route === "/marketplace") return (html) => ({ html, allowRazorpay: true });
   return undefined;
 }
 
@@ -159,17 +173,75 @@ const OG_HEADERS = { "content-type": "image/png", "cache-control": "public, max-
 /** Asset lookups for share-link metadata must not hold a page load for long. */
 const SHARE_LOOKUP_MS = 3500;
 
+function resolveCorsOrigins(explicit?: string[], publicBaseUrl?: string): string[] {
+  const fromEnv = process.env.CORS_ORIGINS?.split(",").map((s) => s.trim()).filter(Boolean);
+  const configured = explicit ?? (fromEnv?.length ? fromEnv : undefined);
+  if (configured) return configured;
+
+  const origins = new Set<string>();
+  if (publicBaseUrl) {
+    try {
+      origins.add(new URL(publicBaseUrl).origin);
+    } catch {
+      // ignore invalid publicBaseUrl
+    }
+  }
+  if (process.env.NODE_ENV !== "production") {
+    origins.add("http://localhost:4321");
+    origins.add("http://127.0.0.1:4321");
+  }
+  return [...origins];
+}
+
 export function createApp(service: AssetService, opts: AppOptions = {}): Hono {
   const app = new Hono();
-  app.use(
-  "/auth/*",
-  cors({
-    origin: "http://localhost:4321",
-    credentials: true,
-  }),
-);
+  const allowedCorsOrigins = resolveCorsOrigins(opts.corsOrigins, opts.publicBaseUrl);
+  if (allowedCorsOrigins.length > 0) {
+    const credentialedCors = cors({
+      origin: (origin) => (allowedCorsOrigins.includes(origin) ? origin : ""),
+      credentials: true,
+    });
+    app.use("/auth/*", credentialedCors);
+    app.use("/marketplace-api/*", credentialedCors);
+  }
+
+  const authRateConfig = opts.authRateLimit ?? {
+    limit: Number(process.env.AUTH_RATE_LIMIT ?? 25),
+    windowSec: Number(process.env.AUTH_RATE_LIMIT_WINDOW ?? 60),
+    policy: "auth",
+  };
+  if (authRateConfig.limit > 0) {
+    const authLimiter = rateLimit(authRateConfig);
+    app.use("/auth/login", authLimiter);
+    app.use("/auth/register", authLimiter);
+  }
+
+  const checkoutRateConfig = opts.checkoutRateLimit ?? {
+    limit: Number(process.env.CHECKOUT_RATE_LIMIT ?? 20),
+    windowSec: Number(process.env.CHECKOUT_RATE_LIMIT_WINDOW ?? 60),
+    policy: "checkout",
+  };
+  if (checkoutRateConfig.limit > 0) {
+    const checkoutLimiter = rateLimit(checkoutRateConfig);
+    app.use("/marketplace-api/checkout/*", checkoutLimiter);
+    app.use("/marketplace-api/orders", checkoutLimiter);
+    app.use("/marketplace-api/payments/*", checkoutLimiter);
+    app.use("/marketplace-api/listings/*/claim", checkoutLimiter);
+    app.use(
+      "/marketplace-api/purchases/*",
+      rateLimit({ ...checkoutRateConfig, limit: Math.max(checkoutRateConfig.limit, 60), policy: "marketplace-download" }),
+    );
+  }
+
   app.route("/auth", authRouter);
-  app.route("/marketplace-api", marketplaceRouter);
+  app.route(
+    "/marketplace-api",
+    createMarketplaceRouter({
+      fetchImpl: opts.marketplaceFetch,
+      downloadTimeoutMs: opts.marketplaceDownloadTimeoutMs,
+      razorpayGateway: opts.razorpayGateway,
+    }),
+  );
   // Every event also feeds the in-process tallies behind /v1/stats.
   const localStats = new LocalStats();
   const analytics = teeAnalytics(opts.analytics ?? noopAnalytics, localStats);
@@ -239,7 +311,7 @@ export function createApp(service: AssetService, opts: AppOptions = {}): Hono {
     if (err instanceof UnsupportedError) return c.json({ error: err.message }, 501);
     if (err instanceof HttpError) return c.json({ error: `Upstream error: ${err.message}` }, err.status === 404 ? 404 : 502);
     console.error(err);
-    return c.json({ error: errorMessage(err) }, 500);
+    return c.json({ error: "Internal server error." }, 500);
   });
 
   /**

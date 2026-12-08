@@ -72,7 +72,10 @@ const EXECUTABLE_SCRIPT = /^(|module|text\/javascript|application\/javascript)$/
  * via 'unsafe-hashes'. Thumbnails may come from any https host (search results
  * span many asset sites); everything else is same-origin.
  */
-export function buildCsp(html: string, opts: { styleNonce?: string; inlineStyles?: boolean; analyticsOrigin?: string } = {}): string {
+export function buildCsp(
+  html: string,
+  opts: { styleNonce?: string; inlineStyles?: boolean; analyticsOrigin?: string; allowRazorpay?: boolean } = {},
+): string {
   const scripts = new Set<string>();
   for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
     const attrs = m[1] ?? "";
@@ -85,27 +88,32 @@ export function buildCsp(html: string, opts: { styleNonce?: string; inlineStyles
   const attrs = new Set<string>();
   for (const m of html.matchAll(/\sstyle\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) attrs.add(sha256(decodeEntities(m[1] ?? m[2] ?? "")));
 
-  const scriptSrc = ["'self'", ...(opts.analyticsOrigin ? [opts.analyticsOrigin] : []), ...scripts];
+  const razorpayScripts = opts.allowRazorpay ? ["https://checkout.razorpay.com"] : [];
+  const razorpayConnect = opts.allowRazorpay ? ["https://api.razorpay.com", "https://lumberjack.razorpay.com"] : [];
+  const scriptSrc = ["'self'", ...(opts.analyticsOrigin ? [opts.analyticsOrigin] : []), ...razorpayScripts, ...scripts];
   // `inlineStyles` is for third-party apps that inject styles at runtime (the
   // Scalar API playground); content pages always use hashes/nonces.
   const styleSrc = opts.inlineStyles
     ? ["'self'", "'unsafe-inline'"]
     : ["'self'", ...styles, ...(attrs.size ? ["'unsafe-hashes'", ...attrs] : [])];
   if (opts.styleNonce && !opts.inlineStyles) styleSrc.push(`'nonce-${opts.styleNonce}'`);
-  return [
+  const connectSrc = ["'self'", ...(opts.analyticsOrigin ? [opts.analyticsOrigin] : []), ...razorpayConnect];
+  const directives = [
     "default-src 'self'",
     `script-src ${scriptSrc.join(" ")}`,
     `style-src ${styleSrc.join(" ")}`,
     "img-src 'self' https: data:",
     "font-src 'self' data:",
-    `connect-src 'self'${opts.analyticsOrigin ? ` ${opts.analyticsOrigin}` : ""}`,
+    `connect-src ${connectSrc.join(" ")}`,
+    ...(opts.allowRazorpay ? ["frame-src 'self' https://api.razorpay.com https://checkout.razorpay.com"] : []),
     "worker-src 'self' blob:",
     "manifest-src 'self'",
     "frame-ancestors 'none'",
     "base-uri 'self'",
     "form-action 'self'",
     "object-src 'none'",
-  ].join("; ");
+  ];
+  return directives.join("; ");
 }
 
 /** Self-hosted Umami (cookieless page views). Off unless configured; see the privacy page. */
@@ -242,7 +250,7 @@ export interface ServeOptions {
    * Rewrite an HTML page before it is sent (e.g. per-query titles). Return
    * undefined to leave it unchanged; `styleNonce` is added to the page's CSP.
    */
-  rewrite?: (html: string) => { html: string; styleNonce?: string; inlineStyles?: boolean } | undefined;
+  rewrite?: (html: string) => { html: string; styleNonce?: string; inlineStyles?: boolean; allowRazorpay?: boolean } | undefined;
 }
 
 export class Site {
@@ -392,7 +400,13 @@ export class Site {
           styleNonce: rewritten.styleNonce,
           inlineStyles: rewritten.inlineStyles,
           analyticsOrigin: this.analyticsOrigin,
+          allowRazorpay: rewritten.allowRazorpay,
         });
+        if (rewritten.allowRazorpay) {
+          headers["permissions-policy"] =
+            'accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(self "https://checkout.razorpay.com" "https://api.razorpay.com"), usb=(), interest-cohort=()';
+          headers["cross-origin-opener-policy"] = "same-origin-allow-popups";
+        }
         headers["cache-control"] = "private, no-cache";
         delete headers.etag;
       } else {

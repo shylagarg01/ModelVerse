@@ -45,6 +45,11 @@ Environment:
                                event counts, never search text, paths or keys; see /privacy)
   DO_NOT_TRACK                 "1" also turns telemetry off
   UMAMI_WEBSITE_ID, UMAMI_HOST Send web page views to your own Umami instead
+  AUTH_DB_PATH                 SQLite path for auth & marketplace data (default data/modelverse-auth.sqlite)
+  CORS_ORIGINS                 Comma-separated allowed origins for credentialed auth/marketplace CORS
+  RAZORPAY_KEY_ID              Razorpay API public key ID (checkout & orders)
+  RAZORPAY_KEY_SECRET          Razorpay API key secret (server-only)
+  RAZORPAY_WEBHOOK_SECRET      Razorpay webhook signing secret (server-only)
 `;
 
 function buildService(): AssetService {
@@ -73,6 +78,7 @@ async function main(argv: string[]): Promise<void> {
         },
         apiKey: process.env.ASSET_SERVER_API_KEY,
         publicBaseUrl: process.env.ASSET_SERVER_PUBLIC_URL,
+        corsOrigins: process.env.CORS_ORIGINS?.split(",").map((s) => s.trim()).filter(Boolean),
         allowServerDownloads: process.env.ASSET_SERVER_HTTP_DOWNLOADS === "true",
         downloadDir: process.env.ASSET_DOWNLOAD_DIR,
         prometheus: process.env.PROMETHEUS_URL ? { url: process.env.PROMETHEUS_URL } : undefined,

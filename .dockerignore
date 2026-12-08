@@ -4,4 +4,14 @@ web/.astro
 test
 downloads
 assets
+data
+*.sqlite
+*.sqlite-*
+*.db
+.env
+.env.*
+phase*-backup
+coverage
 .git
+.github
+.gemini

@@ -1,4 +1,27 @@
 ---
-// Redirect to existing seller application workflow in User Dashboard
-return Astro.redirect("/dashboard?tab=seller_app");
+import BaseLayout from "@/layouts/BaseLayout.astro";
 ---
+
+<BaseLayout
+  title="Apply to Become a Seller"
+  description="Submit a seller application to list and sell 3D assets on ModelVerse."
+  noindex={true}
+>
+  <section class="mx-auto max-w-lg px-4 py-20 text-center">
+    <h1 class="text-xl font-bold text-foreground">Seller Application</h1>
+    <p class="mt-2 text-sm text-muted-foreground">
+      Redirecting to the Seller Application tab in your dashboard…
+    </p>
+    <p class="mt-6">
+      <a
+        href="/dashboard?tab=seller_app"
+        class="inline-flex items-center rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:opacity-95"
+      >
+        Continue to Seller Application →
+      </a>
+    </p>
+  </section>
+  <script is:inline>
+    window.location.replace("/dashboard?tab=seller_app");
+  </script>
+</BaseLayout>

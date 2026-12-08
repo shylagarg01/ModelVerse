@@ -87,7 +87,7 @@ export const softwareApplication = (): JsonLd => ({
   codeRepository: SITE.repo,
   license: "https://www.apache.org/licenses/LICENSE-2.0",
   publisher: { "@id": ORG_ID },
-  screenshot: abs("/img/search-preview.png"),
+  screenshot: abs("/img/modelverse-search-showcase.jpeg"),
 });
 
 export const webApi = (): JsonLd => ({
