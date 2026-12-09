@@ -158,7 +158,8 @@ collection-ideas.json
 review-input.json
 review.json
 
-# Local SQLite databases and backups
-data/*.sqlite
+# SQLite database for pre-seeded Render deploy (WAL/backups still ignored)
+!data/
+!data/*.sqlite
 data/*.sqlite-*
 data/*.db
