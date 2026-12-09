@@ -77,12 +77,6 @@ export default function UserDashboardApp() {
   const [downloadsTotal, setDownloadsTotal] = useState(0);
   const [downloadsLoading, setDownloadsLoading] = useState(false);
   const [downloadsError, setDownloadsError] = useState<string | null>(null);
-    // Image-to-3D generation state
-  const [selectedImage, setSelectedImage] = useState<File | null>(null);
-  const [imagePreview, setImagePreview] = useState<string | null>(null);
-  const [generating3D, setGenerating3D] = useState(false);
-  const [generationError, setGenerationError] = useState<string | null>(null);
-  const [generatedModelUrl, setGeneratedModelUrl] = useState<string | null>(null);
   const [activeTab, setActiveTab] = useState<"overview" | "purchases" | "downloads" | "seller_app">(() => {
     if (typeof window !== "undefined") {
       const tab = new URLSearchParams(window.location.search).get("tab");
@@ -170,40 +164,6 @@ export default function UserDashboardApp() {
       setDownloadsError(err instanceof Error ? err.message : "Failed to load download history.");
     } finally {
       setDownloadsLoading(false);
-    }
-  }
-
-    async function handleGenerate3D() {
-    if (!selectedImage || generating3D) return;
-
-    setGenerating3D(true);
-    setGenerationError(null);
-    setGeneratedModelUrl(null);
-
-    try {
-      const formData = new FormData();
-      formData.append("image", selectedImage);
-
-      const response = await fetch("/v1/image-to-3d/generate", {
-        method: "POST",
-        headers: { "x-asset-client": "web" },
-        body: formData,
-      });
-
-      if (!response.ok) {
-        const data = await response.json().catch(() => null);
-        throw new Error(data?.error || `Generation failed (${response.status})`);
-      }
-
-      const blob = await response.blob();
-      const modelUrl = URL.createObjectURL(blob);
-      setGeneratedModelUrl(modelUrl);
-    } catch (error) {
-      setGenerationError(
-        error instanceof Error ? error.message : "3D generation failed."
-      );
-    } finally {
-      setGenerating3D(false);
     }
   }
 
@@ -529,90 +489,7 @@ export default function UserDashboardApp() {
 
       {/* Tab 1: Overview */}
       {activeTab === "overview" && (
-        <div className="space-y-6">
-          {/* Image to 3D Generator */}
-          <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-xs">
-            <div className="flex items-center gap-3">
-              <div className="flex size-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                <Sparkles size={20} />
-              </div>
-              <div>
-                <h2 className="text-base font-bold text-foreground">Image to 3D Generator</h2>
-                <p className="text-xs text-muted-foreground">
-                  Convert a 2D image into a downloadable 3D model using TripoSR.
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-5 grid gap-5 md:grid-cols-2">
-              <div>
-                <label className="block text-xs font-semibold text-foreground">
-                  Choose an image
-                </label>
-                <input
-                  type="file"
-                  accept="image/png,image/jpeg,image/webp"
-                  onChange={(e) => {
-                    const file = e.target.files?.[0] ?? null;
-                    setSelectedImage(file);
-                    setImagePreview(file ? URL.createObjectURL(file) : null);
-                    setGeneratedModelUrl(null);
-                    setGenerationError(null);
-                  }}
-                  className="mt-2 block w-full text-xs text-muted-foreground file:mr-3 file:rounded-lg file:border-0 file:bg-primary/10 file:px-3 file:py-2 file:text-xs file:font-semibold file:text-primary"
-                />
-
-                {imagePreview && (
-                  <img
-                    src={imagePreview}
-                    alt="Selected image preview"
-                    className="mt-4 max-h-64 w-full rounded-xl border border-border object-contain"
-                  />
-                )}
-              </div>
-
-              <div className="flex flex-col justify-center">
-                <p className="text-xs text-muted-foreground">
-                  Upload a PNG, JPEG, or WebP image (maximum 10 MB). TripoSR will process it and return a GLB 3D model.
-                </p>
-
-                <button
-                  type="button"
-                  onClick={() => void handleGenerate3D()}
-                  disabled={!selectedImage || generating3D}
-                  className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-xs font-bold text-primary-foreground transition hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-50"
-                >
-                  <Sparkles size={16} />
-                  {generating3D ? "Generating 3D Model..." : "Generate 3D Model"}
-                </button>
-
-                {generating3D && (
-                  <p className="mt-3 text-xs text-muted-foreground">
-                    Generation may take several minutes on CPU. Please keep this page open.
-                  </p>
-                )}
-
-                {generationError && (
-                  <p role="alert" className="mt-3 text-xs text-destructive">
-                    {generationError}
-                  </p>
-                )}
-
-                {generatedModelUrl && (
-                  <a
-                    href={generatedModelUrl}
-                    download="modelverse-generated.glb"
-                    className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-primary/30 bg-primary/10 px-4 py-3 text-xs font-bold text-primary transition hover:bg-primary/20"
-                  >
-                    <Download size={16} />
-                    Download 3D Model (.glb)
-                  </a>
-                )}
-              </div>
-            </div>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2">
           {/* Account Profile Details */}
           <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-xs">
             <h2 className="text-base font-bold text-foreground">Account Information</h2>
@@ -709,7 +586,6 @@ export default function UserDashboardApp() {
               </a>
             </div>
           </div>
-        </div>
         </div>
       )}
 
