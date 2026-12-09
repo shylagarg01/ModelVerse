@@ -1,4 +1,3 @@
-
 import { DatabaseSync } from "node:sqlite";
 import { resolve } from "node:path";
 import { existsSync } from "node:fs";
@@ -10,18 +9,22 @@ const databasePath = resolve(
 );
 
 if (!existsSync(databasePath)) {
-  console.error("Database not found:", databasePath);
-  process.exit(1);
+  console.log("Database not initialized yet, skipping admin setup.");
+  process.exit(0);
 }
 
-const rl = createInterface({ input: stdin, output: stdout });
-
 let db;
+let rl;
 
 try {
-  const email = (
-    await rl.question("Enter your registered email: ")
-  ).trim().toLowerCase();
+  let email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
+
+  if (!email) {
+    rl = createInterface({ input: stdin, output: stdout });
+    email = (
+      await rl.question("Enter your registered email: ")
+    ).trim().toLowerCase();
+  }
 
   if (!email || !email.includes("@")) {
     throw new Error("Please enter a valid email.");
@@ -35,9 +38,8 @@ try {
   ).get();
 
   if (existingAdmin) {
-    throw new Error(
-      `An admin already exists: ${existingAdmin.email}. Initial setup is closed.`
-    );
+    console.log(`Admin already exists (${existingAdmin.email}). Skipping setup.`);
+    process.exit(0);
   }
 
   // Find your registered account.
@@ -46,9 +48,8 @@ try {
   ).get(email);
 
   if (!user) {
-    throw new Error(
-      "No account found with that email. Register first."
-    );
+    console.log(`No account found with ${email} yet. Register first, then redeploy.`);
+    process.exit(0);
   }
 
   // Promote the account.
@@ -67,5 +68,5 @@ try {
   process.exitCode = 1;
 } finally {
   db?.close();
-  rl.close();
+  rl?.close();
 }
