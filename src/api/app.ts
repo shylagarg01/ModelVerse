@@ -1,6 +1,7 @@
 import { authRouter, getUserFromCookieHeader, recordDownload } from "./auth.js";
 import { createMarketplaceRouter } from "./marketplace.js";
 import type { RazorpayGateway } from "./razorpay.js";
+import { imageTo3dRouter } from "./image-to-3d.js";
 import { interpretPrompt, analyzeImage } from "../ai/prompt-interpreter.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { randomBytes } from "node:crypto";
@@ -242,6 +243,7 @@ export function createApp(service: AssetService, opts: AppOptions = {}): Hono {
       razorpayGateway: opts.razorpayGateway,
     }),
   );
+  app.route("/v1/image-to-3d", imageTo3dRouter);
   // Every event also feeds the in-process tallies behind /v1/stats.
   const localStats = new LocalStats();
   const analytics = teeAnalytics(opts.analytics ?? noopAnalytics, localStats);
