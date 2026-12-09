@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-11-26T14:21:07.414Z",
+  "updatedAt": "2026-12-09T18:21:20.819Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -493,149 +493,6 @@
       "polyCount": 58560
     },
     {
-      "id": "polyfork:matchbox-house-2d2689",
-      "provider": "polyfork",
-      "title": "Matchbox House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/matchbox-house-2d2689",
-      "thumbnailUrl": "https://polyfork.dev/files/matchbox-house-2d2689/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 1548,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:prewar-apartment-house-1081a6",
-      "provider": "polyfork",
-      "title": "Prewar Apartment House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/prewar-apartment-house-1081a6",
-      "thumbnailUrl": "https://polyfork.dev/files/prewar-apartment-house-1081a6/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3996,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:brownstone-row-house-1b84fd",
-      "provider": "polyfork",
-      "title": "Brownstone Row House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/brownstone-row-house-1b84fd",
-      "thumbnailUrl": "https://polyfork.dev/files/brownstone-row-house-1b84fd/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3050,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:timber-tower-house-494243",
-      "provider": "polyfork",
-      "title": "Timber Tower House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/timber-tower-house-494243",
-      "thumbnailUrl": "https://polyfork.dev/files/timber-tower-house-494243/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4278,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:fountain-house-cbda2f",
-      "provider": "polyfork",
-      "title": "Fountain House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/fountain-house-cbda2f",
-      "thumbnailUrl": "https://polyfork.dev/files/fountain-house-cbda2f/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2796
-    },
-    {
-      "id": "polyfork:modern-cube-house-453bc4",
-      "provider": "polyfork",
-      "title": "Modern Cube House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/modern-cube-house-453bc4",
-      "thumbnailUrl": "https://polyfork.dev/files/modern-cube-house-453bc4/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 935,
-      "rigged": true
-    },
-    {
       "id": "cgtrader:modern-house-5-38935020-2410-474e-9f8c-047ceb667f9e",
       "provider": "cgtrader",
       "title": "Modern House 5",
@@ -652,6 +509,112 @@
         "fbx",
         "obj"
       ]
+    },
+    {
+      "id": "cgtrader:lowpoly-20-houses-pack-cartoon",
+      "provider": "cgtrader",
+      "title": "Low Poly 20 Houses Pack - Cartoon",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/house/lowpoly-20-houses-pack-cartoon",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/5vBxRbmDwgZmzk5sNpe196zY/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/0000.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "obj",
+        "fbx",
+        "blend",
+        "jpg"
+      ]
+    },
+    {
+      "id": "blenderkit:4a3cb6ae-5949-4c23-a2be-b64d11791977",
+      "provider": "blenderkit",
+      "title": "House",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/4a3cb6ae-5949-4c23-a2be-b64d11791977/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/334164fa94104d238fea9464503b78c5/files/thumbnail_3697e851-5e61-4012-9997-c7623f65c85c.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abbos Mirzayev",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "1k",
+      "polyCount": 1127642
+    },
+    {
+      "id": "itchio:duskrot/basic-house-3d",
+      "provider": "itchio",
+      "title": "basic house 3D",
+      "type": "model",
+      "url": "https://duskrot.itch.io/basic-house-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4MzY2Njg1LnBuZw==/315x250%23c/Db7qef.png",
+      "downloadable": false,
+      "author": "Duskrot",
+      "free": true
+    },
+    {
+      "id": "cgtrader:simple-house-004",
+      "provider": "cgtrader",
+      "title": "Simple House 004",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/house/simple-house-004",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/3ZpcJwfvHyQUhtTB2v4tiaGL/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/002%20house%20004.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "3ds",
+        "abc",
+        "png",
+        "jpg"
+      ]
+    },
+    {
+      "id": "cgtrader:modern-house-01-villa-3d-model-3d-model",
+      "provider": "cgtrader",
+      "title": "Modern House 01 - villa 3D model 3D model",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/house/modern-house-01-villa-3d-model-3d-model",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/Bi7BCbHpk1hcwQ57Zm2DdSeM/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/preview%20%20%287%29.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "fbx",
+        "obj",
+        "3ds"
+      ]
+    },
+    {
+      "id": "blenderkit:8729ed43-5a2c-4fb7-a94e-0691ec8f183e",
+      "provider": "blenderkit",
+      "title": "Single family house with garage",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8729ed43-5a2c-4fb7-a94e-0691ec8f183e/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/3b3ad2e9db9c4d1490ae333aa02d0b00/files/thumbnail_e842a33e-4a9a-416e-a6ed-67833cc03de7.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Paweł Wałasiewicz",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 4738
     }
   ]
 }

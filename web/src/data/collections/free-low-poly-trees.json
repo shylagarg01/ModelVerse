@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-30T16:05:09.673Z",
+  "updatedAt": "2026-12-09T18:21:27.085Z",
   "assets": [
     {
       "id": "blenderkit:72fac4cb-901c-4a48-8fc8-84a0baa0bd21",
@@ -41,29 +41,6 @@
       "downloadable": false,
       "author": "Aumarka",
       "free": true
-    },
-    {
-      "id": "polyfork:ornamental-front-yard-tree-c6781a",
-      "provider": "polyfork",
-      "title": "Ornamental Front-Yard Tree",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/ornamental-front-yard-tree-c6781a",
-      "thumbnailUrl": "https://polyfork.dev/files/ornamental-front-yard-tree-c6781a/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 526
     },
     {
       "id": "quaternius:stylizedtree",
@@ -327,29 +304,6 @@
       "free": true
     },
     {
-      "id": "polyfork:orchard-apple-tree-b21f85",
-      "provider": "polyfork",
-      "title": "Orchard Apple Tree",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/orchard-apple-tree-b21f85",
-      "thumbnailUrl": "https://polyfork.dev/files/orchard-apple-tree-b21f85/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 736
-    },
-    {
       "id": "opengameart:low-poly-tree-pack",
       "provider": "opengameart",
       "title": "[Low Poly] Tree pack",
@@ -461,30 +415,6 @@
         "usdz"
       ],
       "polyCount": 1044
-    },
-    {
-      "id": "polyfork:lineside-tree-97e02a",
-      "provider": "polyfork",
-      "title": "Lineside Tree",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/lineside-tree-97e02a",
-      "thumbnailUrl": "https://polyfork.dev/files/lineside-tree-97e02a/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 469,
-      "rigged": true
     },
     {
       "id": "cgtrader:low-poly-tree-a60b4449-db11-499a-bac0-073949f3eb88",
@@ -605,6 +535,75 @@
         "usd",
         "ply"
       ]
+    },
+    {
+      "id": "sketchfab:e3f65928d91c419693957ec585713086",
+      "provider": "sketchfab",
+      "title": "Low-Poly PBR Oak Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-e3f65928d91c419693957ec585713086",
+      "thumbnailUrl": "https://media.sketchfab.com/models/e3f65928d91c419693957ec585713086/thumbnails/4d774c00424d4964b7c3d1cf9d041727/71cba6c959474bd0a227d6400d52fcea.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 26189
+    },
+    {
+      "id": "sketchfab:6f1a80ce0a28415bab7a7fbeebe7ab4c",
+      "provider": "sketchfab",
+      "title": "Low-Poly Autumn Oak Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-6f1a80ce0a28415bab7a7fbeebe7ab4c",
+      "thumbnailUrl": "https://media.sketchfab.com/models/6f1a80ce0a28415bab7a7fbeebe7ab4c/thumbnails/0c756b337b0c4862ab1f9bc3a1c03138/da7460cffd6248679ba0fb7efeccb31a.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 28715
+    },
+    {
+      "id": "sketchfab:c507398ff00a4a5fb7a2bf5164aac536",
+      "provider": "sketchfab",
+      "title": "Low-Poly Game-Ready Oak Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-c507398ff00a4a5fb7a2bf5164aac536",
+      "thumbnailUrl": "https://media.sketchfab.com/models/c507398ff00a4a5fb7a2bf5164aac536/thumbnails/d523a673d66140f6adf68da165164374/5192f764cc9740f885664b836f190711.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 28389
     }
   ]
 }
