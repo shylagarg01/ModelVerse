@@ -218,7 +218,7 @@ authRouter.post("/register", async (c) => {
       ? input.password
       : "";
 
-  // Public registration always creates a standard 'user' account.
+  // Public registration always creates a standard 'user' account (unless matching ADMIN_EMAIL).
   // Seller privileges are only granted through admin review.
   if (input.role !== undefined && input.role !== "user") {
     return c.json({
@@ -238,13 +238,16 @@ authRouter.post("/register", async (c) => {
 
   try {
     const passwordHash = await argon2.hash(password);
+    const adminEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
+    const assignedRole: User["role"] = adminEmail && email === adminEmail ? "admin" : "user";
 
     const result = db.prepare(`
       INSERT INTO users (email, password_hash, role, created_at)
-      VALUES (?, ?, 'user', ?)
+      VALUES (?, ?, ?, ?)
     `).run(
       email,
       passwordHash,
+      assignedRole,
       Math.floor(Date.now() / 1000)
     );
 
@@ -258,7 +261,7 @@ authRouter.post("/register", async (c) => {
       user: {
         id: userId,
         email,
-        role: "user"
+        role: assignedRole
       }
     }, 201);
 
