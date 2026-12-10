@@ -45,6 +45,7 @@ export const MCP_URL = `${SITE.url}/mcp`;
 
 export const NAV = [
   { href: "/search", label: "Explore Free Assets" },
+  { href: "/image-to-3d", label: "Image to 3D" },
   { href: "/editor", label: "3D Editor" },
   { href: "/assets", label: "Collections" },
   { href: "/docs", label: "Docs" },

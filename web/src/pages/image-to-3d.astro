@@ -1,0 +1,13 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ImageTo3DGenerator from "@/components/image-to-3d/ImageTo3DGenerator";
+import { breadcrumbs } from "@/lib/schema";
+---
+
+<BaseLayout
+  title="Image to 3D Generator"
+  description="Upload a 2D image and generate an interactive, downloadable GLB 3D model using local TripoSR AI reconstruction."
+  schema={[breadcrumbs([{ name: "Home", path: "/" }, { name: "Image to 3D", path: "/image-to-3d" }])]}
+>
+  <ImageTo3DGenerator client:only="react" />
+</BaseLayout>
