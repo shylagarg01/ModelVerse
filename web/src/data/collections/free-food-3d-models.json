@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-04T05:31:06.800Z",
+  "updatedAt": "2026-12-10T20:06:52.281Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -311,17 +311,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 6783
-    },
-    {
-      "id": "itchio:stxrberries/japanese-food",
-      "provider": "itchio",
-      "title": "Japanese Food",
-      "type": "model",
-      "url": "https://stxrberries.itch.io/japanese-food",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIxMDEwNTYwLnBuZw==/315x250%23c/kacolt.png",
-      "downloadable": false,
-      "author": "StxrBerries",
-      "free": true
     },
     {
       "id": "polyhaven:food_kiwi_01",
@@ -711,6 +700,29 @@
       "downloadable": false,
       "author": "Avianda",
       "free": true
+    },
+    {
+      "id": "blenderkit:7a8afe17-21bf-4fe1-8148-0e5633ef87df",
+      "provider": "blenderkit",
+      "title": "Food Mixer",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7a8afe17-21bf-4fe1-8148-0e5633ef87df/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ad7c728359d14c83989804cdb775a01c/files/thumbnail_cfcd4569-3bfd-4f73-9fb2-3fa0dd40d8d9.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Lucas Paludo",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "1k",
+      "polyCount": 65153
     }
   ]
 }
