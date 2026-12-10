@@ -504,6 +504,65 @@ export function openApiSpec(baseUrl?: string) {
           },
         },
       },
+      "/v1/image-to-3d/status": {
+        get: {
+          operationId: "getImageTo3DStatus",
+          tags: ["Assets"],
+          summary: "Check Image-to-3D AI readiness",
+          description: "Reports whether TripoSR, Python, and model weights are configured and ready for inference.",
+          responses: {
+            200: {
+              description: "Image-to-3D readiness report.",
+              content: json({
+                type: "object",
+                properties: {
+                  enabled: { type: "boolean" },
+                  ready: { type: "boolean" },
+                  reasonCode: { type: "string" },
+                  message: { type: "string" },
+                  device: { type: "string" },
+                  maxUploadMb: { type: "integer" },
+                  acceptedMimeTypes: { type: "array", items: { type: "string" } },
+                },
+              }),
+            },
+          },
+        },
+      },
+      "/v1/image-to-3d/generate": {
+        post: {
+          operationId: "generate3DFromImage",
+          tags: ["Assets"],
+          summary: "Generate a GLB 3D model from a 2D image using TripoSR",
+          description: "Accepts a PNG, JPG/JPEG, or WEBP image via multipart/form-data (`image` field) and returns a binary GLB mesh.",
+          requestBody: {
+            required: true,
+            content: {
+              "multipart/form-data": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    image: { type: "string", format: "binary" },
+                  },
+                  required: ["image"],
+                },
+              },
+            },
+          },
+          responses: {
+            200: {
+              description: "Generated binary glTF (.glb) 3D model.",
+              content: { "model/gltf-binary": { schema: { type: "string", format: "binary" } } },
+            },
+            400: errorResponse("Missing or invalid image upload."),
+            413: errorResponse("Uploaded image exceeds size limit."),
+            415: errorResponse("Unsupported image format."),
+            502: errorResponse("TripoSR inference or GLB export failed."),
+            503: errorResponse("Image-to-3D AI environment or weights not configured."),
+            504: errorResponse("Image-to-3D generation timed out."),
+          },
+        },
+      },
       "/mcp": {
         post: {
           operationId: "mcp",

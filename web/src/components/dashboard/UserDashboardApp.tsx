@@ -17,6 +17,7 @@ import {
   FileArchive,
   RefreshCw,
 } from "lucide-react";
+import ImageTo3DGenerator from "@/components/image-to-3d/ImageTo3DGenerator";
 
 interface UserProfile {
   id: number;
@@ -77,17 +78,17 @@ export default function UserDashboardApp() {
   const [downloadsTotal, setDownloadsTotal] = useState(0);
   const [downloadsLoading, setDownloadsLoading] = useState(false);
   const [downloadsError, setDownloadsError] = useState<string | null>(null);
-  const [activeTab, setActiveTab] = useState<"overview" | "purchases" | "downloads" | "seller_app">(() => {
+  const [activeTab, setActiveTab] = useState<"overview" | "image_to_3d" | "purchases" | "downloads" | "seller_app">(() => {
     if (typeof window !== "undefined") {
       const tab = new URLSearchParams(window.location.search).get("tab");
-      if (tab === "seller_app" || tab === "downloads" || tab === "purchases" || tab === "overview") {
+      if (tab === "seller_app" || tab === "downloads" || tab === "purchases" || tab === "image_to_3d" || tab === "overview") {
         return tab;
       }
     }
     return "overview";
   });
 
-  function switchTab(tab: "overview" | "purchases" | "downloads" | "seller_app") {
+  function switchTab(tab: "overview" | "image_to_3d" | "purchases" | "downloads" | "seller_app") {
     setActiveTab(tab);
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
@@ -173,7 +174,7 @@ export default function UserDashboardApp() {
     const handleUrlChange = () => {
       if (typeof window !== "undefined") {
         const tab = new URLSearchParams(window.location.search).get("tab");
-        if (tab === "seller_app" || tab === "downloads" || tab === "purchases" || tab === "overview") {
+        if (tab === "seller_app" || tab === "downloads" || tab === "purchases" || tab === "image_to_3d" || tab === "overview") {
           setActiveTab(tab);
         }
       }
@@ -369,6 +370,14 @@ export default function UserDashboardApp() {
             <Compass size={14} className="text-primary" />
             <span>Free 3D Assets</span>
           </a>
+          <button
+            type="button"
+            onClick={() => switchTab("image_to_3d")}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-primary/30 bg-primary/10 px-4 py-2.5 text-xs font-bold text-primary shadow-2xs transition hover:bg-primary/15"
+          >
+            <Sparkles size={14} />
+            <span>Image to 3D</span>
+          </button>
         </div>
       </div>
 
@@ -435,6 +444,18 @@ export default function UserDashboardApp() {
           }`}
         >
           Overview &amp; Shortcuts
+        </button>
+
+        <button
+          onClick={() => switchTab("image_to_3d")}
+          className={`flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-bold transition shrink-0 ${
+            activeTab === "image_to_3d"
+              ? "bg-primary text-primary-foreground shadow-xs"
+              : "text-muted-foreground hover:bg-accent hover:text-foreground"
+          }`}
+        >
+          <Sparkles size={14} />
+          <span>Image to 3D</span>
         </button>
 
         <button
@@ -584,9 +605,35 @@ export default function UserDashboardApp() {
                 </div>
                 <ArrowRight size={16} className="text-muted-foreground group-hover:text-primary transition" />
               </a>
+
+              <button
+                type="button"
+                onClick={() => switchTab("image_to_3d")}
+                className="group flex w-full items-center justify-between rounded-xl border border-primary/30 bg-primary/5 p-3.5 text-left transition hover:border-primary/60 hover:bg-primary/10"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="flex size-9 items-center justify-center rounded-lg bg-primary/15 text-primary">
+                    <Sparkles size={18} />
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold text-foreground group-hover:text-primary transition">
+                      Generate 3D Model from Image
+                    </p>
+                    <p className="text-[11px] text-muted-foreground">
+                      Convert a 2D image into an interactive GLB mesh with TripoSR AI
+                    </p>
+                  </div>
+                </div>
+                <ArrowRight size={16} className="text-muted-foreground group-hover:text-primary transition" />
+              </button>
             </div>
           </div>
         </div>
+      )}
+
+      {/* Tab: Image to 3D */}
+      {activeTab === "image_to_3d" && (
+        <ImageTo3DGenerator compact />
       )}
 
       {/* Tab 2: Purchase History */}
