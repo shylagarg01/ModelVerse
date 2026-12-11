@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-10T20:06:52.281Z",
+  "updatedAt": "2026-12-11T21:20:38.890Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -59,23 +59,6 @@
         "glb"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "kenney:food-kit",
-      "provider": "kenney",
-      "title": "Food Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/food-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "quaternius:ultimatefood",
@@ -723,6 +706,23 @@
       ],
       "maxResolution": "1k",
       "polyCount": 65153
+    },
+    {
+      "id": "opengameart:food-kit",
+      "provider": "opengameart",
+      "title": "Food Kit",
+      "type": "model",
+      "url": "https://opengameart.org/content/food-kit",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1249.png",
+      "downloadable": true,
+      "author": "Kenney",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
     }
   ]
 }
