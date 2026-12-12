@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-07T16:08:28.874Z",
+  "updatedAt": "2026-12-12T20:01:53.600Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -501,27 +501,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "blenderkit:b0da3ff4-6dad-4667-b8c4-c6a6a9cfafa2",
-      "provider": "blenderkit",
-      "title": "Rust",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/b0da3ff4-6dad-4667-b8c4-c6a6a9cfafa2/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6911dc45d1854c6c89fe41aa91ffab30/files/thumbnail_fbf0d014-35b2-4987-9032-d52a807f0b5b.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Linka Palm",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
-    },
-    {
       "id": "threedtexel:bumpy-metal-rusty-pbr-material",
       "provider": "threedtexel",
       "title": "Bumpy Rusty Metal – PBR Material",
@@ -665,6 +644,27 @@
       "downloadable": false,
       "author": "JKXT",
       "free": true
+    },
+    {
+      "id": "blenderkit:f7102f34-4e59-4a9c-a563-e650d5315ccc",
+      "provider": "blenderkit",
+      "title": "Rusted Corroded Metal",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f7102f34-4e59-4a9c-a563-e650d5315ccc/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e688c2c53e90433594a0286c881bd120/files/thumbnail_6576822c-5873-42dc-80d1-e8d250a32027.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "KID",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
     }
   ]
 }
