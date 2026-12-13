@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-11T21:20:38.890Z",
+  "updatedAt": "2026-12-13T19:27:38.815Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -708,12 +708,12 @@
       "polyCount": 65153
     },
     {
-      "id": "opengameart:food-kit",
-      "provider": "opengameart",
+      "id": "kenney:food-kit",
+      "provider": "kenney",
       "title": "Food Kit",
       "type": "model",
-      "url": "https://opengameart.org/content/food-kit",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1249.png",
+      "url": "https://kenney.nl/assets/food-kit",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview-400x.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
