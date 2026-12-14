@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-27T14:16:21.671Z",
+  "updatedAt": "2026-12-14T21:30:32.732Z",
   "assets": [
     {
       "id": "polyhaven:metal_plate",
@@ -567,17 +567,6 @@
       "free": true
     },
     {
-      "id": "itchio:tempisq/metalgrate-vol1",
-      "provider": "itchio",
-      "title": "Metal Grates Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/metalgrate-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MDk0LnBuZw==/315x250%23c/8kVVMA.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "opengameart:50-2k-metal-textures",
       "provider": "opengameart",
       "title": "50 2k metal textures",
@@ -636,17 +625,6 @@
       "free": true
     },
     {
-      "id": "itchio:tempisq/metal-vol1",
-      "provider": "itchio",
-      "title": "Metal Plates Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/metal-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MDg3LnBuZw==/315x250%23c/nj1GAS.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "freestylized:material:metal_pattern_08",
       "provider": "freestylized",
       "title": "Metal Pattern 08",
@@ -660,6 +638,37 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "blenderkit:859a68fa-921c-4804-9eaf-13cf44e55946",
+      "provider": "blenderkit",
+      "title": "Metal",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/859a68fa-921c-4804-9eaf-13cf44e55946/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Rous Kristall",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "opengameart:rusted-metal-texture-pack",
+      "provider": "opengameart",
+      "title": "rusted metal texture pack",
+      "type": "texture",
+      "url": "https://opengameart.org/content/rusted-metal-texture-pack",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/metalpreview.png",
+      "downloadable": true,
       "free": true
     }
   ]

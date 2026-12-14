@@ -14,19 +14,8 @@
       "visualization"
     ]
   },
-  "updatedAt": "2026-12-04T05:31:35.369Z",
+  "updatedAt": "2026-12-14T21:30:47.464Z",
   "assets": [
-    {
-      "id": "itchio:penusbmic/sci-fi-character-pack-12",
-      "provider": "itchio",
-      "title": "Sci-fi Character Pack 12",
-      "type": "model",
-      "url": "https://penusbmic.itch.io/sci-fi-character-pack-12",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzU2MzY1NTgucG5n/315x250%23c/9%2Bw5pX.png",
-      "downloadable": false,
-      "author": "Penusbmic",
-      "free": true
-    },
     {
       "id": "blenderkit:e11a1a26-1a62-448e-8499-9f78b2fab69e",
       "provider": "blenderkit",
@@ -51,17 +40,6 @@
       "polyCount": 2033
     },
     {
-      "id": "itchio:thkaspar/sci-fi-robot-parts",
-      "provider": "itchio",
-      "title": "Sci Fi Robot Parts",
-      "type": "pack",
-      "url": "https://thkaspar.itch.io/sci-fi-robot-parts",
-      "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvMjgzODU1LzEzODA1NTIucG5n/315x250%23c/%2Bs6mjg.png",
-      "downloadable": false,
-      "author": "Kacper Woźniak",
-      "free": true
-    },
-    {
       "id": "quaternius:scifimodularguns",
       "provider": "quaternius",
       "title": "Sci-Fi Modular Gun Pack",
@@ -70,17 +48,6 @@
       "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/modularscifiguns.jpg",
       "downloadable": false,
       "author": "Quaternius",
-      "free": true
-    },
-    {
-      "id": "itchio:3darknight/sci-fi-modular-sentry-gun",
-      "provider": "itchio",
-      "title": "Sci-fi Modular Sentry Gun",
-      "type": "model",
-      "url": "https://3darknight.itch.io/sci-fi-modular-sentry-gun",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIzODYyOTM4LnBuZw==/315x250%23c/o6oQ4g.png",
-      "downloadable": false,
-      "author": "3Darknight",
       "free": true
     },
     {
@@ -127,29 +94,6 @@
       "downloadable": false,
       "author": "Quaternius",
       "free": true
-    },
-    {
-      "id": "itchio:ishansawant/sci-fi-3d-models",
-      "provider": "itchio",
-      "title": "Sci-Fi 3D Models",
-      "type": "model",
-      "url": "https://ishansawant.itch.io/sci-fi-3d-models",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzg3MjA0NzYucG5n/315x250%23c/QH9aZX.png",
-      "downloadable": false,
-      "author": "Ishan",
-      "free": true
-    },
-    {
-      "id": "itchio:welenwhite/sci-fi-character-blue-wanderer",
-      "provider": "itchio",
-      "title": "Sci-fi character: Blue Wanderer",
-      "type": "model",
-      "url": "https://welenwhite.itch.io/sci-fi-character-blue-wanderer",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzc4MjY1NzEucG5n/315x250%23c/zQYXSd.png",
-      "downloadable": false,
-      "author": "WelenWhite",
-      "free": true,
-      "animated": true
     },
     {
       "id": "threedassets:arcology-towers-and-skyways-connector-cases-a476800b",
@@ -631,6 +575,121 @@
         "usdz"
       ],
       "polyCount": 29988
+    },
+    {
+      "id": "sketchfab:19893c64442244d1bdb03ed96f36fb35",
+      "provider": "sketchfab",
+      "title": "Futuristic Sci-Fi Pipeline",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-19893c64442244d1bdb03ed96f36fb35",
+      "thumbnailUrl": "https://media.sketchfab.com/models/19893c64442244d1bdb03ed96f36fb35/thumbnails/171fe6b2169242138ca57722a8d86e3a/5a2ccf927a154e418a1d1c5402bea845.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29636
+    },
+    {
+      "id": "sketchfab:9f036e9cc4074d178de2e96cdc88c549",
+      "provider": "sketchfab",
+      "title": "Sci-Fi Barrel",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-9f036e9cc4074d178de2e96cdc88c549",
+      "thumbnailUrl": "https://media.sketchfab.com/models/9f036e9cc4074d178de2e96cdc88c549/thumbnails/c7dcc7f38079430cadbe93b75adef7fe/640417d17ec7441ab54ce8298c4d41da.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29908
+    },
+    {
+      "id": "sketchfab:5bffc79b46b644d7a814d0bb9ec61664",
+      "provider": "sketchfab",
+      "title": "Sci-fi container stackable",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-5bffc79b46b644d7a814d0bb9ec61664",
+      "thumbnailUrl": "https://media.sketchfab.com/models/5bffc79b46b644d7a814d0bb9ec61664/thumbnails/ebcb34f211e34ca89bdbdb93220b8ae4/05afbbb1406644d79447a8d74583db8b.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29952
+    },
+    {
+      "id": "blenderkit:39a58817-fba9-44ec-ab16-94b82429d2b7",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Ball Turret",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/39a58817-fba9-44ec-ab16-94b82429d2b7/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5bd6cf892c0b4a629c9233198ab1d647/files/thumbnail_babf8f53-5e9f-4346-b278-1318f47dfb4e.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Adam McAnderson",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 6554
+    },
+    {
+      "id": "sketchfab:1f7243125d164783819f1a2aff8391ca",
+      "provider": "sketchfab",
+      "title": "Spiral Sci-Fi Pipe",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1f7243125d164783819f1a2aff8391ca",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1f7243125d164783819f1a2aff8391ca/thumbnails/7a8beb7483214c8e858cad6e183f4616/d8759fbda74544a7bd3ce888939cf31e.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29564
     }
   ]
 }

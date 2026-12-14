@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-11T21:21:42.347Z",
+  "updatedAt": "2026-12-14T21:30:58.538Z",
   "assets": [
     {
       "id": "polyhaven:wood_table_001",
@@ -107,17 +107,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "itchio:juliovii/woodpk02",
-      "provider": "itchio",
-      "title": "Texture Pack: Wood 02",
-      "type": "texture",
-      "url": "https://juliovii.itch.io/woodpk02",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzUzODUxNDMuanBn/315x250%23c/EkB5%2B0.jpg",
-      "downloadable": false,
-      "author": "JulioVII",
-      "free": true
-    },
-    {
       "id": "polyhaven:wood_table_worn",
       "provider": "polyhaven",
       "title": "Wood Table Worn",
@@ -212,17 +201,6 @@
       },
       "free": true,
       "maxResolution": "4k"
-    },
-    {
-      "id": "itchio:owletrius/wood-texture-pack",
-      "provider": "itchio",
-      "title": "Wood Texture Pack",
-      "type": "texture",
-      "url": "https://owletrius.itch.io/wood-texture-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwNzY4MDUucG5n/315x250%23c/8lIDIn.png",
-      "downloadable": false,
-      "author": "Owletrius",
-      "free": true
     },
     {
       "id": "polyhaven:wood_floor",
@@ -681,6 +659,37 @@
         "blend"
       ],
       "maxResolution": "4k"
+    },
+    {
+      "id": "opengameart:free-texture-resource-pack-wood-structure-walls-and-textile",
+      "provider": "opengameart",
+      "title": "Free texture resource pack: wood, structure, walls and textile",
+      "type": "texture",
+      "url": "https://opengameart.org/content/free-texture-resource-pack-wood-structure-walls-and-textile",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/tex_prev_3.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "blenderkit:ad9e8552-2007-408d-82b2-cddcf8483b8c",
+      "provider": "blenderkit",
+      "title": "Brown Polished Oak Wood",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/ad9e8552-2007-408d-82b2-cddcf8483b8c/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2abe3ba94b5e46aab9a9aefd7aed402e/files/thumbnail_fcb61f15-82a6-4758-8075-0d44edba728c.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "yossif kh",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
     }
   ]
 }

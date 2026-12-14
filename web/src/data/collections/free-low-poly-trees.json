@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-09T18:21:27.085Z",
+  "updatedAt": "2026-12-14T21:30:20.886Z",
   "assets": [
     {
       "id": "blenderkit:72fac4cb-901c-4a48-8fc8-84a0baa0bd21",
@@ -311,7 +311,6 @@
       "url": "https://opengameart.org/content/low-poly-tree-pack",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/trees_6.png",
       "downloadable": true,
-      "author": "Broken Vector",
       "free": true,
       "formats": [
         "blend",

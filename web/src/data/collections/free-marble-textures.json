@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-01T23:03:48.773Z",
+  "updatedAt": "2026-12-14T21:30:24.228Z",
   "assets": [
     {
       "id": "polyhaven:marble_01",
@@ -530,17 +530,6 @@
       "free": true
     },
     {
-      "id": "itchio:tempisq/marble-palace-winter-pbr",
-      "provider": "itchio",
-      "title": "Marble Palace Winter PBR Materials",
-      "type": "material",
-      "url": "https://tempisq.itch.io/marble-palace-winter-pbr",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIyOTMzLnBuZw==/315x250%23c/XYHTsf.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "opengameart:real-marble-textures-collection-set-3-part-1",
       "provider": "opengameart",
       "title": "Real Marble Textures Collection - Set 3 Part-1",
@@ -558,17 +547,6 @@
       "url": "https://opengameart.org/content/real-marble-textures-collection-set-3-part-2",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Real%20marble%20set%203%20sharetextures%20free%20textures-2_0.jpg",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:tempisq/marble-palace-clear-pbr",
-      "provider": "itchio",
-      "title": "Marble Palace Clear PBR Materials",
-      "type": "material",
-      "url": "https://tempisq.itch.io/marble-palace-clear-pbr",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIyODkxLnBuZw==/315x250%23c/1k%2F2YX.png",
-      "downloadable": false,
-      "author": "tempisq",
       "free": true
     },
     {
@@ -603,17 +581,6 @@
       "free": true
     },
     {
-      "id": "itchio:tempisq/marble-palace-decay-pbr",
-      "provider": "itchio",
-      "title": "Marble Palace Decay PBR Materials",
-      "type": "material",
-      "url": "https://tempisq.itch.io/marble-palace-decay-pbr",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIzMTMxLnBuZw==/315x250%23c/8WaZDp.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "opengameart:4k-seamless-white-marble-stone-textures-public-domain",
       "provider": "opengameart",
       "title": "4k Seamless White Marble Stone Textures Public Domain",
@@ -624,12 +591,33 @@
       "free": true
     },
     {
-      "id": "threedtextures:green-marble-gold-encrusted-001",
-      "provider": "threedtextures",
-      "title": "Green Marble Gold Encrusted 001",
+      "id": "blenderkit:462fb5e3-3bea-452c-bca0-2c0f33ca8580",
+      "provider": "blenderkit",
+      "title": "Marble",
       "type": "material",
-      "url": "https://3dtextures.me/2026/09/02/green-marble-gold-encrusted-001/",
-      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2002.png?fit=600%2C800&ssl=1",
+      "url": "https://www.blendkit.com/asset-gallery-detail/462fb5e3-3bea-452c-bca0-2c0f33ca8580/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/76c309673c26400382ce031fdcf77739/files/thumbnail_79f7308d-f43d-4114-b946-0cfa7786c184.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "chroma 3D",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtexel:marble-surface-pbr-material-3",
+      "provider": "threedtexel",
+      "title": "Dark Green Marble Surface – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/marble-surface-pbr-material-3/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/11/Untitled_Sphere-Camera-64-768x768.webp",
       "downloadable": false,
       "license": {
         "name": "CC0",
@@ -637,7 +625,54 @@
         "commercialUse": true,
         "attributionRequired": false
       },
-      "free": true
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "polyhaven:marble_rock_03",
+      "provider": "polyhaven",
+      "title": "Marble Rock 03",
+      "type": "material",
+      "url": "https://polyhaven.com/a/marble_rock_03",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/marble_rock_03.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Amal Kumar",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:a226d255-cb53-4882-ba51-3a9f42e4921d",
+      "provider": "blenderkit",
+      "title": "Tiles Marble & Gold",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/a226d255-cb53-4882-ba51-3a9f42e4921d/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/23ddae03be554674b0145728d730d6c7/files/thumbnail_8299fe5c-82b8-4559-98d4-5c4efae3d878.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Julio Sillet",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
     }
   ]
 }

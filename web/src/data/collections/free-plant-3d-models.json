@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-09T18:21:47.518Z",
+  "updatedAt": "2026-12-14T21:30:40.171Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -97,17 +97,6 @@
       "free": true
     },
     {
-      "id": "itchio:kedco-assets/low-poly-3d-plant-game-ready",
-      "provider": "itchio",
-      "title": "Low Poly 3D Plant - Game Ready",
-      "type": "model",
-      "url": "https://kedco-assets.itch.io/low-poly-3d-plant-game-ready",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzc2NjkwODIucG5n/315x250%23c/opWJUl.png",
-      "downloadable": false,
-      "author": "Kedco Assets",
-      "free": true
-    },
-    {
       "id": "polyhaven:potted_plant_04",
       "provider": "polyhaven",
       "title": "Potted Plant 04",
@@ -193,17 +182,6 @@
       "free": true
     },
     {
-      "id": "itchio:tinytreats/house-plants",
-      "provider": "itchio",
-      "title": "Tiny Treats - House Plants set",
-      "type": "model",
-      "url": "https://tinytreats.itch.io/house-plants",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMjk3MDU1LnBuZw==/315x250%23c/%2FlmGLq.png",
-      "downloadable": false,
-      "author": "Tiny Treats",
-      "free": true
-    },
-    {
       "id": "polyhaven:potted_plant_01",
       "provider": "polyhaven",
       "title": "Potted Plant 01",
@@ -252,17 +230,6 @@
       "polyCount": 259185
     },
     {
-      "id": "itchio:aquamea/low-poly-plantpot",
-      "provider": "itchio",
-      "title": "Low Poly Plant Pot",
-      "type": "model",
-      "url": "https://aquamea.itch.io/low-poly-plantpot",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI2MDc1Njg1LnBuZw==/315x250%23c/SVURep.png",
-      "downloadable": false,
-      "author": "AquaMea",
-      "free": true
-    },
-    {
       "id": "polyhaven:nettle_plant",
       "provider": "polyhaven",
       "title": "Nettle Plant",
@@ -286,17 +253,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 46195
-    },
-    {
-      "id": "itchio:free-game-assets/free-desert-plants-3d-low-poly-pack",
-      "provider": "itchio",
-      "title": "Free Desert Plants 3D Low Poly Pack",
-      "type": "model",
-      "url": "https://free-game-assets.itch.io/free-desert-plants-3d-low-poly-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTg3MjkuanBn/315x250%23c/feMEi4.jpg",
-      "downloadable": false,
-      "author": "Free Game Assets (GUI, Sprite, Tilesets)",
-      "free": true
     },
     {
       "id": "polyhaven:weed_plant_02",
@@ -370,17 +326,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 32970
-    },
-    {
-      "id": "itchio:bl4nk-space/low-poly-plants",
-      "provider": "itchio",
-      "title": "Low-poly 3d plants pack",
-      "type": "model",
-      "url": "https://bl4nk-space.itch.io/low-poly-plants",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI0MTU3NjQwLnBuZw==/315x250%23c/7GMUUx.png",
-      "downloadable": false,
-      "author": "BL4NK_SPACE",
-      "free": true
     },
     {
       "id": "blenderkit:54987938-400a-4229-bc85-77cc2acfbccf",
@@ -673,17 +618,6 @@
       "polyCount": 738
     },
     {
-      "id": "itchio:liefz-lily/3d-plant-low-poly-asset",
-      "provider": "itchio",
-      "title": "3D Plant low-poly Asset",
-      "type": "model",
-      "url": "https://liefz-lily.itch.io/3d-plant-low-poly-asset",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0NDA5MzAyLnBuZw==/315x250%23c/xR5gnz.png",
-      "downloadable": false,
-      "author": "Liefz Lily",
-      "free": true
-    },
-    {
       "id": "cgtrader:hq-plants-bird-of-paradisebird-vase-set05",
       "provider": "cgtrader",
       "title": "HQ Plants Bird Of ParadiseBird Vase Set05",
@@ -722,6 +656,111 @@
         "obj"
       ],
       "polyCount": 802
+    },
+    {
+      "id": "polyfork:blue-lotus-plant-d1c92b",
+      "provider": "polyfork",
+      "title": "Blue Lotus Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/blue-lotus-plant-d1c92b",
+      "thumbnailUrl": "https://polyfork.dev/files/blue-lotus-plant-d1c92b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 620
+    },
+    {
+      "id": "opengameart:free-tropical-plant-02",
+      "provider": "opengameart",
+      "title": "Free Tropical Plant 02",
+      "type": "model",
+      "url": "https://opengameart.org/content/free-tropical-plant-02",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview01_3.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:maxtree-plant-models-vol-60-mesh",
+      "provider": "cgtrader",
+      "title": "Maxtree Plant Models Vol 60 - Mesh",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/plant/grass/maxtree-plant-models-vol-60-mesh",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/5p7JLMkPjKMwdDrjYAHKh9Un/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/MT_PM_V60_Scene_C1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "pdf",
+        "max",
+        "mat",
+        "ms",
+        "c4d",
+        "fbx"
+      ]
+    },
+    {
+      "id": "threedassets:pixel-modern-apartments-standing-plant-9d90c444",
+      "provider": "threedassets",
+      "title": "Standing Plant (Pixel Modern Apartments)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/pixel-modern-apartments-standing-plant-9d90c444",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/29825/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 264
+    },
+    {
+      "id": "sketchfab:5ddbfff038924d6480bef72795fa18fe",
+      "provider": "sketchfab",
+      "title": "CC0 チャノキ 茶🍵 Tea Plant, Camellia sinensis",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-5ddbfff038924d6480bef72795fa18fe",
+      "thumbnailUrl": "https://media.sketchfab.com/models/5ddbfff038924d6480bef72795fa18fe/thumbnails/626327efad234b2f9fa3698248bdf63c/dc6b601efeae4bd793c1e507b777a761.jpeg",
+      "downloadable": false,
+      "author": "ffish.asia / floraZia.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 1550790
+    },
+    {
+      "id": "opengameart:free-plant-pack",
+      "provider": "opengameart",
+      "title": "free plant pack",
+      "type": "model",
+      "url": "https://opengameart.org/content/free-plant-pack",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/plants_preview_1.png",
+      "downloadable": true,
+      "free": true
     }
   ]
 }

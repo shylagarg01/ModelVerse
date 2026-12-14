@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-12T20:01:53.600Z",
+  "updatedAt": "2026-12-14T21:30:45.277Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -635,17 +635,6 @@
       "free": true
     },
     {
-      "id": "itchio:jkxt/rust-heron",
-      "provider": "itchio",
-      "title": "Rust Heron",
-      "type": "texture",
-      "url": "https://jkxt.itch.io/rust-heron",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMDYzNzY1LnBuZw==/315x250%23c/Bb2h4A.png",
-      "downloadable": false,
-      "author": "JKXT",
-      "free": true
-    },
-    {
       "id": "blenderkit:f7102f34-4e59-4a9c-a563-e650d5315ccc",
       "provider": "blenderkit",
       "title": "Rusted Corroded Metal",
@@ -665,6 +654,31 @@
         "blend"
       ],
       "maxResolution": "4k"
+    },
+    {
+      "id": "polyhaven:rusty_metal_sheet",
+      "provider": "polyhaven",
+      "title": "Rusty Metal Sheet",
+      "type": "material",
+      "url": "https://polyhaven.com/a/rusty_metal_sheet",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/rusty_metal_sheet.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Amal Kumar",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "16k"
     }
   ]
 }

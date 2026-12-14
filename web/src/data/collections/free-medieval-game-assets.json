@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-09T18:21:33.379Z",
+  "updatedAt": "2026-12-14T21:30:30.742Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -65,17 +65,6 @@
       "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/medievalvillagemegakit.jpg",
       "downloadable": false,
       "author": "Quaternius",
-      "free": true
-    },
-    {
-      "id": "itchio:maxparata/medievaltown-monogon",
-      "provider": "itchio",
-      "title": "Voxel Medieval Town - monogon",
-      "type": "model",
-      "url": "https://maxparata.itch.io/medievaltown-monogon",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzEyNTg3ODEwLnBuZw==/315x250%23c/TdhVlm.png",
-      "downloadable": false,
-      "author": "monogon",
       "free": true
     },
     {
@@ -159,50 +148,6 @@
       "polyCount": 19362
     },
     {
-      "id": "itchio:alstrainfinite/medieval-swords",
-      "provider": "itchio",
-      "title": "Medieval Swords - PolyPack Asset",
-      "type": "pack",
-      "url": "https://alstrainfinite.itch.io/medieval-swords",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzY0NTgxODQucG5n/315x250%23c/WRYjV2.png",
-      "downloadable": false,
-      "author": "ALSTRA INFINITE",
-      "free": true
-    },
-    {
-      "id": "itchio:oco/medieval-fantasy-character-pack",
-      "provider": "itchio",
-      "title": "Medieval Fantasy Character Pack",
-      "type": "model",
-      "url": "https://oco.itch.io/medieval-fantasy-character-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIyMzgwMTIuZ2lm/315x250%23c/CEcset.gif",
-      "downloadable": false,
-      "author": "OcO",
-      "free": true
-    },
-    {
-      "id": "itchio:joszs/medieval-item-pack",
-      "provider": "itchio",
-      "title": "Joszs' Medieval Item Pack",
-      "type": "pack",
-      "url": "https://joszs.itch.io/medieval-item-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvNjcxOTAvNDY5MTYzLnBuZw==/315x250%23c/OvPkY0.png",
-      "downloadable": false,
-      "author": "Joszs",
-      "free": true
-    },
-    {
-      "id": "itchio:mtpixls/medieval-army-pack",
-      "provider": "itchio",
-      "title": "Medieval Army Pack",
-      "type": "pack",
-      "url": "https://mtpixls.itch.io/medieval-army-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIwNDMxNzMwLnBuZw==/315x250%23c/%2BjD6qe.png",
-      "downloadable": false,
-      "author": "MtPixls",
-      "free": true
-    },
-    {
       "id": "blenderkit:5d6c963e-7625-4ece-803a-3fa8327fba71",
       "provider": "blenderkit",
       "title": "Medieval Covered Wagon",
@@ -224,17 +169,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 105883
-    },
-    {
-      "id": "itchio:oco/medieval-fantasy-character-pack-6",
-      "provider": "itchio",
-      "title": "Medieval Fantasy Character Pack 6",
-      "type": "model",
-      "url": "https://oco.itch.io/medieval-fantasy-character-pack-6",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzEwODEzNjAwLmdpZg==/315x250%23c/M1fUDf.gif",
-      "downloadable": false,
-      "author": "OcO",
-      "free": true
     },
     {
       "id": "blenderkit:3b0fd85f-58f4-49bb-8d5a-cb39b2e0c207",
@@ -631,6 +565,122 @@
         "usdz"
       ],
       "polyCount": 30004
+    },
+    {
+      "id": "polyfork:medieval-japan-terrain-1e0bee",
+      "provider": "polyfork",
+      "title": "Medieval Japan Terrain",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/medieval-japan-terrain-1e0bee",
+      "thumbnailUrl": "https://polyfork.dev/files/medieval-japan-terrain-1e0bee/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 29192
+    },
+    {
+      "id": "polyfork:medieval-village-terrain-60051b",
+      "provider": "polyfork",
+      "title": "Medieval Village Terrain",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/medieval-village-terrain-60051b",
+      "thumbnailUrl": "https://polyfork.dev/files/medieval-village-terrain-60051b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 25328
+    },
+    {
+      "id": "opengameart:medieval-tavern",
+      "provider": "opengameart",
+      "title": "Medieval Tavern",
+      "type": "model",
+      "url": "https://opengameart.org/content/medieval-tavern",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/medium_4d8d5a8981cd92b01018745c08977102.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:free-old-medieval-house-building-4k-gameready-003",
+      "provider": "cgtrader",
+      "title": "FREE Old Medieval House Building 4K GameReady 003",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/historic-exterior/free-old-medieval-house-building-4k-gameready-003",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/PaoE8S1rciu1cbhuqXjaWqRn/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/003_1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "png",
+        "obj",
+        "fbx"
+      ]
+    },
+    {
+      "id": "threedassets:medieval-siege-and-castle-defence-castle-639472aa-starter-scene",
+      "provider": "threedassets",
+      "title": "Castle Wall Under Assault (Medieval Siege and Castle Defence)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-siege-and-castle-defence-castle-639472aa-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28895/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 28904
+    },
+    {
+      "id": "sketchfab:67b7a13298cc46d0abc359f9544d130e",
+      "provider": "sketchfab",
+      "title": "Scarecrow - Low Poly Medieval, CC0",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-67b7a13298cc46d0abc359f9544d130e",
+      "thumbnailUrl": "https://media.sketchfab.com/models/67b7a13298cc46d0abc359f9544d130e/thumbnails/d20eda2f14b149a28061549d2c4c648f/440c5e674a03472cab0efdaff273fabe.jpeg",
+      "downloadable": false,
+      "author": "Avramania",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 1714
     }
   ]
 }
