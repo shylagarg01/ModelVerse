@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-14T21:30:30.742Z",
+  "updatedAt": "2026-12-16T15:36:57.493Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -204,27 +204,6 @@
       "free": true
     },
     {
-      "id": "threedassets:medieval-monastery-and-scriptorium-compost-bay-c2835e90",
-      "provider": "threedassets",
-      "title": "Compost Bay (Medieval Monastery and Scriptorium)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-compost-bay-c2835e90",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/37429/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2348
-    },
-    {
       "id": "freestylized:asset_pack:medieval-weapons-01",
       "provider": "freestylized",
       "title": "Free Medieval Weapons 1",
@@ -271,7 +250,6 @@
       "url": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-wood-stack-dfc7f574",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/37428/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -293,27 +271,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/medium_31aa67fa73ab49854266dcfe56e55e91.jpg",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:medieval-mmo-starter-realm-canoe-15489e3c",
-      "provider": "threedassets",
-      "title": "Canoe (Medieval MMO Starter Realm)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-canoe-15489e3c",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28833/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 324
     },
     {
       "id": "freestylized:asset_pack:medieval-props-01",
@@ -365,27 +322,6 @@
       "free": true
     },
     {
-      "id": "threedassets:medieval-mmo-starter-realm-ferry-raft-6b875923",
-      "provider": "threedassets",
-      "title": "Ferry Raft (Medieval MMO Starter Realm)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-ferry-raft-6b875923",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28835/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 672
-    },
-    {
       "id": "opengameart:medieval-props-textured",
       "provider": "opengameart",
       "title": "Medieval Props textured",
@@ -394,27 +330,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/rts_props_preview.png",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:medieval-watermill-and-granary-watermill-landscape-bas-b30f7408",
-      "provider": "threedassets",
-      "title": "Watermill Landscape Base (Medieval Watermill and Granary)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-watermill-and-granary-watermill-landscape-bas-b30f7408",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/31460/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 11780
     },
     {
       "id": "sketchfab:3edbe61c816b4acca6913fb404639cf5",
@@ -523,27 +438,6 @@
       "free": true
     },
     {
-      "id": "threedassets:medieval-watermill-and-granary-grain-delivery-cart-b9f73ab5",
-      "provider": "threedassets",
-      "title": "Grain Delivery Cart (Medieval Watermill and Granary)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-watermill-and-granary-grain-delivery-cart-b9f73ab5",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/31459/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 11200
-    },
-    {
       "id": "sketchfab:25410fde239341a9bed5279b31778855",
       "provider": "sketchfab",
       "title": "Worn Medieval Bench",
@@ -639,27 +533,6 @@
       ]
     },
     {
-      "id": "threedassets:medieval-siege-and-castle-defence-castle-639472aa-starter-scene",
-      "provider": "threedassets",
-      "title": "Castle Wall Under Assault (Medieval Siege and Castle Defence)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-siege-and-castle-defence-castle-639472aa-starter-scene",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28895/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 28904
-    },
-    {
       "id": "sketchfab:67b7a13298cc46d0abc359f9544d130e",
       "provider": "sketchfab",
       "title": "Scarecrow - Low Poly Medieval, CC0",
@@ -681,6 +554,108 @@
         "usdz"
       ],
       "polyCount": 1714
+    },
+    {
+      "id": "threedassets:medieval-castle-construction-castle-siege-camp-294a67fb",
+      "provider": "threedassets",
+      "title": "Castle Siege Camp (Medieval Castle Construction)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-castle-construction-castle-siege-camp-294a67fb",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23510/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 3792
+    },
+    {
+      "id": "threedassets:medieval-rts-faction-buildings-kingdom-military-camp-f43ead3d",
+      "provider": "threedassets",
+      "title": "Kingdom Military Camp (Medieval RTS Faction Buildings)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-rts-faction-buildings-kingdom-military-camp-f43ead3d",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/25004/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 5236
+    },
+    {
+      "id": "itchio:maxparata/medievaltown-monogon",
+      "provider": "itchio",
+      "title": "Voxel Medieval Town - monogon",
+      "type": "model",
+      "url": "https://maxparata.itch.io/medievaltown-monogon",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzEyNTg3ODEwLnBuZw==/315x250%23c/TdhVlm.png",
+      "downloadable": false,
+      "author": "monogon",
+      "free": true
+    },
+    {
+      "id": "threedassets:medieval-castle-construction-castle-connector-cases-2abdad3c",
+      "provider": "threedassets",
+      "title": "Castle Connector Cases (Medieval Castle Construction)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-castle-construction-castle-connector-cases-2abdad3c",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23509/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 912
+    },
+    {
+      "id": "threedassets:medieval-rts-faction-buildings-kingdom-e-d793ddc5-starter-scene",
+      "provider": "threedassets",
+      "title": "Kingdom Economic Centre (Medieval RTS Faction Buildings)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-rts-faction-buildings-kingdom-e-d793ddc5-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/25003/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 7808
+    },
+    {
+      "id": "itchio:alstrainfinite/medieval-swords",
+      "provider": "itchio",
+      "title": "Medieval Swords - PolyPack Asset",
+      "type": "pack",
+      "url": "https://alstrainfinite.itch.io/medieval-swords",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzY0NTgxODQucG5n/315x250%23c/WRYjV2.png",
+      "downloadable": false,
+      "author": "ALSTRA INFINITE",
+      "free": true
     }
   ]
 }

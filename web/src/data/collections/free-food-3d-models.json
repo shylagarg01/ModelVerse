@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-13T19:27:38.815Z",
+  "updatedAt": "2026-12-16T15:36:37.510Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -447,7 +447,6 @@
       "url": "https://3dassets.dev/assets/pets-and-companions-hd-feeding-bowls-f3651043",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28175/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -501,7 +500,6 @@
       "url": "https://3dassets.dev/assets/pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27981/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -522,7 +520,6 @@
       "url": "https://3dassets.dev/assets/street-food-market-and-food-trucks-food-truck-serving--504d5172",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/34278/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -558,28 +555,6 @@
         "usdz"
       ],
       "polyCount": 64000
-    },
-    {
-      "id": "threedassets:street-food-market-and-food-trucks-food-truck-yellow-l-8a47eb0f",
-      "provider": "threedassets",
-      "title": "Food Truck Yellow Livery (Street Food Market and Food Trucks)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/street-food-market-and-food-trucks-food-truck-yellow-l-8a47eb0f",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/34276/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 868,
-      "animated": true
     },
     {
       "id": "sketchfab:8f45c5ab58794f4faca0c242f89fdf22",
@@ -722,6 +697,17 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "itchio:vaelntn/food-resources-demo-pack",
+      "provider": "itchio",
+      "title": "Food & Resources Demo Pack - 10 Free Stylized 3D Food & Resource Items",
+      "type": "model",
+      "url": "https://vaelntn.itch.io/food-resources-demo-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNjMxMzUyLnBuZw==/315x250%23c/pAdyDo.png",
+      "downloadable": false,
+      "author": "VaelNTN",
       "free": true
     }
   ]

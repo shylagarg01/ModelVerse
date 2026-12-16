@@ -14,7 +14,7 @@
       "visualization"
     ]
   },
-  "updatedAt": "2026-12-14T21:30:47.464Z",
+  "updatedAt": "2026-12-16T15:37:19.396Z",
   "assets": [
     {
       "id": "blenderkit:e11a1a26-1a62-448e-8499-9f78b2fab69e",
@@ -96,48 +96,6 @@
       "free": true
     },
     {
-      "id": "threedassets:arcology-towers-and-skyways-connector-cases-a476800b",
-      "provider": "threedassets",
-      "title": "Connector Cases (Sci-Fi City Towers and Skyways)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-connector-cases-a476800b",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23283/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 39578
-    },
-    {
-      "id": "threedassets:arcology-towers-and-skyways-street-deck-plaza-c373f429",
-      "provider": "threedassets",
-      "title": "Street Deck Plaza (Sci-Fi City Towers and Skyways)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-street-deck-plaza-c373f429",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23282/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 14634
-    },
-    {
       "id": "threedassets:arcology-towers-and-skyways-three-tower--b27ca724-starter-scene",
       "provider": "threedassets",
       "title": "Three Tower Arcology Block (Sci-Fi City Towers and Skyways)",
@@ -145,7 +103,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-three-tower--b27ca724-starter-scene",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23281/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -166,7 +123,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-vertical-wind-turbine-744ae1e7",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23280/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -187,7 +143,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-algae-panel-wall-8660932c",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23279/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -208,7 +163,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-hanging-garden-planter-0a31c0d8",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23278/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -229,7 +183,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-ring-turbine-b2da6d18",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23277/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -250,7 +203,6 @@
       "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-courier-drone-8491fcf3",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23276/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -690,6 +642,46 @@
         "usdz"
       ],
       "polyCount": 29564
+    },
+    {
+      "id": "threedassets:arcology-towers-and-skyways-bollard-row-3cf1b14a",
+      "provider": "threedassets",
+      "title": "Deck Bollard Row (Sci-Fi City Towers and Skyways)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-bollard-row-3cf1b14a",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23272/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 568
+    },
+    {
+      "id": "threedassets:arcology-towers-and-skyways-seating-cluster-cb4e5757",
+      "provider": "threedassets",
+      "title": "Plaza Seating Cluster (Sci-Fi City Towers and Skyways)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-seating-cluster-cb4e5757",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23269/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 926
     }
   ]
 }

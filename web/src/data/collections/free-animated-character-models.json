@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-13T19:27:14.804Z",
+  "updatedAt": "2026-12-16T15:36:15.529Z",
   "assets": [
     {
       "id": "kenney:animated-characters-protagonists",
@@ -45,7 +45,7 @@
       "title": "Animated Characters Retro",
       "type": "model",
       "url": "https://kenney.nl/assets/animated-characters-retro",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1670690130/preview-400x.png",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1797425568/preview-400x.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
@@ -114,7 +114,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-cocoa-90dbb0a8",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27624/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -136,7 +135,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-kelp-a6fc00f2",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27620/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -158,7 +156,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-cloud-594f2b37",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27612/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -180,7 +177,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-ember-b0bd440f",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27616/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -202,7 +198,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-plum-967c0b8a",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27608/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -224,7 +219,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-yuzu-e5cfc031",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27604/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -246,7 +240,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-pebble-e445258c",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27600/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -268,7 +261,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-moss-01f54980",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27597/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -290,7 +282,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-cocoa-squashed-acbe93fc",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27625/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -312,7 +303,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-kelp-squashed-786b3d76",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27622/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -334,7 +324,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-cloud-squashed-840372dd",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27613/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -356,7 +345,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-ember-squashed-ab2bea9e",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27617/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -378,7 +366,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-plum-squashed-2da4d2cd",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27610/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -400,7 +387,6 @@
       "url": "https://3dassets.dev/assets/jelly-friends-playroom-jelly-yuzu-squashed-0e56d6ff",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27606/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

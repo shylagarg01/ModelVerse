@@ -12,7 +12,7 @@
       "dungeon and dragons"
     ]
   },
-  "updatedAt": "2026-12-12T20:01:11.645Z",
+  "updatedAt": "2026-12-16T15:36:33.878Z",
   "assets": [
     {
       "id": "blenderkit:bb93c779-bf60-439b-96d2-99167435443d",
@@ -207,7 +207,6 @@
       "url": "https://3dassets.dev/assets/dungeon-room-builder-three-room-dungeon-f16c3a34-starter-scene",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/25883/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -228,7 +227,6 @@
       "url": "https://3dassets.dev/assets/dungeon-room-builder-dungeon-connector-cases-42e6c9dc",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/25884/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -249,7 +247,6 @@
       "url": "https://3dassets.dev/assets/ember-quest-dungeon-wall-module",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/313/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -293,27 +290,6 @@
       "free": true
     },
     {
-      "id": "threedassets:dwarven-runeforge-dungeon-dwarven-runeforge-dungeon-gu-eac6202f",
-      "provider": "threedassets",
-      "title": "Anvil guild crest monument (Dwarven Runeforge Dungeon)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/dwarven-runeforge-dungeon-dwarven-runeforge-dungeon-gu-eac6202f",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28616/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 888
-    },
-    {
       "id": "opengameart:modular-dungeon-2-3d-models",
       "provider": "opengameart",
       "title": "Modular Dungeon 2 - 3D Models",
@@ -331,7 +307,6 @@
       "url": "https://3dassets.dev/assets/dwarven-runeforge-dungeon-dwarven-runeforge-dungeon-sl-6bb40c26",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28615/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -362,7 +337,6 @@
       "url": "https://3dassets.dev/assets/dungeon-room-builder-bench-59b6b808",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/25860/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -451,7 +425,6 @@
       "url": "https://3dassets.dev/assets/dungeon-room-builder-door-iron-3c2d55e9",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/25807/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -571,6 +544,23 @@
         "fbx",
         "gltf"
       ]
+    },
+    {
+      "id": "kenney:mini-dungeon",
+      "provider": "kenney",
+      "title": "Mini Dungeon",
+      "type": "model",
+      "url": "https://kenney.nl/assets/mini-dungeon",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/mini-dungeon/5b23e91c6e-1785314288/sample-400x.png",
+      "downloadable": true,
+      "author": "Kenney",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
     }
   ]
 }

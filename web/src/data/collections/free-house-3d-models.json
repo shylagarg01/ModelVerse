@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-09T18:21:20.819Z",
+  "updatedAt": "2026-12-16T15:36:51.273Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -146,7 +146,6 @@
       "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-timber-house-small-25223f49",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28757/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -179,7 +178,6 @@
       "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-timber-house-large-4ffa48c3",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28760/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -203,28 +201,6 @@
       "downloadable": false,
       "author": "Free Game Assets (GUI, Sprite, Tilesets)",
       "free": true
-    },
-    {
-      "id": "threedassets:greek-island-village-and-harbour-cube-house-wide-6bc5d91a",
-      "provider": "threedassets",
-      "title": "Cube House Wide (Greek Island Village and Harbour)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/greek-island-village-and-harbour-cube-house-wide-6bc5d91a",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/37064/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 4712,
-      "animated": true
     },
     {
       "id": "opengameart:modular-house-3d-models",
@@ -269,28 +245,6 @@
       "polyCount": 1
     },
     {
-      "id": "threedassets:greek-island-village-and-harbour-cube-house-medium-2499b4b8",
-      "provider": "threedassets",
-      "title": "Cube House Medium (Greek Island Village and Harbour)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/greek-island-village-and-harbour-cube-house-medium-2499b4b8",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/37063/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 4532,
-      "animated": true
-    },
-    {
       "id": "opengameart:modular-medieval-house-pack-03",
       "provider": "opengameart",
       "title": "Modular Medieval House Pack 03",
@@ -318,7 +272,6 @@
       "url": "https://3dassets.dev/assets/voxel-city-districts-garage-house-6fa7e8ae",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/24770/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -349,7 +302,6 @@
       "url": "https://3dassets.dev/assets/korean-hanok-village-and-street-village-gate-house-94dd896b",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/38032/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -381,7 +333,6 @@
       "url": "https://3dassets.dev/assets/viking-age-longhouse-and-longship-turf-pit-house-0d532fe1",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/30175/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -456,7 +407,6 @@
       "url": "https://3dassets.dev/assets/feudal-japan-castle-town-bath-house-f3524f03",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/26209/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -615,6 +565,54 @@
       ],
       "maxResolution": "4k",
       "polyCount": 4738
+    },
+    {
+      "id": "polyfork:small-detached-house-36b4fa",
+      "provider": "polyfork",
+      "title": "Small Detached House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/small-detached-house-36b4fa",
+      "thumbnailUrl": "https://polyfork.dev/files/small-detached-house-36b4fa/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2122,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:larger-detached-house-006295",
+      "provider": "polyfork",
+      "title": "Larger Detached House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/larger-detached-house-006295",
+      "thumbnailUrl": "https://polyfork.dev/files/larger-detached-house-006295/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2331,
+      "rigged": true
     }
   ]
 }

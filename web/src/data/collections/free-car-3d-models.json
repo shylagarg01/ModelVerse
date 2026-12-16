@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-11-29T13:43:35.384Z",
+  "updatedAt": "2026-12-16T15:36:28.934Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -217,28 +217,6 @@
       "free": true
     },
     {
-      "id": "threedassets:stock-car-oval-speedway-stock-car-damaged-6a429ea6",
-      "provider": "threedassets",
-      "title": "Stock car with crumpled quarter (Stock Car Oval Speedway)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/stock-car-oval-speedway-stock-car-damaged-6a429ea6",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/16955/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 7716,
-      "animated": true
-    },
-    {
       "id": "threedassets:stock-car-oval-speedway-sprint-wing-removed-e0e73315",
       "provider": "threedassets",
       "title": "Sprint car with wing removed (Stock Car Oval Speedway)",
@@ -246,7 +224,6 @@
       "url": "https://3dassets.dev/assets/stock-car-oval-speedway-sprint-wing-removed-e0e73315",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/16956/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -268,7 +245,6 @@
       "url": "https://3dassets.dev/assets/grand-prix-circuit-and-open-wheel-car-wheels-off-38611f74",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/15249/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -672,6 +648,27 @@
         "jpg",
         "obj"
       ]
+    },
+    {
+      "id": "threedassets:stock-car-oval-speedway-winged-sprint-car-940c0061",
+      "provider": "threedassets",
+      "title": "Winged sprint car (Stock Car Oval Speedway)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/stock-car-oval-speedway-winged-sprint-car-940c0061",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/16899/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 6508,
+      "animated": true
     }
   ]
 }

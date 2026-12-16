@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-16T00:42:03.754Z",
+  "updatedAt": "2026-12-16T15:36:53.880Z",
   "assets": [
     {
       "id": "blenderkit:72fac4cb-901c-4a48-8fc8-84a0baa0bd21",
@@ -270,7 +270,6 @@
       "url": "https://3dassets.dev/assets/wipe-day-survival-island-pine-tree-dfc88d2b",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27427/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -461,7 +460,6 @@
       "url": "https://3dassets.dev/assets/wipe-day-survival-island-dead-tree-c66812b4",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27431/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
