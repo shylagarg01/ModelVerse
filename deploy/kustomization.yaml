@@ -16,4 +16,4 @@ resources:
   - servicemonitor.yaml
 images:
   - name: ghcr.io/shylagarg01/modelverse
-    newTag: sha-4559d473122dfc58e71c4fd9445c4ad0ca7a2864
+    newTag: sha-97ff39b8dfad318bacbad2a93bb0bd374abc9c5b
