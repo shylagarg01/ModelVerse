@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-09T18:20:56.244Z",
+  "updatedAt": "2026-12-18T10:45:57.875Z",
   "assets": [
     {
       "id": "polyhaven:concrete_floor_worn_001",
@@ -459,17 +459,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "itchio:juliovii/fmp-stylized-concrete",
-      "provider": "itchio",
-      "title": "Materials Stylized Concrete",
-      "type": "material",
-      "url": "https://juliovii.itch.io/fmp-stylized-concrete",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI3OTAyNzUyLmpwZw==/315x250%23c/Yj59MU.jpg",
-      "downloadable": false,
-      "author": "JulioVII",
-      "free": true
-    },
-    {
       "id": "threedtextures:concrete-wall-015",
       "provider": "threedtextures",
       "title": "Concrete Wall 015",
@@ -615,14 +604,14 @@
       "free": true
     },
     {
-      "id": "blenderkit:e30e5153-a282-4b03-9ea3-130977a8e1f2",
+      "id": "blenderkit:00100b6c-4b2e-4479-ad8d-183cd6a2b33e",
       "provider": "blenderkit",
       "title": "Procedural Polished Concrete",
       "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/e30e5153-a282-4b03-9ea3-130977a8e1f2/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/60e1b09c4a0946e3b47a4d4b3855ebc8/files/thumbnail_10d24ebd-4573-4883-89a4-dabc47482d1f.png.512x512_q85_crop-%2C.png",
+      "url": "https://www.blendkit.com/asset-gallery-detail/00100b6c-4b2e-4479-ad8d-183cd6a2b33e/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/d28ba068691f456d9295d807f9c73a71/files/thumbnail_2692b855-9b73-405c-9aeb-8e36fded19f3.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
-      "author": "AR3Designs Digital Design Services",
+      "author": "Matheus Godoi",
       "license": {
         "name": "Royalty Free",
         "url": "https://www.blendkit.com/docs/licenses/",
@@ -633,6 +622,22 @@
       "formats": [
         "blend"
       ]
+    },
+    {
+      "id": "freestylized:material:concrete_slab_06",
+      "provider": "freestylized",
+      "title": "Concrete Slabs 06",
+      "type": "material",
+      "url": "https://freestylized.com/material/concrete_slab_06/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/05/concrete_slabs_06_preview_hex151515_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
     }
   ]
 }
