@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-16T15:36:51.273Z",
+  "updatedAt": "2026-12-20T10:22:52.784Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -63,17 +63,6 @@
       "free": true
     },
     {
-      "id": "itchio:maschiat/house-3d-model",
-      "provider": "itchio",
-      "title": "House + Bakery 3D model",
-      "type": "model",
-      "url": "https://maschiat.itch.io/house-3d-model",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzE2MjUyNTgxLnBuZw==/315x250%23c/jRHNb7.png",
-      "downloadable": false,
-      "author": "maschiaT",
-      "free": true
-    },
-    {
       "id": "blenderkit:d9e6e67f-9896-4eaa-a151-38e021845f73",
       "provider": "blenderkit",
       "title": "The House on the Hill",
@@ -102,17 +91,6 @@
       "url": "https://opengameart.org/content/modular-medieval-house-pack-04",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/houses00_4.png",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:geminivillain/cute-simple-house-3d",
-      "provider": "itchio",
-      "title": "Cute & Simple House 3D",
-      "type": "model",
-      "url": "https://geminivillain.itch.io/cute-simple-house-3d",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI1NTMwNjkyLnBuZw==/315x250%23c/bfNV21.png",
-      "downloadable": false,
-      "author": "GeminiVillain",
       "free": true
     },
     {
@@ -160,17 +138,6 @@
       "animated": true
     },
     {
-      "id": "itchio:kedco-assets/stylized-house-3d-model",
-      "provider": "itchio",
-      "title": "Stylized House 3D Model",
-      "type": "model",
-      "url": "https://kedco-assets.itch.io/stylized-house-3d-model",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzg3NTA3MDUucG5n/315x250%23c/4w2Zxa.png",
-      "downloadable": false,
-      "author": "Kedco Assets",
-      "free": true
-    },
-    {
       "id": "threedassets:medieval-mmo-starter-realm-timber-house-large-4ffa48c3",
       "provider": "threedassets",
       "title": "Timber House Large (Medieval MMO Starter Realm)",
@@ -192,17 +159,6 @@
       "animated": true
     },
     {
-      "id": "itchio:free-game-assets/free-elf-house-3d-low-poly-pack",
-      "provider": "itchio",
-      "title": "Free Elf House 3D Low Poly Pack",
-      "type": "model",
-      "url": "https://free-game-assets.itch.io/free-elf-house-3d-low-poly-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzUwMDI1MjAuanBn/315x250%23c/50dwBz.jpg",
-      "downloadable": false,
-      "author": "Free Game Assets (GUI, Sprite, Tilesets)",
-      "free": true
-    },
-    {
       "id": "opengameart:modular-house-3d-models",
       "provider": "opengameart",
       "title": "Modular House - 3D Models",
@@ -210,17 +166,6 @@
       "url": "https://opengameart.org/content/modular-house-3d-models",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/house01.jpg",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:inferunt/the-little-things-tin-cab-house-3d-environment",
-      "provider": "itchio",
-      "title": "Scavenger Tin Can house 3D Environment",
-      "type": "model",
-      "url": "https://inferunt.itch.io/the-little-things-tin-cab-house-3d-environment",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzUwMzg0NTEucG5n/315x250%23c/YxOgp8.png",
-      "downloadable": false,
-      "author": "Inferunt",
       "free": true
     },
     {
@@ -344,17 +289,6 @@
         "glb"
       ],
       "polyCount": 15208
-    },
-    {
-      "id": "itchio:nnooaahh0883/3d-low-poly-3d-house-tileset",
-      "provider": "itchio",
-      "title": "Modular 3d Low Poly 3d house tileset",
-      "type": "model",
-      "url": "https://nnooaahh0883.itch.io/3d-low-poly-3d-house-tileset",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI0MTAyNTc1LnBuZw==/315x250%23c/UlqbQS.png",
-      "downloadable": false,
-      "author": "NNOOAAHH0883",
-      "free": true
     },
     {
       "id": "opengameart:modular-medieval-house-pack-06",
@@ -500,17 +434,6 @@
       "polyCount": 1127642
     },
     {
-      "id": "itchio:duskrot/basic-house-3d",
-      "provider": "itchio",
-      "title": "basic house 3D",
-      "type": "model",
-      "url": "https://duskrot.itch.io/basic-house-3d",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4MzY2Njg1LnBuZw==/315x250%23c/Db7qef.png",
-      "downloadable": false,
-      "author": "Duskrot",
-      "free": true
-    },
-    {
       "id": "cgtrader:simple-house-004",
       "provider": "cgtrader",
       "title": "Simple House 004",
@@ -612,6 +535,160 @@
         "obj"
       ],
       "polyCount": 2331,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:beaux-arts-granite-clock-8bd713",
+      "provider": "polyfork",
+      "title": "Custom House, The Bund, Shanghai",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713",
+      "thumbnailUrl": "https://polyfork.dev/files/beaux-arts-granite-clock-8bd713/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3927
+    },
+    {
+      "id": "polyfork:japanese-suburban-house-0d0479",
+      "provider": "polyfork",
+      "title": "Japanese Suburban House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/japanese-suburban-house-0d0479",
+      "thumbnailUrl": "https://polyfork.dev/files/japanese-suburban-house-0d0479/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2788,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:christmas-storybook-iced-gingerbread-house-ae97e043",
+      "provider": "threedassets",
+      "title": "Iced gingerbread house (Christmas Storybook)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/christmas-storybook-iced-gingerbread-house-ae97e043",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/18764/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1896
+    },
+    {
+      "id": "threedassets:storybook-christmas-market-iced-gingerbread-house-4dfd219b",
+      "provider": "threedassets",
+      "title": "Iced Gingerbread House (Storybook Christmas Market)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/storybook-christmas-market-iced-gingerbread-house-4dfd219b",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19722/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 3316
+    },
+    {
+      "id": "threedassets:feudal-japan-castle-town-tea-house-a168f962",
+      "provider": "threedassets",
+      "title": "Tea House (Feudal Japan Castle Town)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/feudal-japan-castle-town-tea-house-a168f962",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26208/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 3716
+    },
+    {
+      "id": "polyfork:fountain-house-cbda2f",
+      "provider": "polyfork",
+      "title": "Fountain House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/fountain-house-cbda2f",
+      "thumbnailUrl": "https://polyfork.dev/files/fountain-house-cbda2f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2796
+    },
+    {
+      "id": "polyfork:modern-cube-house-453bc4",
+      "provider": "polyfork",
+      "title": "Modern Cube House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/modern-cube-house-453bc4",
+      "thumbnailUrl": "https://polyfork.dev/files/modern-cube-house-453bc4/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 935,
       "rigged": true
     }
   ]

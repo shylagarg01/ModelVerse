@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-16T15:36:53.880Z",
+  "updatedAt": "2026-12-20T10:22:55.411Z",
   "assets": [
     {
       "id": "blenderkit:72fac4cb-901c-4a48-8fc8-84a0baa0bd21",
@@ -32,17 +32,6 @@
       "polyCount": 82
     },
     {
-      "id": "itchio:mark-auman/low-poly-trees-asset-pack",
-      "provider": "itchio",
-      "title": "Low-Poly Trees Asset Pack",
-      "type": "model",
-      "url": "https://mark-auman.itch.io/low-poly-trees-asset-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzg0Njc5NjQucG5n/315x250%23c/ji061u.png",
-      "downloadable": false,
-      "author": "Aumarka",
-      "free": true
-    },
-    {
       "id": "quaternius:stylizedtree",
       "provider": "quaternius",
       "title": "Stylized Tree Pack",
@@ -51,50 +40,6 @@
       "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/stylizedtree.jpg",
       "downloadable": false,
       "author": "Quaternius",
-      "free": true
-    },
-    {
-      "id": "itchio:indieriffic/low-poly-tree-pack",
-      "provider": "itchio",
-      "title": "Low Poly Tree Pack Smooth",
-      "type": "model",
-      "url": "https://indieriffic.itch.io/low-poly-tree-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzQ5NDA1NDIucG5n/315x250%23c/IwX7q6.png",
-      "downloadable": false,
-      "author": "CBsix",
-      "free": true
-    },
-    {
-      "id": "itchio:indieriffic/low-poly-tree-pack-flat",
-      "provider": "itchio",
-      "title": "Low Poly Tree Pack Flat",
-      "type": "model",
-      "url": "https://indieriffic.itch.io/low-poly-tree-pack-flat",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzQ5NDA2MDcucG5n/315x250%23c/eXA5J9.png",
-      "downloadable": false,
-      "author": "CBsix",
-      "free": true
-    },
-    {
-      "id": "itchio:gros-coquin/low-poly-trees-and-rocks",
-      "provider": "itchio",
-      "title": "Low poly trees and rocks",
-      "type": "model",
-      "url": "https://gros-coquin.itch.io/low-poly-trees-and-rocks",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzQ1NDYyMzkuanBn/315x250%23c/B6iuGj.jpg",
-      "downloadable": false,
-      "author": "Gros coquin",
-      "free": true
-    },
-    {
-      "id": "itchio:divby00/low-poly-tree",
-      "provider": "itchio",
-      "title": "Low Poly Forest - Trees / Stones",
-      "type": "model",
-      "url": "https://divby00.itch.io/low-poly-tree",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIwNzMwMjUuZ2lm/315x250%23c/nROhGG.gif",
-      "downloadable": false,
-      "author": "divby00",
       "free": true
     },
     {
@@ -252,17 +197,6 @@
       "polyCount": 660
     },
     {
-      "id": "itchio:qwerxia/low-poly-trees-nature-props",
-      "provider": "itchio",
-      "title": "Low Poly Trees / Nature Props",
-      "type": "model",
-      "url": "https://qwerxia.itch.io/low-poly-trees-nature-props",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI3Mjk0OTk5LnBuZw==/315x250%23c/3NSzQD.png",
-      "downloadable": false,
-      "author": "QWERXIA",
-      "free": true
-    },
-    {
       "id": "threedassets:wipe-day-survival-island-pine-tree-dfc88d2b",
       "provider": "threedassets",
       "title": "Pine Tree (Wipe Day Survival Island)",
@@ -310,7 +244,6 @@
       "url": "https://opengameart.org/content/low-poly-tree-pack",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/trees_6.png",
       "downloadable": true,
-      "author": "Broken Vector",
       "free": true,
       "formats": [
         "blend",
@@ -473,17 +406,6 @@
       "polyCount": 300
     },
     {
-      "id": "itchio:riclmbr/low-poly-trees-pack",
-      "provider": "itchio",
-      "title": "Low Poly Trees Pack",
-      "type": "model",
-      "url": "https://riclmbr.itch.io/low-poly-trees-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwMzkxMzk0LnBuZw==/315x250%23c/OFipVg.png",
-      "downloadable": false,
-      "author": "Riclmbr",
-      "free": true
-    },
-    {
       "id": "opengameart:low-poly-strange-palm-trees",
       "provider": "opengameart",
       "title": "Low Poly Strange Palm Trees",
@@ -602,6 +524,160 @@
         "usdz"
       ],
       "polyCount": 28389
+    },
+    {
+      "id": "sketchfab:c109ffb4f11244baaabc87289407ae88",
+      "provider": "sketchfab",
+      "title": "Snow Pine Tree Stylized Low Poly - Free CC0",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-c109ffb4f11244baaabc87289407ae88",
+      "thumbnailUrl": "https://media.sketchfab.com/models/c109ffb4f11244baaabc87289407ae88/thumbnails/d1634382992643be8087f4e902699bf5/e21644ed3f254e71834c0ee7133d0a67.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 28546
+    },
+    {
+      "id": "cgtrader:low-poly-tree-series-8-blender-3d-model",
+      "provider": "cgtrader",
+      "title": "Low Poly Tree Series 8 Blender 3D Model",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/plant/other/low-poly-tree-series-8-blender-3d-model",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/19x9ck8j8lsssxok5333iz5xn9pj/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/TL8Front0001.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "abc",
+        "fbx",
+        "usd",
+        "ply",
+        "obj",
+        "gltf"
+      ]
+    },
+    {
+      "id": "sketchfab:a385e0d4ee6a46219af681dec3eccbce",
+      "provider": "sketchfab",
+      "title": "Decorated Christmas Tree - CC0 Low Poly",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-a385e0d4ee6a46219af681dec3eccbce",
+      "thumbnailUrl": "https://media.sketchfab.com/models/a385e0d4ee6a46219af681dec3eccbce/thumbnails/f3a3c5d50a144263b1c3c18188b80c0f/20464614924b4446bbf626227d32b710.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29724
+    },
+    {
+      "id": "threedassets:medieval-mmo-starter-realm-willow-tree-e1efef2c",
+      "provider": "threedassets",
+      "title": "Willow Tree (Medieval MMO Starter Realm)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-willow-tree-e1efef2c",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28780/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 564
+    },
+    {
+      "id": "polyfork:lineside-tree-97e02a",
+      "provider": "polyfork",
+      "title": "Lineside Tree",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/lineside-tree-97e02a",
+      "thumbnailUrl": "https://polyfork.dev/files/lineside-tree-97e02a/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 469,
+      "rigged": true
+    },
+    {
+      "id": "sketchfab:20b8949125ca484288b559e830da7f6b",
+      "provider": "sketchfab",
+      "title": "Decorated Low-Poly Christmas Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-20b8949125ca484288b559e830da7f6b",
+      "thumbnailUrl": "https://media.sketchfab.com/models/20b8949125ca484288b559e830da7f6b/thumbnails/741cceebeda54bbbafbcfc01cdd7436a/4ac5a68431094c668d2858ce127df781.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29907
+    },
+    {
+      "id": "polyfork:orchard-apple-tree-b21f85",
+      "provider": "polyfork",
+      "title": "Orchard Apple Tree",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/orchard-apple-tree-b21f85",
+      "thumbnailUrl": "https://polyfork.dev/files/orchard-apple-tree-b21f85/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 736
     }
   ]
 }

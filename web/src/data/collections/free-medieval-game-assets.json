@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-16T15:36:57.493Z",
+  "updatedAt": "2026-12-20T10:22:59.968Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -596,17 +596,6 @@
       "polyCount": 5236
     },
     {
-      "id": "itchio:maxparata/medievaltown-monogon",
-      "provider": "itchio",
-      "title": "Voxel Medieval Town - monogon",
-      "type": "model",
-      "url": "https://maxparata.itch.io/medievaltown-monogon",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzEyNTg3ODEwLnBuZw==/315x250%23c/TdhVlm.png",
-      "downloadable": false,
-      "author": "monogon",
-      "free": true
-    },
-    {
       "id": "threedassets:medieval-castle-construction-castle-connector-cases-2abdad3c",
       "provider": "threedassets",
       "title": "Castle Connector Cases (Medieval Castle Construction)",
@@ -647,15 +636,38 @@
       "polyCount": 7808
     },
     {
-      "id": "itchio:alstrainfinite/medieval-swords",
-      "provider": "itchio",
-      "title": "Medieval Swords - PolyPack Asset",
-      "type": "pack",
-      "url": "https://alstrainfinite.itch.io/medieval-swords",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzY0NTgxODQucG5n/315x250%23c/WRYjV2.png",
+      "id": "cgtrader:dark-steel-medieval-knight-fantasy-character",
+      "provider": "cgtrader",
+      "title": "Dark Steel Medieval Knight Fantasy Character",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/fantasy-character/dark-steel-medieval-knight-fantasy-character",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/o39phovrp8vh7z0wbnkmf0p9ckm6/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/50562.jpg",
       "downloadable": false,
-      "author": "ALSTRA INFINITE",
-      "free": true
+      "free": true,
+      "formats": [
+        "gltf",
+        "fbx"
+      ]
+    },
+    {
+      "id": "threedassets:medieval-watermill-and-granary-millers-m-2dd2481c-starter-scene",
+      "provider": "threedassets",
+      "title": "Millers Morning (Medieval Watermill and Granary)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-watermill-and-granary-millers-m-2dd2481c-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/31463/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 286940
     }
   ]
 }
