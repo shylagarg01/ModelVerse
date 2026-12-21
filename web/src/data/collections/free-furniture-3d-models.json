@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-20T10:22:48.306Z",
+  "updatedAt": "2026-12-21T12:16:45.575Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -619,7 +619,7 @@
       "title": "Furniture Kit",
       "type": "model",
       "url": "https://kenney.nl/assets/furniture-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample-400x.png",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Sample_56.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {

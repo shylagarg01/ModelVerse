@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-16T15:36:37.510Z",
+  "updatedAt": "2026-12-21T12:16:37.995Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -688,7 +688,7 @@
       "title": "Food Kit",
       "type": "model",
       "url": "https://kenney.nl/assets/food-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview-400x.png",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1249.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
