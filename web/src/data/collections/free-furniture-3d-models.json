@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-21T12:16:45.575Z",
+  "updatedAt": "2026-12-22T12:00:56.838Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -325,17 +325,6 @@
       "free": true
     },
     {
-      "id": "itchio:mariaisme/3d-voxel-furniture",
-      "provider": "itchio",
-      "title": "3D Voxel Interior Furniture",
-      "type": "model",
-      "url": "https://mariaisme.itch.io/3d-voxel-furniture",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzczNTcxNjgucG5n/315x250%23c/GE9Gq1.png",
-      "downloadable": false,
-      "author": "MariaIsMe",
-      "free": true
-    },
-    {
       "id": "blenderkit:2b167922-e1f7-4f05-b28b-4b4cc4862599",
       "provider": "blenderkit",
       "title": "Open shelves furniture",
@@ -628,6 +617,17 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "itchio:pot-cam/tessergrove-mosaic-courtyard",
+      "provider": "itchio",
+      "title": "Free Mosaic Courtyard Furniture 3D Pack | Tessergrove",
+      "type": "model",
+      "url": "https://pot-cam.itch.io/tessergrove-mosaic-courtyard",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MzAyNTU2LnBuZw==/315x250%23c/SY9pIk.png",
+      "downloadable": false,
+      "author": "POT Cam",
       "free": true
     }
   ]

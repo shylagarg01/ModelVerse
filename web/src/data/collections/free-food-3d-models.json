@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-21T12:16:37.995Z",
+  "updatedAt": "2026-12-22T12:00:53.284Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -700,14 +700,14 @@
       "free": true
     },
     {
-      "id": "itchio:vaelntn/food-resources-demo-pack",
+      "id": "itchio:crossmcpenna/cute-food-free-starter-pack",
       "provider": "itchio",
-      "title": "Food & Resources Demo Pack - 10 Free Stylized 3D Food & Resource Items",
+      "title": "FREE 5 Cute Stylized Food Props - Low-Poly 3D Starter Pack (FBX + GLB + .blend)",
       "type": "model",
-      "url": "https://vaelntn.itch.io/food-resources-demo-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNjMxMzUyLnBuZw==/315x250%23c/pAdyDo.png",
+      "url": "https://crossmcpenna.itch.io/cute-food-free-starter-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MDEzNTYzLnBuZw==/315x250%23c/kl8v1r.png",
       "downloadable": false,
-      "author": "VaelNTN",
+      "author": "McPenna Assets",
       "free": true
     }
   ]
