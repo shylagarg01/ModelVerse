@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-21T12:16:16.590Z",
+  "updatedAt": "2026-12-23T11:46:32.428Z",
   "assets": [
     {
       "id": "quaternius:ultimatedanimatedcharacter",
@@ -365,26 +365,6 @@
         "dae",
         "obj",
         "blend"
-      ],
-      "animated": true,
-      "rigged": true
-    },
-    {
-      "id": "cgtrader:stylized-young-boy-casual-character",
-      "provider": "cgtrader",
-      "title": "Stylized Young Boy Casual Character",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/character/man/stylized-young-boy-casual-character",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/fai8ti2lc5zsijrq67rj0hlk0y0k/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/111%20%2817%29.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "blend",
-        "obj",
-        "svg",
-        "ply",
-        "fbx",
-        "gltf"
       ],
       "animated": true,
       "rigged": true
