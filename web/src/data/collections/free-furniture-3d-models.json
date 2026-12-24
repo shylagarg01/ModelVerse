@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-22T12:00:56.838Z",
+  "updatedAt": "2026-12-24T11:54:30.761Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -314,17 +314,6 @@
       "polyCount": 70321
     },
     {
-      "id": "itchio:ladoncha/furniture-asset-pack",
-      "provider": "itchio",
-      "title": "Furniture Asset Pack 3D - Free",
-      "type": "model",
-      "url": "https://ladoncha.itch.io/furniture-asset-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzEzMDM5NDc5LnBuZw==/315x250%23c/70JW5q.png",
-      "downloadable": false,
-      "author": "Aline",
-      "free": true
-    },
-    {
       "id": "blenderkit:2b167922-e1f7-4f05-b28b-4b4cc4862599",
       "provider": "blenderkit",
       "title": "Open shelves furniture",
@@ -628,6 +617,16 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MzAyNTU2LnBuZw==/315x250%23c/SY9pIk.png",
       "downloadable": false,
       "author": "POT Cam",
+      "free": true
+    },
+    {
+      "id": "opengameart:wooden-furniture",
+      "provider": "opengameart",
+      "title": "Wooden Furniture",
+      "type": "model",
+      "url": "https://opengameart.org/content/wooden-furniture",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_158.jpg",
+      "downloadable": true,
       "free": true
     }
   ]
