@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-14T21:30:32.732Z",
+  "updatedAt": "2026-12-25T11:46:08.591Z",
   "assets": [
     {
       "id": "polyhaven:metal_plate",
@@ -41,7 +41,7 @@
       "title": "Old Metal (Rust Metal)",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/e0353592-36d2-4744-84b8-9ebf6df638f3/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5c656d73da8b48bc9e36d06d4cddd303/files/thumbnail_d502b0c7-f5a0-4da2-bb24-c25ae460f059.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5c656d73da8b48bc9e36d06d4cddd303/files/thumbnail_d502b0c7-f5a0-4da2-bb24-c25ae460f059.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "yossif kh",
       "license": {
@@ -350,7 +350,7 @@
       "title": "Stylized Metal Base",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/e08b2593-fb7f-4da4-afe6-2a772619b565/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f9b0e1bf57e04deeae6a1cd0759b5e1d/files/thumbnail_a9a5fb59-c163-4ee0-8734-2ae65d2a5a24.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/f9b0e1bf57e04deeae6a1cd0759b5e1d/files/thumbnail_a9a5fb59-c163-4ee0-8734-2ae65d2a5a24.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Julio Sillet",
       "license": {
@@ -521,7 +521,7 @@
       "title": "Iridescent Rainbow Metal",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/ca440914-de3a-4d33-a5d7-1ce1337ea368/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/63be5219d8ce480cbd63af6f2c88a9d7/files/thumbnail_43f06c67-fb45-419d-a1aa-63e9dc2109db.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/63be5219d8ce480cbd63af6f2c88a9d7/files/thumbnail_43f06c67-fb45-419d-a1aa-63e9dc2109db.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Paco Salas",
       "license": {
@@ -582,7 +582,7 @@
       "title": "Gold metal (gold)",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/5a932113-9a23-422e-8dc9-5466576fe601/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c8b09f5b229d401bb50c7efede71810c/files/thumbnail_01f149c6-5cc4-4fdf-b311-8dda6af1ebfc.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/c8b09f5b229d401bb50c7efede71810c/files/thumbnail_01f149c6-5cc4-4fdf-b311-8dda6af1ebfc.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "yossif kh",
       "license": {
@@ -646,7 +646,7 @@
       "title": "Metal",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/859a68fa-921c-4804-9eaf-13cf44e55946/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Rous Kristall",
       "license": {

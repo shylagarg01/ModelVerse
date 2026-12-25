@@ -3055,5 +3055,44 @@
       "kenney": 219,
       "quaternius": 84
     }
+  },
+  {
+    "date": "2026-12-25",
+    "listings": 3307724,
+    "free": 328127,
+    "byType": {
+      "model": 2993135,
+      "pack": 196115,
+      "texture": 59684,
+      "hdri": 13166,
+      "material": 19132,
+      "other": 9786,
+      "sprite": 16471,
+      "ui": 18,
+      "audio": 10,
+      "font": 1
+    },
+    "sources": {
+      "cgtrader": 2934121,
+      "itchio": 196041,
+      "texturescom": 59171,
+      "blenderkit": 44952,
+      "opengameart": 23575,
+      "threedassets": 22849,
+      "sketchfab": 8024,
+      "polyfork": 4434,
+      "ambientcg": 2975,
+      "polyhaven": 2487,
+      "sharetextures": 2269,
+      "threedtexel": 1888,
+      "threedtextures": 1505,
+      "hdrmaps": 880,
+      "texturecan": 658,
+      "freestylized": 609,
+      "cgbookcase": 582,
+      "hdrihub": 401,
+      "kenney": 219,
+      "quaternius": 84
+    }
   }
 ]

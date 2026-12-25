@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-18T10:45:57.875Z",
+  "updatedAt": "2026-12-25T11:45:42.011Z",
   "assets": [
     {
       "id": "polyhaven:concrete_floor_worn_001",
@@ -557,7 +557,7 @@
       "title": "Concrete wall",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/3f5918cb-297d-45fa-a3aa-7d048725d894/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f68ea3c0e40d455bbbda01ce3fae56d4/files/thumbnail_fa8a134b-0b14-40e1-89f2-5dbe28ad9147.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/f68ea3c0e40d455bbbda01ce3fae56d4/files/thumbnail_fa8a134b-0b14-40e1-89f2-5dbe28ad9147.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Mat Karmon",
       "license": {
@@ -609,7 +609,7 @@
       "title": "Procedural Polished Concrete",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/00100b6c-4b2e-4479-ad8d-183cd6a2b33e/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/d28ba068691f456d9295d807f9c73a71/files/thumbnail_2692b855-9b73-405c-9aeb-8e36fded19f3.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/d28ba068691f456d9295d807f9c73a71/files/thumbnail_2692b855-9b73-405c-9aeb-8e36fded19f3.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Matheus Godoi",
       "license": {

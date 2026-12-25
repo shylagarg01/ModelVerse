@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-23T11:46:32.428Z",
+  "updatedAt": "2026-12-25T11:45:28.098Z",
   "assets": [
     {
       "id": "quaternius:ultimatedanimatedcharacter",
@@ -348,26 +348,6 @@
       ],
       "polyCount": 8548,
       "animated": true
-    },
-    {
-      "id": "cgtrader:stylized-cartoon-boy-character-rigged-animated-cute-kid-e2c14263-76ee-40e4-81f7-51076cf2611a",
-      "provider": "cgtrader",
-      "title": "Stylized Cartoon Boy Character Rigged Animated Cute Kid",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/character/child/stylized-cartoon-boy-character-rigged-animated-cute-kid-e2c14263-76ee-40e4-81f7-51076cf2611a",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/qp9zz9zjort07e6yvq9hw67tskmy/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/2.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "png",
-        "fbx",
-        "stl",
-        "dae",
-        "obj",
-        "blend"
-      ],
-      "animated": true,
-      "rigged": true
     }
   ]
 }

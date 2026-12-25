@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-14T11:44:18.425Z",
+  "updatedAt": "2026-12-25T11:46:31.790Z",
   "assets": [
     {
       "id": "polyhaven:belfast_sunset_puresky",
@@ -37,7 +37,7 @@
       "title": "Dramatic Twilight Sunset Landscape",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/2f62aff5-3a19-43e1-9c6b-f52a898bf676/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/388784c5ece34b12b4435c5f9f0f4b6a/files/thumbnail_4ff75282-19e3-4643-9022-451feb4bf366.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/388784c5ece34b12b4435c5f9f0f4b6a/files/thumbnail_4ff75282-19e3-4643-9022-451feb4bf366.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -97,7 +97,7 @@
       "title": "City Sunset HighSky",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/ca7c25a2-ad8e-48a9-8851-178db3755192/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/07876ef404894e80aac982915d840a90/files/thumbnail_17adbd65-a0de-4e5b-bcde-284a52076e47.jpeg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/07876ef404894e80aac982915d840a90/files/thumbnail_17adbd65-a0de-4e5b-bcde-284a52076e47.jpeg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Free poly",
       "license": {
@@ -157,7 +157,7 @@
       "title": "Aerial Dramatic Mountain Sunset",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/613bef6b-6aa7-49dd-95d1-12b7810a7f9a/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/9f32933a58a94a00ae34b183be2c2720/files/thumbnail_1d11cbba-a14b-413e-b9fc-499576335827.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/9f32933a58a94a00ae34b183be2c2720/files/thumbnail_1d11cbba-a14b-413e-b9fc-499576335827.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -237,7 +237,7 @@
       "title": "Red Clouds Sunset Sky",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/0faf2ed6-cef7-48d3-9a49-8059c27572b8/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/3dc189ad46134f8db6dae60b3dd795cf/files/thumbnail_26216ace-cdb4-4296-8ef6-24c2afa865de.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/3dc189ad46134f8db6dae60b3dd795cf/files/thumbnail_26216ace-cdb4-4296-8ef6-24c2afa865de.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -317,7 +317,7 @@
       "title": "Sunset, sea, water, sky, clouds",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/67f57948-6a2c-4e18-afc3-49ad95452e70/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/9c4e75ae29b144ddafa55646c96b157f/files/thumbnail_21aec9ac-6d56-4982-b33d-d1e90d71efc5.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/9c4e75ae29b144ddafa55646c96b157f/files/thumbnail_21aec9ac-6d56-4982-b33d-d1e90d71efc5.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "衍平 add",
       "license": {
@@ -370,26 +370,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:EveningSkyHDRI022B",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 022 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI022B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI022B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -594,7 +574,7 @@
       "title": "Dramatic Sunset  Sky Aerial Ocean",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/1fea9f5f-d51e-4046-b2de-7083a7fa278a/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e55f5c00fec6471f84b7c14be1dae9e9/files/thumbnail_7cf18756-4273-4d1a-b6e4-4fda2a8916f3.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/e55f5c00fec6471f84b7c14be1dae9e9/files/thumbnail_7cf18756-4273-4d1a-b6e4-4fda2a8916f3.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -737,12 +717,33 @@
       "title": "Dramatic Cloudy Sunset Landscape",
       "type": "hdri",
       "url": "https://www.blendkit.com/asset-gallery-detail/602514b0-7e38-458a-8c5c-4921c34bfdb0/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/816f8571a80e4ca2915c23a45362f6b4/files/thumbnail_0cba8bf5-f9c4-44d5-85a9-0bf275412201.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/816f8571a80e4ca2915c23a45362f6b4/files/thumbnail_0cba8bf5-f9c4-44d5-85a9-0bf275412201.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
         "name": "Royalty Free",
         "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:4fce1f03-db86-4981-9658-f113e2081b00",
+      "provider": "blenderkit",
+      "title": "Sunset",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/4fce1f03-db86-4981-9658-f113e2081b00/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/44128b4adced43519b999ff0c2c4a4c4/files/thumbnail_abf8151d-6f1e-44cb-b8b7-226b9d0f2dbc.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Free poly",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "commercialUse": true,
         "attributionRequired": false
       },

@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-22T12:01:07.090Z",
+  "updatedAt": "2026-12-25T11:46:07.240Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -41,7 +41,7 @@
       "title": "Old Medieval Dungeon Room",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/bb93c779-bf60-439b-96d2-99167435443d/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4ed04401c2734a65b15dbc53c621d674/files/thumbnail_e96da6ed-4afe-471f-bdbd-efee301fbc11.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/4ed04401c2734a65b15dbc53c621d674/files/thumbnail_e96da6ed-4afe-471f-bdbd-efee301fbc11.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Dennis Hafemann",
       "license": {
@@ -98,7 +98,7 @@
       "title": "Medieval Retreat",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/5a406774-ee4c-47a4-bde3-fcce5cb0b4bd/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2a34700a09ee4d4ca516186f90baf0f9/files/thumbnail_c6243f42-b41c-421f-b7f5-fa91630b641e.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/2a34700a09ee4d4ca516186f90baf0f9/files/thumbnail_c6243f42-b41c-421f-b7f5-fa91630b641e.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Toby Noby",
       "license": {
@@ -130,7 +130,7 @@
       "title": "Medieval door",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/2f102e63-d493-45a7-8880-8795c336167a/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f6fc318ee36946e3a0201aa9e5d9f4ca/files/thumbnail_ca326cb3-4ee8-4790-b555-e3d5a8c0a53f.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/f6fc318ee36946e3a0201aa9e5d9f4ca/files/thumbnail_ca326cb3-4ee8-4790-b555-e3d5a8c0a53f.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Jordi Se-Cam",
       "license": {
@@ -153,7 +153,7 @@
       "title": "Medieval Covered Wagon",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/5d6c963e-7625-4ece-803a-3fa8327fba71/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6030fce897bd437a9ac116cc1e99d985/files/thumbnail_d8a661ba-ce6f-4b4f-ae82-928ba8b9758f.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6030fce897bd437a9ac116cc1e99d985/files/thumbnail_d8a661ba-ce6f-4b4f-ae82-928ba8b9758f.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Hesoyam 3dart",
       "license": {
@@ -176,7 +176,7 @@
       "title": "Medieval Door Gate",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/3b0fd85f-58f4-49bb-8d5a-cb39b2e0c207/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/a197b9acdbfd424d86489f55dc78c485/files/thumbnail_f9f920a3-3c70-4aad-8c9a-7ab0968bf330.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a197b9acdbfd424d86489f55dc78c485/files/thumbnail_f9f920a3-3c70-4aad-8c9a-7ab0968bf330.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Dal Roron",
       "license": {
@@ -369,35 +369,12 @@
       ]
     },
     {
-      "id": "blenderkit:0ce7e508-55ea-44f2-9ee4-368f37351bfa",
-      "provider": "blenderkit",
-      "title": "Medieval house",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/0ce7e508-55ea-44f2-9ee4-368f37351bfa/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0173772270ca45bab14c22dcf0e96383/files/thumbnail_e273de97-9387-4bb6-acce-b6510ca99624.png.512x512_q85_crop-%2C.jpg",
-      "downloadable": true,
-      "author": "Nana Nurzhau",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "maxResolution": "2k",
-      "polyCount": 13859
-    },
-    {
       "id": "blenderkit:e7e2bf30-861c-42ef-9139-faec210335ad",
       "provider": "blenderkit",
       "title": "Decorative Medieval Chest Prop",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/e7e2bf30-861c-42ef-9139-faec210335ad/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5e8480f601754b5a8457013b02b5d2e8/files/thumbnail_f383ef7b-d5cb-427e-bdcb-12fbbf27a996.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5e8480f601754b5a8457013b02b5d2e8/files/thumbnail_f383ef7b-d5cb-427e-bdcb-12fbbf27a996.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Adam McAnderson",
       "license": {
@@ -668,6 +645,17 @@
         "glb"
       ],
       "polyCount": 286940
+    },
+    {
+      "id": "itchio:maxparata/medievaltown-monogon",
+      "provider": "itchio",
+      "title": "Voxel Medieval Town - monogon",
+      "type": "model",
+      "url": "https://maxparata.itch.io/medievaltown-monogon",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzEyNTg3ODEwLnBuZw==/315x250%23c/TdhVlm.png",
+      "downloadable": false,
+      "author": "monogon",
+      "free": true
     }
   ]
 }

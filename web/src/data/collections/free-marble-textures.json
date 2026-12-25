@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-14T21:30:24.228Z",
+  "updatedAt": "2026-12-25T11:46:04.640Z",
   "assets": [
     {
       "id": "polyhaven:marble_01",
@@ -41,7 +41,7 @@
       "title": "Onyx marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/b55555d2-1fb1-4540-8b26-a676c2cf4a9b/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/883c0cc54be94f878eeb8d03231be12b/files/thumbnail_61de8833-2bdf-43a4-ad88-42dd37f362d4.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/883c0cc54be94f878eeb8d03231be12b/files/thumbnail_61de8833-2bdf-43a4-ad88-42dd37f362d4.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "antoine f",
       "license": {
@@ -333,7 +333,7 @@
       "title": "Travertine marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/2666c9a1-f08e-431b-b4f9-25413028a952/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1081288de2b44d549f2f4a6e072f33ec/files/thumbnail_43cda1d5-b766-4cbc-af4f-859e2d72060b.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/1081288de2b44d549f2f4a6e072f33ec/files/thumbnail_43cda1d5-b766-4cbc-af4f-859e2d72060b.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "antoine f",
       "license": {
@@ -450,7 +450,7 @@
       "title": "Black Marble Floor Tiling",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/96bfd28d-45eb-4616-86c0-a077f6dba2f4/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/81837edabd7b4fd1b3b7f04bd2f14b20/files/thumbnail_8fc8fa72-2d5a-46df-9b6b-d8a9b6a19034.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/81837edabd7b4fd1b3b7f04bd2f14b20/files/thumbnail_8fc8fa72-2d5a-46df-9b6b-d8a9b6a19034.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Share Textures",
       "license": {
@@ -555,7 +555,7 @@
       "title": "Luxurious White Marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/ebdf8f26-65c6-4bd5-9421-1c816e4ba7de/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/d4157305d71d45778870ab669ef5c962/files/thumbnail_c8a52f51-6720-4e83-9ca9-58b2e7a6e0f6.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/d4157305d71d45778870ab669ef5c962/files/thumbnail_c8a52f51-6720-4e83-9ca9-58b2e7a6e0f6.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Austin Michaud",
       "license": {
@@ -596,7 +596,7 @@
       "title": "Marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/462fb5e3-3bea-452c-bca0-2c0f33ca8580/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/76c309673c26400382ce031fdcf77739/files/thumbnail_79f7308d-f43d-4114-b946-0cfa7786c184.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/76c309673c26400382ce031fdcf77739/files/thumbnail_79f7308d-f43d-4114-b946-0cfa7786c184.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "chroma 3D",
       "license": {
@@ -654,25 +654,20 @@
       "maxResolution": "8k"
     },
     {
-      "id": "blenderkit:a226d255-cb53-4882-ba51-3a9f42e4921d",
-      "provider": "blenderkit",
-      "title": "Tiles Marble & Gold",
+      "id": "threedtextures:green-marble-gold-encrusted-001",
+      "provider": "threedtextures",
+      "title": "Green Marble Gold Encrusted 001",
       "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/a226d255-cb53-4882-ba51-3a9f42e4921d/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/23ddae03be554674b0145728d730d6c7/files/thumbnail_8299fe5c-82b8-4559-98d4-5c4efae3d878.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Julio Sillet",
+      "url": "https://3dtextures.me/2026/09/02/green-marble-gold-encrusted-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2002.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
       "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "commercialUse": true,
         "attributionRequired": false
       },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "4k"
+      "free": true
     }
   ]
 }

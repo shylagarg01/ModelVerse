@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-17T13:47:26.896Z",
+  "updatedAt": "2026-12-25T11:45:34.311Z",
   "assets": [
     {
       "id": "polyhaven:red_brick",
@@ -41,7 +41,7 @@
       "title": "Brick Building Wall",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/919a309f-552f-4b1e-80fb-2108c27337e4/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5f4ff54f2b9547a7ae40e3ca5433b44f/files/thumbnail_035c3121-0816-4619-b789-58a220b60d12.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5f4ff54f2b9547a7ae40e3ca5433b44f/files/thumbnail_035c3121-0816-4619-b789-58a220b60d12.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Julio Sillet",
       "license": {
@@ -297,7 +297,7 @@
       "title": "Proceural Painted Brick Wall",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/384678ce-fd4c-4854-9ad5-2f82d5ccef44/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c6e574fafa1b4cfda626f5203fb91b5d/files/thumbnail_8203208c-16fc-4467-bce2-f261fad9d1f6.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/c6e574fafa1b4cfda626f5203fb91b5d/files/thumbnail_8203208c-16fc-4467-bce2-f261fad9d1f6.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Matheus Godoi",
       "license": {
@@ -631,23 +631,12 @@
       "free": true
     },
     {
-      "id": "itchio:tempisq/brick-vol1",
-      "provider": "itchio",
-      "title": "Brick Walls Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/brick-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI3NzIyLnBuZw==/315x250%23c/8oLVkw.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "blenderkit:905625c2-7de5-43ad-8549-d60b3a367295",
       "provider": "blenderkit",
       "title": "Stylized Brick Wall",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/905625c2-7de5-43ad-8549-d60b3a367295/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/fd6377a0c43f4bbfb7e6e6ed075d4024/files/thumbnail_5a3cf60d-4efd-4273-8703-a89ed3634931.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/fd6377a0c43f4bbfb7e6e6ed075d4024/files/thumbnail_5a3cf60d-4efd-4273-8703-a89ed3634931.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Matheus Godoi",
       "license": {
@@ -661,6 +650,27 @@
         "blend"
       ],
       "maxResolution": "4k"
+    },
+    {
+      "id": "blenderkit:5b5e2fa8-1197-4772-bc39-4b978125e21d",
+      "provider": "blenderkit",
+      "title": "Red brick wall",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/5b5e2fa8-1197-4772-bc39-4b978125e21d/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/9aa1a12d2157425c8249aa447765a09f/files/thumbnail_36571ec7-9b43-45e8-bdcb-cf067590710f.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "PBRPX",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }
