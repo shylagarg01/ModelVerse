@@ -30,6 +30,7 @@ const KICKERS = [
   ["/assets", "Asset collections"],
   ["/sources", "Source"],
   ["/search", "Search"],
+  ["/image-to-3d", "Image to 3D"],
   ["/about", "About"],
   ["/contact", "Contact"],
   ["/privacy", "Privacy"],

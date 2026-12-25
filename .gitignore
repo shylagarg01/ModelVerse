@@ -163,3 +163,15 @@ review.json
 !data/*.sqlite
 data/*.sqlite-*
 data/*.db
+
+# Python AI / TripoSR local runtime, weights, cache, and temp jobs
+ai/.venv/
+ai/TripoSR/
+ai/models/
+ai/cache/
+ai/input/
+ai/output/
+ai/**/__pycache__/
+**/__pycache__/
+*.pyc
+tmp/

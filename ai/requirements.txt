@@ -1,0 +1,17 @@
+# TripoSR + ModelVerse Image-to-3D Python dependencies
+# Note: torch and torchvision are installed separately by scripts/setup-ai.ps1
+# using the appropriate CPU or CUDA PyTorch wheel index.
+
+omegaconf>=2.3.0,<2.4.0
+Pillow>=10.1.0,<12.0.0
+einops>=0.7.0,<0.9.0
+transformers>=4.35.0,<4.49.0
+huggingface-hub>=0.23.0,<1.0.0
+trimesh>=4.0.5,<5.0.0
+rembg>=2.0.50,<3.0.0
+onnxruntime>=1.17.0,<2.0.0
+imageio>=2.31.0,<3.0.0
+scikit-image>=0.22.0,<0.26.0
+numpy>=1.26.4,<2.0.0
+scipy>=1.11.0,<2.0.0
+xatlas>=0.0.9

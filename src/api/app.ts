@@ -1,5 +1,7 @@
 import { authRouter, getUserFromCookieHeader, recordDownload } from "./auth.js";
 import { createMarketplaceRouter } from "./marketplace.js";
+import { createImageTo3DRouter } from "./image-to-3d.js";
+import type { ImageTo3DConfig, SubprocessRunner } from "../core/image-to-3d.js";
 import type { RazorpayGateway } from "./razorpay.js";
 import { interpretPrompt, analyzeImage } from "../ai/prompt-interpreter.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
@@ -73,6 +75,10 @@ export interface AppOptions {
   marketplaceDownloadTimeoutMs?: number;
   /** Optional Razorpay gateway override (used in tests; null simulates unconfigured Razorpay). */
   razorpayGateway?: RazorpayGateway | null;
+  /** Optional Image-to-3D config override (used in tests). */
+  imageTo3DConfig?: ImageTo3DConfig;
+  /** Optional Image-to-3D subprocess runner override (used in tests). */
+  imageTo3DRunner?: SubprocessRunner;
 }
 
 /** Short, guessable URLs for developer resources. */
@@ -92,7 +98,7 @@ const WEB_CLIENT_HEADER = "x-asset-client";
 
 /** Bounded route label for metrics (never the raw path). */
 function routeLabel(path: string): string {
-  if (path === "/v1/search" || path === "/v1/providers" || path === "/v1/stats" || path === "/v1/catalog" || path === "/mcp" || path === "/openapi.json" || path === "/health" || path === "/v1/preview/proxy") {
+  if (path === "/v1/search" || path === "/v1/providers" || path === "/v1/stats" || path === "/v1/catalog" || path === "/mcp" || path === "/openapi.json" || path === "/health" || path === "/v1/preview/proxy" || path === "/v1/image-to-3d/status" || path === "/v1/image-to-3d/generate") {
     return path;
   }
   if (path.startsWith("/v1/assets/")) {
@@ -514,6 +520,14 @@ export function createApp(service: AssetService, opts: AppOptions = {}): Hono {
   app.get("/v1/search/health", (c) => {
     return c.json({ providers: service.circuitBreaker.getHealthReports() });
   });
+
+  app.route(
+    "/v1/image-to-3d",
+    createImageTo3DRouter({
+      config: opts.imageTo3DConfig,
+      runner: opts.imageTo3DRunner,
+    }),
+  );
 
   app.get("/v1/assets/:id", async (c) => {
     const id = c.req.param("id");

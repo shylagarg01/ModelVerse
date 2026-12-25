@@ -26,6 +26,7 @@ assistant drive it over MCP.
 - [How it works](#how-it-works)
 - [Sources](#sources)
 - [Quick start](#quick-start)
+- [ModelVerse Image-to-3D (TripoSR)](#modelverse-image-to-3d-triposr)
 - [Web UI](#web-ui) (and [for AI agents](#for-ai-agents))
 - [MCP: use it from an AI assistant](#mcp-use-it-from-an-ai-assistant)
 - [HTTP API](#http-api)
@@ -114,6 +115,164 @@ docker run -p 8787:8787 ghcr.io/arielshad/3d-asset-server
 ```
 
 Or build it yourself with `docker build -t 3d-asset-server .`
+
+---
+
+## ModelVerse Image-to-3D (TripoSR)
+
+ModelVerse includes a portable AI **Image-to-3D** feature powered by the official [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) model. It converts a single 2D image (`PNG`, `JPG/JPEG`, or `WEBP`) into a downloadable binary `.glb` 3D mesh and displays it in an interactive Three.js viewer inside the dashboard (`/dashboard?tab=image_to_3d`) and at `/image-to-3d`.
+
+> [!NOTE]
+> Single-image 3D reconstruction estimates plausible geometry for hidden surfaces using TripoSR's learned representation. For best results, upload a centered object with clear contrast against the background.
+
+### Prerequisites
+
+- **Core ModelVerse (Workflow A):** Node.js `>= 20` and `npm`.
+- **Image-to-3D AI (Workflow B):**
+  - Windows 10/11 (64-bit) with PowerShell
+  - Python `3.10`, `3.11`, or `3.12` (64-bit) on `PATH`
+  - Git on `PATH`
+  - ~3 GB free disk space for `ai/.venv`, TripoSR weights (`stabilityai/TripoSR`), and `rembg` cache
+
+---
+
+### Workflow A: Run ModelVerse without Image-to-3D
+
+The main ModelVerse website (asset search, marketplace, auth, 3D editor, and downloads) works out of the box without Python or TripoSR. If the AI environment is not installed, Image-to-3D shows a setup-required notice while everything else works normally.
+
+```powershell
+# 1. Install Node dependencies
+npm install
+npm --prefix web install
+
+# 2. (Optional) Build production bundle or run in dev mode
+npm run build
+npm start
+```
+
+For development (backend on `http://localhost:8787`, frontend on `http://localhost:4321`):
+
+```powershell
+# Terminal 1 (Backend API)
+npm run dev
+
+# Terminal 2 (Frontend Astro + Vite proxy)
+npm --prefix web run dev
+```
+
+---
+
+### Workflow B: Run ModelVerse with Image-to-3D
+
+#### 1. Install Node dependencies
+
+```powershell
+npm install
+npm --prefix web install
+```
+
+#### 2. Set up the local Python AI environment & download weights
+
+Run the automated setup script from the repository root. It creates `ai/.venv`, clones `VAST-AI-Research/TripoSR` into `ai/TripoSR`, installs PyTorch + TripoSR dependencies, initializes local model weights (`ai/models/TripoSR/` and `ai/cache/`), and creates `.env` from `.env.example` if absent:
+
+```powershell
+# Safe CPU default (works on any machine without CUDA toolkit/VRAM limits)
+powershell -ExecutionPolicy Bypass -File scripts/setup-ai.ps1
+
+# Optional: install CUDA-enabled PyTorch (for NVIDIA GPUs with >= 6 GB VRAM)
+powershell -ExecutionPolicy Bypass -File scripts/setup-ai.ps1 -TorchFlavor cu126
+```
+
+#### 3. Verify the AI environment
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/verify-ai.ps1
+
+# Optional: run a real TripoSR inference smoke test on an example image
+powershell -ExecutionPolicy Bypass -File scripts/verify-ai.ps1 -TestImage ai/TripoSR/examples/chair.png
+```
+
+#### 4. Start ModelVerse
+
+```powershell
+# Terminal 1: Backend API (port 8787)
+npm run dev
+
+# Terminal 2: Frontend dev server (port 4321)
+npm --prefix web run dev
+```
+
+Or run the unified production server on `http://localhost:8787`:
+
+```powershell
+npm run build
+npm start
+```
+
+#### 5. Generate a 3D model
+
+1. Open `http://localhost:4321/image-to-3d` (or log in to `/dashboard` and open the **Image to 3D** tab).
+2. Upload a `.png`, `.jpg`/`.jpeg`, or `.webp` image (up to `IMAGE_TO_3D_MAX_UPLOAD_MB`, default `10 MB`).
+3. Click **Generate 3D Model**.
+4. Inspect the generated mesh in the interactive Three.js viewer (drag to rotate, scroll to zoom, **Reset View**).
+5. Click **Download GLB** to save the generated `.glb` file.
+
+---
+
+### Environment Configuration (`.env`)
+
+Copy `.env.example` to `.env` (created automatically by `scripts/setup-ai.ps1`). Leave path overrides empty to auto-discover everything relative to the repository root:
+
+```env
+IMAGE_TO_3D_ENABLED=true
+
+# Optional overrides (relative to project root or absolute)
+TRIPOSR_ROOT=
+TRIPOSR_PYTHON=
+TRIPOSR_SCRIPT=
+TRIPOSR_MODEL_CACHE=
+IMAGE_TO_3D_TMP_DIR=
+
+# Hardware & quality tuning
+IMAGE_TO_3D_DEVICE=cpu
+IMAGE_TO_3D_CHUNK_SIZE=256
+IMAGE_TO_3D_MC_RESOLUTION=128
+IMAGE_TO_3D_TIMEOUT_MS=600000
+IMAGE_TO_3D_MAX_UPLOAD_MB=10
+```
+
+#### CPU vs GPU settings
+
+| Setting | Recommended for CPU / 4 GB GPUs | Recommended for 8+ GB CUDA GPUs |
+|---|---|---|
+| `IMAGE_TO_3D_DEVICE` | `cpu` (safe default) | `cuda:0` or `auto` |
+| `IMAGE_TO_3D_CHUNK_SIZE` | `256` | `4096` or `8192` |
+| `IMAGE_TO_3D_MC_RESOLUTION` | `128` | `256` |
+| `IMAGE_TO_3D_TIMEOUT_MS` | `600000` (10 min) | `180000` (3 min) |
+
+---
+
+### Manual Model Weight Initialization (Fallback)
+
+If automatic downloading inside `scripts/setup-ai.ps1` fails due to proxy/network restrictions:
+
+1. Download `config.yaml` and `model.ckpt` from <https://huggingface.co/stabilityai/TripoSR/tree/main> and place them in `ai/models/TripoSR/`.
+2. Ensure `facebook/dino-vitb16` `config.json` and `rembg` `u2net.onnx` are initialized once with internet access:
+   ```powershell
+   .\ai\.venv\Scripts\python.exe ai\infer.py --check-only
+   ```
+3. Run `powershell -ExecutionPolicy Bypass -File scripts/verify-ai.ps1` to confirm readiness.
+
+---
+
+### Troubleshooting & Common Errors
+
+- **`AI Setup Required` / `VENV_MISSING` / `MODEL_WEIGHTS_MISSING`**: Run `powershell -ExecutionPolicy Bypass -File scripts/setup-ai.ps1` and check `scripts/verify-ai.ps1`.
+- **CUDA Out of Memory (`CUDA_OOM`) on 4 GB GPUs**: Set `IMAGE_TO_3D_DEVICE=cpu` (or lower `IMAGE_TO_3D_CHUNK_SIZE=256` and `IMAGE_TO_3D_MC_RESOLUTION=128`).
+- **Process crash (`3221225477` / `0xC0000005` on Windows)**: Often caused by mismatched CUDA/PyTorch binaries or native `torchmcubes` / OpenMP conflicts. Switch `IMAGE_TO_3D_DEVICE=cpu`, keep `IMAGE_TO_3D_MC_RESOLUTION=128`, or recreate `ai/.venv` with `scripts/setup-ai.ps1 -TorchFlavor cpu -Force`.
+- **`torchmcubes` fails to compile without Visual Studio**: `ai/infer.py` automatically falls back to `scikit-image` (`skimage.measure.marching_cubes`) when native `torchmcubes` is unavailable, so Visual Studio C++ Build Tools are not required for CPU inference.
+- **Timeout (`TIMEOUT`)**: CPU inference takes longer on high resolutions; keep `IMAGE_TO_3D_MC_RESOLUTION=128` or raise `IMAGE_TO_3D_TIMEOUT_MS` in `.env`.
+- **`ERR_MODULE_NOT_FOUND: Cannot find package 'razorpay'`**: Run `npm install` at the repository root after cloning.
 
 ---
 
