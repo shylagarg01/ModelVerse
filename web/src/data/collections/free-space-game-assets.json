@@ -13,31 +13,8 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:29.882Z",
+  "updatedAt": "2026-12-26T11:15:47.548Z",
   "assets": [
-    {
-      "id": "polyfork:space-mine-3a1654",
-      "provider": "polyfork",
-      "title": "Space Mine",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/space-mine-3a1654",
-      "thumbnailUrl": "https://polyfork.dev/files/space-mine-3a1654/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 480
-    },
     {
       "id": "blenderkit:e7be3287-3f58-4d12-8111-84e69f60e858",
       "provider": "blenderkit",
@@ -470,29 +447,6 @@
       "polyCount": 3810977
     },
     {
-      "id": "polyfork:space-base-terrain-9fab7d",
-      "provider": "polyfork",
-      "title": "Space Base Terrain",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/space-base-terrain-9fab7d",
-      "thumbnailUrl": "https://polyfork.dev/files/space-base-terrain-9fab7d/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 25328
-    },
-    {
       "id": "opengameart:space-ship-3d2d",
       "provider": "opengameart",
       "title": "space ship 3d&2d",
@@ -597,14 +551,14 @@
       "free": true
     },
     {
-      "id": "kenney:space-station-kit",
-      "provider": "kenney",
-      "title": "Space Station Kit",
+      "id": "opengameart:space-kit",
+      "provider": "opengameart",
+      "title": "Space Kit",
       "type": "model",
-      "url": "https://kenney.nl/assets/space-station-kit",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1237.png",
+      "url": "https://opengameart.org/content/space-kit",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Preview_184.png",
       "downloadable": true,
-      "author": "Kenney",
+      "author": "Kenney (Assets)",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -612,6 +566,44 @@
         "attributionRequired": false
       },
       "free": true
+    },
+    {
+      "id": "cgtrader:dead-space-chamber",
+      "provider": "cgtrader",
+      "title": "Dead Space Chamber",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/space/spaceship/dead-space-chamber",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/7tvw8lvmqwuk46kwg2tchcx1e4ib/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/2.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "3dm",
+        "fbx",
+        "obj"
+      ]
+    },
+    {
+      "id": "blenderkit:634b6db9-e97e-4390-8212-90f244c78191",
+      "provider": "blenderkit",
+      "title": "Heavy Space Cruise Ship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/634b6db9-e97e-4390-8212-90f244c78191/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/024e24a95749413f8d02b931750bcc45/files/thumbnail_0174ee67-edf3-470f-aca1-7863346d4da2.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Alexander Novgorodtsev",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 16549
     }
   ]
 }

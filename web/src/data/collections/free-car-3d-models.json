@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-25T11:45:40.730Z",
+  "updatedAt": "2026-12-26T11:14:41.140Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -516,54 +516,6 @@
       "free": true
     },
     {
-      "id": "polyfork:model-of-a-gt3-32b70d",
-      "provider": "polyfork",
-      "title": "GT3 Gymkhana Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/model-of-a-gt3-32b70d",
-      "thumbnailUrl": "https://polyfork.dev/files/model-of-a-gt3-32b70d/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2802,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:town-car-56eeb6",
-      "provider": "polyfork",
-      "title": "Town Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/town-car-56eeb6",
-      "thumbnailUrl": "https://polyfork.dev/files/town-car-56eeb6/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 1770,
-      "rigged": true
-    },
-    {
       "id": "polyfork:bumper-car-eda915",
       "provider": "polyfork",
       "title": "Bumper Car",
@@ -585,30 +537,6 @@
         "obj"
       ],
       "polyCount": 2642,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:follow-me-car-b3c6a5",
-      "provider": "polyfork",
-      "title": "Follow-Me Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/follow-me-car-b3c6a5",
-      "thumbnailUrl": "https://polyfork.dev/files/follow-me-car-b3c6a5/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3010,
       "rigged": true
     },
     {
@@ -669,6 +597,77 @@
       ],
       "polyCount": 6508,
       "animated": true
+    },
+    {
+      "id": "polyfork:cairo-metro-line-1-e362bf",
+      "provider": "polyfork",
+      "title": "Cairo Metro Line 1 Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/cairo-metro-line-1-e362bf",
+      "thumbnailUrl": "https://polyfork.dev/files/cairo-metro-line-1-e362bf/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3400,
+      "rigged": true
+    },
+    {
+      "id": "sketchfab:6d678472e1b14d96ad9a214d03a25fb8",
+      "provider": "sketchfab",
+      "title": "Anadol A1 1966 - 1:24 Printable Classic Car",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-6d678472e1b14d96ad9a214d03a25fb8",
+      "thumbnailUrl": "https://media.sketchfab.com/models/6d678472e1b14d96ad9a214d03a25fb8/thumbnails/a0bfcfda373c4c4ca9b5af9eb3258cc8/bb9c9a1474334ec9a81e8d1cc19d6a73.jpeg",
+      "downloadable": false,
+      "author": "Nozich",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 99611
+    },
+    {
+      "id": "polyfork:san-cristobal-funicular-car-30959a",
+      "provider": "polyfork",
+      "title": "San Cristobal Funicular Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/san-cristobal-funicular-car-30959a",
+      "thumbnailUrl": "https://polyfork.dev/files/san-cristobal-funicular-car-30959a/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4406,
+      "rigged": true
     }
   ]
 }
