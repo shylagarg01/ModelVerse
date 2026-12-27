@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:20.437Z",
+  "updatedAt": "2026-12-27T11:25:31.917Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -512,29 +512,6 @@
       "free": true
     },
     {
-      "id": "sketchfab:8063692b097e48329a7f78069557f92c",
-      "provider": "sketchfab",
-      "title": "Inkwell from Bell Rock Lighthouse",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-8063692b097e48329a7f78069557f92c",
-      "thumbnailUrl": "https://media.sketchfab.com/models/8063692b097e48329a7f78069557f92c/thumbnails/2ba8b144e6d549e3a1116b6f55a98904/46a802ce521a4b93a8718223706f1c72.jpeg",
-      "downloadable": false,
-      "author": "Scottish Maritime Museum",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 37992
-    },
-    {
       "id": "threedassets:wipe-day-survival-island-rock-8ac00412",
       "provider": "threedassets",
       "title": "Rock (Wipe Day Survival Island)",
@@ -714,29 +691,6 @@
       "polyCount": 204608
     },
     {
-      "id": "sketchfab:cbbe1e1ae71b4e44acc6bf1b5245f1bb",
-      "provider": "sketchfab",
-      "title": "Igneous rock: Basalt (A'a Lava Rock)",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-cbbe1e1ae71b4e44acc6bf1b5245f1bb",
-      "thumbnailUrl": "https://media.sketchfab.com/models/cbbe1e1ae71b4e44acc6bf1b5245f1bb/thumbnails/8d88b958c641495bac7de7c8b8654fb6/b24de0d8060b419b87725fabc7c2a695.jpeg",
-      "downloadable": false,
-      "author": "Digital Atlas of Ancient Life",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 363958
-    },
-    {
       "id": "opengameart:mossy-stone-rock",
       "provider": "opengameart",
       "title": "Mossy Stone Rock",
@@ -768,6 +722,49 @@
         "obj"
       ],
       "polyCount": 702
+    },
+    {
+      "id": "threedassets:desert-canyons-and-oases-window-rock-0b2abe1d",
+      "provider": "threedassets",
+      "title": "Window rock (Desert Canyons and Oases)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/desert-canyons-and-oases-window-rock-0b2abe1d",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/20922/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 500
+    },
+    {
+      "id": "polyfork:glow-lichen-basalt-rock-534a67",
+      "provider": "polyfork",
+      "title": "Glow-Lichen Basalt Rock",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/glow-lichen-basalt-rock-534a67",
+      "thumbnailUrl": "https://polyfork.dev/files/glow-lichen-basalt-rock-534a67/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 659
     }
   ]
 }

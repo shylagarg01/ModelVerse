@@ -14,7 +14,7 @@
       "visualization"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:24.840Z",
+  "updatedAt": "2026-12-27T11:25:35.135Z",
   "assets": [
     {
       "id": "blenderkit:e11a1a26-1a62-448e-8499-9f78b2fab69e",
@@ -444,29 +444,6 @@
       ]
     },
     {
-      "id": "sketchfab:df620a09588943ad901c83fcc29e79f5",
-      "provider": "sketchfab",
-      "title": "Sci-Fi Energy Rifle",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-df620a09588943ad901c83fcc29e79f5",
-      "thumbnailUrl": "https://media.sketchfab.com/models/df620a09588943ad901c83fcc29e79f5/thumbnails/684c6c09f39a45139d7b99e82247610f/193c7ac40b3a43bbb0a41bf17dba79be.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29940
-    },
-    {
       "id": "cgtrader:cyber-kunoichi-sci-fi-female-character",
       "provider": "cgtrader",
       "title": "Cyber Kunoichi Sci-Fi Female Character",
@@ -506,98 +483,6 @@
       "polyCount": 136
     },
     {
-      "id": "sketchfab:517ee5643b5e4d05ac3a27e43992f717",
-      "provider": "sketchfab",
-      "title": "Sci-Fi Lighting Pylon",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-517ee5643b5e4d05ac3a27e43992f717",
-      "thumbnailUrl": "https://media.sketchfab.com/models/517ee5643b5e4d05ac3a27e43992f717/thumbnails/b37a905a091e421eb6c124eb41e546c6/103762352c714dfea6d69dac612e700e.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29988
-    },
-    {
-      "id": "sketchfab:19893c64442244d1bdb03ed96f36fb35",
-      "provider": "sketchfab",
-      "title": "Futuristic Sci-Fi Pipeline",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-19893c64442244d1bdb03ed96f36fb35",
-      "thumbnailUrl": "https://media.sketchfab.com/models/19893c64442244d1bdb03ed96f36fb35/thumbnails/171fe6b2169242138ca57722a8d86e3a/5a2ccf927a154e418a1d1c5402bea845.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29636
-    },
-    {
-      "id": "sketchfab:9f036e9cc4074d178de2e96cdc88c549",
-      "provider": "sketchfab",
-      "title": "Sci-Fi Barrel",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-9f036e9cc4074d178de2e96cdc88c549",
-      "thumbnailUrl": "https://media.sketchfab.com/models/9f036e9cc4074d178de2e96cdc88c549/thumbnails/c7dcc7f38079430cadbe93b75adef7fe/640417d17ec7441ab54ce8298c4d41da.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29908
-    },
-    {
-      "id": "sketchfab:5bffc79b46b644d7a814d0bb9ec61664",
-      "provider": "sketchfab",
-      "title": "Sci-fi container stackable",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-5bffc79b46b644d7a814d0bb9ec61664",
-      "thumbnailUrl": "https://media.sketchfab.com/models/5bffc79b46b644d7a814d0bb9ec61664/thumbnails/ebcb34f211e34ca89bdbdb93220b8ae4/05afbbb1406644d79447a8d74583db8b.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29952
-    },
-    {
       "id": "blenderkit:39a58817-fba9-44ec-ab16-94b82429d2b7",
       "provider": "blenderkit",
       "title": "Sci-Fi Ball Turret",
@@ -619,29 +504,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 6554
-    },
-    {
-      "id": "sketchfab:1f7243125d164783819f1a2aff8391ca",
-      "provider": "sketchfab",
-      "title": "Spiral Sci-Fi Pipe",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-1f7243125d164783819f1a2aff8391ca",
-      "thumbnailUrl": "https://media.sketchfab.com/models/1f7243125d164783819f1a2aff8391ca/thumbnails/7a8beb7483214c8e858cad6e183f4616/d8759fbda74544a7bd3ce888939cf31e.jpeg",
-      "downloadable": false,
-      "author": "Stuffin3D.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 29564
     },
     {
       "id": "threedassets:arcology-towers-and-skyways-bollard-row-3cf1b14a",
@@ -682,6 +544,94 @@
         "glb"
       ],
       "polyCount": 926
+    },
+    {
+      "id": "itchio:penusbmic/sci-fi-character-pack-12",
+      "provider": "itchio",
+      "title": "Sci-fi Character Pack 12",
+      "type": "model",
+      "url": "https://penusbmic.itch.io/sci-fi-character-pack-12",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzU2MzY1NTgucG5n/315x250%23c/9%2Bw5pX.png",
+      "downloadable": false,
+      "author": "Penusbmic",
+      "free": true
+    },
+    {
+      "id": "itchio:thkaspar/sci-fi-robot-parts",
+      "provider": "itchio",
+      "title": "Sci Fi Robot Parts",
+      "type": "pack",
+      "url": "https://thkaspar.itch.io/sci-fi-robot-parts",
+      "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvMjgzODU1LzEzODA1NTIucG5n/315x250%23c/%2Bs6mjg.png",
+      "downloadable": false,
+      "author": "Kacper Woźniak",
+      "free": true
+    },
+    {
+      "id": "threedassets:arcology-towers-and-skyways-canopy-shelter-c1f7049b",
+      "provider": "threedassets",
+      "title": "Petal Canopy Shelter (Sci-Fi City Towers and Skyways)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-canopy-shelter-c1f7049b",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23270/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 656
+    },
+    {
+      "id": "threedassets:arcology-towers-and-skyways-fusion-vent-stack-b8b50014",
+      "provider": "threedassets",
+      "title": "Arcology Vent Stack (Sci-Fi City Towers and Skyways)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/arcology-towers-and-skyways-fusion-vent-stack-b8b50014",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23274/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1528
+    },
+    {
+      "id": "itchio:3darknight/sci-fi-modular-sentry-gun",
+      "provider": "itchio",
+      "title": "Sci-fi Modular Sentry Gun",
+      "type": "model",
+      "url": "https://3darknight.itch.io/sci-fi-modular-sentry-gun",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzIzODYyOTM4LnBuZw==/315x250%23c/o6oQ4g.png",
+      "downloadable": false,
+      "author": "3Darknight",
+      "free": true
+    },
+    {
+      "id": "cgtrader:sci-fi-sliding-double-door-01",
+      "provider": "cgtrader",
+      "title": "Sci-Fi Sliding double door 01",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/sci-fi-exterior/sci-fi-sliding-double-door-01",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/d9u1n9aoyekgf0w1dnxpar7c7c0a/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/banner.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "fbx",
+        "png"
+      ]
     }
   ]
 }

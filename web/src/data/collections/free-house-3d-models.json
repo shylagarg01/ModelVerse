@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-25T11:45:59.610Z",
+  "updatedAt": "2026-12-27T11:25:08.249Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -301,29 +301,6 @@
       "free": true
     },
     {
-      "id": "sketchfab:6c4ec0df32f147dcb8e7ebcc6925d0c6",
-      "provider": "sketchfab",
-      "title": "Kilnagappagh - Booley House",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-6c4ec0df32f147dcb8e7ebcc6925d0c6",
-      "thumbnailUrl": "https://media.sketchfab.com/models/6c4ec0df32f147dcb8e7ebcc6925d0c6/thumbnails/fca6239b5d994b63b0cad14d61b1ffa7/cad25edc49d54af8a748b835cbb0b706.jpeg",
-      "downloadable": false,
-      "author": "Galway3D_DH_AGe",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 310364
-    },
-    {
       "id": "opengameart:cartoony-house",
       "provider": "opengameart",
       "title": "Cartoony house",
@@ -352,29 +329,6 @@
         "glb"
       ],
       "polyCount": 2728
-    },
-    {
-      "id": "sketchfab:7009e016342d46e5b1f126180cb3b0b9",
-      "provider": "sketchfab",
-      "title": "Derryoober - Vernacular Earth Cut House Site.",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-7009e016342d46e5b1f126180cb3b0b9",
-      "thumbnailUrl": "https://media.sketchfab.com/models/7009e016342d46e5b1f126180cb3b0b9/thumbnails/d9027c2d72c645f08600c9d790dd3182/7d66b11bf5304737ba2832f36c966ac9.jpeg",
-      "downloadable": false,
-      "author": "Galway3D_DH_AGe",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 58560
     },
     {
       "id": "cgtrader:modern-house-5-38935020-2410-474e-9f8c-047ceb667f9e",
@@ -514,30 +468,6 @@
       "rigged": true
     },
     {
-      "id": "polyfork:larger-detached-house-006295",
-      "provider": "polyfork",
-      "title": "Larger Detached House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/larger-detached-house-006295",
-      "thumbnailUrl": "https://polyfork.dev/files/larger-detached-house-006295/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2331,
-      "rigged": true
-    },
-    {
       "id": "polyfork:beaux-arts-granite-clock-8bd713",
       "provider": "polyfork",
       "title": "Custom House, The Bund, Shanghai",
@@ -645,12 +575,12 @@
       "polyCount": 3716
     },
     {
-      "id": "polyfork:fountain-house-cbda2f",
+      "id": "polyfork:bixiga-italian-cantina-house-4d28dd",
       "provider": "polyfork",
-      "title": "Fountain House",
+      "title": "Bixiga Italian Cantina House",
       "type": "model",
-      "url": "https://polyfork.dev/asset/fountain-house-cbda2f",
-      "thumbnailUrl": "https://polyfork.dev/files/fountain-house-cbda2f/renders/hero.png",
+      "url": "https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd",
+      "thumbnailUrl": "https://polyfork.dev/files/bixiga-italian-cantina-house-4d28dd/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -665,15 +595,15 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2796
+      "polyCount": 4132
     },
     {
-      "id": "polyfork:modern-cube-house-453bc4",
+      "id": "polyfork:beijing-hutong-courtyard-house-d3e162",
       "provider": "polyfork",
-      "title": "Modern Cube House",
+      "title": "Beijing Hutong Courtyard House",
       "type": "model",
-      "url": "https://polyfork.dev/asset/modern-cube-house-453bc4",
-      "thumbnailUrl": "https://polyfork.dev/files/modern-cube-house-453bc4/renders/hero.png",
+      "url": "https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162",
+      "thumbnailUrl": "https://polyfork.dev/files/beijing-hutong-courtyard-house-d3e162/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -688,8 +618,53 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 935,
+      "polyCount": 4400,
       "rigged": true
+    },
+    {
+      "id": "itchio:evarrrt/house-3d-assets",
+      "provider": "itchio",
+      "title": "House 3D Assets",
+      "type": "model",
+      "url": "https://evarrrt.itch.io/house-3d-assets",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNzUyODUxLnBuZw==/315x250%23c/ZVESr7.png",
+      "downloadable": false,
+      "author": "Evarrrt",
+      "free": true
+    },
+    {
+      "id": "polyfork:la-boca-painted-tin-5d9144",
+      "provider": "polyfork",
+      "title": "La Boca Painted Tin House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/la-boca-painted-tin-5d9144",
+      "thumbnailUrl": "https://polyfork.dev/files/la-boca-painted-tin-5d9144/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3578
+    },
+    {
+      "id": "itchio:maschiat/house-3d-model",
+      "provider": "itchio",
+      "title": "House + Bakery 3D model",
+      "type": "model",
+      "url": "https://maschiat.itch.io/house-3d-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE2MjUyNTgxLnBuZw==/315x250%23c/jRHNb7.png",
+      "downloadable": false,
+      "author": "maschiaT",
+      "free": true
     }
   ]
 }

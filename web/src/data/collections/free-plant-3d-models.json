@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:17.848Z",
+  "updatedAt": "2026-12-27T11:25:29.427Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -55,7 +55,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 407
+      "polyCount": 615
     },
     {
       "id": "blenderkit:65ea3e91-b091-4f2c-97a4-d118c594a537",
@@ -142,7 +142,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 516
+      "polyCount": 609
     },
     {
       "id": "blenderkit:230b3a45-736d-47e4-97d0-b92c0f0b332a",
@@ -506,29 +506,6 @@
       "polyCount": 1060
     },
     {
-      "id": "sketchfab:0c16db638e0a45f2b4cbcb87fe455e6a",
-      "provider": "sketchfab",
-      "title": "A twin capital with decoration of plant motifs",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-0c16db638e0a45f2b4cbcb87fe455e6a",
-      "thumbnailUrl": "https://media.sketchfab.com/models/0c16db638e0a45f2b4cbcb87fe455e6a/thumbnails/634e64f97de7451c9cb618023b567c5d/00784916adac49ea8f8aea6b8f616acb.jpeg",
-      "downloadable": false,
-      "author": "Virtual Museums of Małopolska",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 268992
-    },
-    {
       "id": "polyfork:ti-plant-a7ad06",
       "provider": "polyfork",
       "title": "Ti Plant",
@@ -686,29 +663,6 @@
       "polyCount": 264
     },
     {
-      "id": "sketchfab:5ddbfff038924d6480bef72795fa18fe",
-      "provider": "sketchfab",
-      "title": "CC0 チャノキ 茶🍵 Tea Plant, Camellia sinensis",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-5ddbfff038924d6480bef72795fa18fe",
-      "thumbnailUrl": "https://media.sketchfab.com/models/5ddbfff038924d6480bef72795fa18fe/thumbnails/626327efad234b2f9fa3698248bdf63c/dc6b601efeae4bd793c1e507b777a761.jpeg",
-      "downloadable": false,
-      "author": "ffish.asia / floraZia.com",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 1550790
-    },
-    {
       "id": "opengameart:free-plant-pack",
       "provider": "opengameart",
       "title": "free plant pack",
@@ -757,6 +711,28 @@
         "glb"
       ],
       "polyCount": 304
+    },
+    {
+      "id": "itchio:liefz-lily/3d-plant-low-poly-asset",
+      "provider": "itchio",
+      "title": "3D Plant low-poly Asset",
+      "type": "model",
+      "url": "https://liefz-lily.itch.io/3d-plant-low-poly-asset",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0NDA5MzAyLnBuZw==/315x250%23c/xR5gnz.png",
+      "downloadable": false,
+      "author": "Liefz Lily",
+      "free": true
+    },
+    {
+      "id": "itchio:liefz-lily/3d-plant-fern-asset",
+      "provider": "itchio",
+      "title": "3D Plant Fern Asset Pack",
+      "type": "model",
+      "url": "https://liefz-lily.itch.io/3d-plant-fern-asset",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0NDA4NzE0LnBuZw==/315x250%23c/O9qe6V.png",
+      "downloadable": false,
+      "author": "Liefz Lily",
+      "free": true
     }
   ]
 }

@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:45:54.482Z",
+  "updatedAt": "2026-12-27T11:25:01.241Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -387,29 +387,6 @@
       "free": true
     },
     {
-      "id": "sketchfab:77d6f55157aa472cad0c31a023d8f23c",
-      "provider": "sketchfab",
-      "title": "Nightstand v3 (Phase IV furniture curriculum)",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-77d6f55157aa472cad0c31a023d8f23c",
-      "thumbnailUrl": "https://media.sketchfab.com/models/77d6f55157aa472cad0c31a023d8f23c/thumbnails/2766b29c438640a9bb7222518d55bfd6/3a2a654f52d04136aeb7f980f953c0e1.jpeg",
-      "downloadable": false,
-      "author": "petrus-piv",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 1044
-    },
-    {
       "id": "threedassets:bedroom-and-living-room-furniture-flat-floor-4m-b976c6d1",
       "provider": "threedassets",
       "title": "Flat Floor 4 m (Bedroom and Living Room Furniture)",
@@ -628,6 +605,29 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_158.jpg",
       "downloadable": true,
       "free": true
+    },
+    {
+      "id": "blenderkit:86d03777-f356-4fba-9ef8-75744a68efcc",
+      "provider": "blenderkit",
+      "title": "Office Desk Furniture Table",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/86d03777-f356-4fba-9ef8-75744a68efcc/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/86a1ea542065429c9cae77e0e89704ff/files/thumbnail_9229b584-0b03-4f1e-a12b-828f9e61035e.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Wondie A.",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 1321
     }
   ]
 }

@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-26T11:14:41.140Z",
+  "updatedAt": "2026-12-27T11:24:38.903Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -516,30 +516,6 @@
       "free": true
     },
     {
-      "id": "polyfork:bumper-car-eda915",
-      "provider": "polyfork",
-      "title": "Bumper Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/bumper-car-eda915",
-      "thumbnailUrl": "https://polyfork.dev/files/bumper-car-eda915/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2642,
-      "rigged": true
-    },
-    {
       "id": "blenderkit:f491d9e7-d1fa-4b7e-adab-c7c3554bc881",
       "provider": "blenderkit",
       "title": "Car Scene - Wet Road at Sunset",
@@ -667,6 +643,30 @@
         "obj"
       ],
       "polyCount": 4406,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:mumbai-local-train-car-9f9a3b",
+      "provider": "polyfork",
+      "title": "Mumbai Local Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/mumbai-local-train-car-9f9a3b",
+      "thumbnailUrl": "https://polyfork.dev/files/mumbai-local-train-car-9f9a3b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 5358,
       "rigged": true
     }
   ]

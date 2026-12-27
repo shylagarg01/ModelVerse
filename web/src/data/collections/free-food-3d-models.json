@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-25T11:45:49.150Z",
+  "updatedAt": "2026-12-27T11:24:53.425Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -470,29 +470,6 @@
       "free": true
     },
     {
-      "id": "sketchfab:81983aad41fe4981b06dd2f26d98213c",
-      "provider": "sketchfab",
-      "title": "Gui (Chinese food vessel)",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-81983aad41fe4981b06dd2f26d98213c",
-      "thumbnailUrl": "https://media.sketchfab.com/models/81983aad41fe4981b06dd2f26d98213c/thumbnails/55f69ec0051d44dc9d2de16056c4f231/2e18bfc75dad4e49a464f2f592070288.jpeg",
-      "downloadable": false,
-      "author": "Minneapolis Institute of Art",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 63936
-    },
-    {
       "id": "threedassets:pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
       "provider": "threedassets",
       "title": "Gondola Run Pet Food (Pixel Modern Supermarket)",
@@ -532,52 +509,6 @@
       ],
       "polyCount": 868,
       "animated": true
-    },
-    {
-      "id": "sketchfab:c3fbe533144e41feb66876ede6118c1d",
-      "provider": "sketchfab",
-      "title": "Ding food vessel, 12th C BCE",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-c3fbe533144e41feb66876ede6118c1d",
-      "thumbnailUrl": "https://media.sketchfab.com/models/c3fbe533144e41feb66876ede6118c1d/thumbnails/876f20fcd2a343b7bb4f801ed5442c4e/dad9ea88a1fc489ca3f7496cb4a45eb7.jpeg",
-      "downloadable": false,
-      "author": "Minneapolis Institute of Art",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 64000
-    },
-    {
-      "id": "sketchfab:8f45c5ab58794f4faca0c242f89fdf22",
-      "provider": "sketchfab",
-      "title": "Shengding Food Vessel, around 575 BCE",
-      "type": "model",
-      "url": "https://sketchfab.com/3d-models/none-8f45c5ab58794f4faca0c242f89fdf22",
-      "thumbnailUrl": "https://media.sketchfab.com/models/8f45c5ab58794f4faca0c242f89fdf22/thumbnails/b285535261be440c9777bd265857a939/1e6a55aa01584b4e8b3c491df5053bc6.jpeg",
-      "downloadable": false,
-      "author": "Minneapolis Institute of Art",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "gltf",
-        "usdz"
-      ],
-      "polyCount": 64178
     },
     {
       "id": "cgtrader:hamburger-e9ac7341-5964-4eaa-bd35-e4dfa46f87f4",
@@ -709,6 +640,57 @@
       "downloadable": false,
       "author": "McPenna Assets",
       "free": true
+    },
+    {
+      "id": "itchio:voxmill/free-medieval-food-props",
+      "provider": "itchio",
+      "title": "Free Medieval Food Props - 25 Low Poly 3D Models",
+      "type": "model",
+      "url": "https://voxmill.itch.io/free-medieval-food-props",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0OTU1ODgxLmdpZg==/315x250%23c/TSaNR9.gif",
+      "downloadable": false,
+      "author": "Voxmill",
+      "free": true
+    },
+    {
+      "id": "threedassets:survival-food-and-preservation-hanging-food-basket-e32954b7",
+      "provider": "threedassets",
+      "title": "Hanging Food Basket (Survival Food and Preservation)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/survival-food-and-preservation-hanging-food-basket-e32954b7",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/21798/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 448
+    },
+    {
+      "id": "threedassets:supermarket-operations-pet-food-sack-59723f4e",
+      "provider": "threedassets",
+      "title": "Pet Food Sack (Supermarket Operations)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/supermarket-operations-pet-food-sack-59723f4e",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26948/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 112
     }
   ]
 }
