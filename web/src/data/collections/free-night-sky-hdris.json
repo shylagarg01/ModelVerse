@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:10.193Z",
+  "updatedAt": "2026-12-28T13:39:30.743Z",
   "assets": [
     {
       "id": "polyhaven:dikhololo_night",
@@ -53,26 +53,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightSkyHDRI003",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 003",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI003",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI003.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:satara_night",
       "provider": "polyhaven",
       "title": "Satara Night",
@@ -114,26 +94,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:NightSkyHDRI008",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 008",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI008",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI008.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "polyhaven:satara_night_no_lamps",
@@ -179,26 +139,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:NightSkyHDRI001",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 001",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI001",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI001.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:rogland_clear_night",
       "provider": "polyhaven",
       "title": "Rogland Clear Night",
@@ -242,26 +182,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightEnvironmentHDRI008",
-      "provider": "ambientcg",
-      "title": "Night Environment HDRI 008",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightEnvironmentHDRI008",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightEnvironmentHDRI008.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:rooftop_night",
       "provider": "polyhaven",
       "title": "Rooftop Night",
@@ -279,26 +199,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:NightSkyHDRI007",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 007",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI007",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI007.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -347,26 +247,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightSkyHDRI014",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 014",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI014",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI014.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:clarens_night_02",
       "provider": "polyhaven",
       "title": "Clarens Night 02",
@@ -384,26 +264,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:NightSkyHDRI016A",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 016 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI016A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI016A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -452,26 +312,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightSkyHDRI009",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 009",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI009",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI009.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:vignaioli_night",
       "provider": "polyhaven",
       "title": "Vignaioli Night",
@@ -489,26 +329,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:NightSkyHDRI004",
-      "provider": "ambientcg",
-      "title": "Night Sky HDRI 004",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightSkyHDRI004",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightSkyHDRI004.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -558,26 +378,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightEnvironmentHDRI002",
-      "provider": "ambientcg",
-      "title": "Night Environment HDRI 002",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightEnvironmentHDRI002",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightEnvironmentHDRI002.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:blue_lagoon_night",
       "provider": "polyhaven",
       "title": "Blue Lagoon Night",
@@ -619,26 +419,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:NightEnvironmentHDRI009",
-      "provider": "ambientcg",
-      "title": "Night Environment HDRI 009",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightEnvironmentHDRI009",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightEnvironmentHDRI009.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "polyhaven:blaubeuren_night",
@@ -684,26 +464,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:NightEnvironmentHDRI010",
-      "provider": "ambientcg",
-      "title": "Night Environment HDRI 010",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/NightEnvironmentHDRI010",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightEnvironmentHDRI010.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "hdrmaps:egg-hill-cloudy-night-sky",
       "provider": "hdrmaps",
       "title": "Egg Hill Cloudy Night Sky",
@@ -724,13 +484,135 @@
       "maxResolution": "10k"
     },
     {
-      "id": "ambientcg:NightEnvironmentHDRI011",
-      "provider": "ambientcg",
-      "title": "Night Environment HDRI 011",
+      "id": "hdrmaps:theatre-de-verdure-at-night",
+      "provider": "hdrmaps",
+      "title": "Theatre de Verdure at night",
       "type": "hdri",
-      "url": "https://ambientcg.com/a/NightEnvironmentHDRI011",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/NightEnvironmentHDRI011.jpg",
+      "url": "https://hdrmaps.com/freebies/theatre-de-verdure-at-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2024/04/free_hdr_158_night_square_concrete_hdri-560x280.jpg",
       "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "blenderkit:8f312632-1756-4ddc-aac0-c4a8456a2923",
+      "provider": "blenderkit",
+      "title": "Night Sky Stars Deep Space Dark",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8f312632-1756-4ddc-aac0-c4a8456a2923/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5c68209407664b6082cf00d7ac781fbd/files/thumbnail_7ea36dc2-6e9d-4510-82bb-a2eab420727f.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:boulou-night-street-corner",
+      "provider": "hdrmaps",
+      "title": "Boulou night street corner",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/boulou-night-street-corner/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2024/04/free_hdr_157_night_france_street_town_hdri-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:egg-hill-starry-night",
+      "provider": "hdrmaps",
+      "title": "Egg Hill Starry Night",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/egg-hill-starry-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/11/free_hdr_152_nigh_hdri_meadow-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:turnberg-night-view",
+      "provider": "hdrmaps",
+      "title": "Turnberg Night View",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/turnberg-night-view/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/10/free_hdr_149_night_tower-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:night-valley-and-green-tent",
+      "provider": "hdrmaps",
+      "title": "Night valley and green tent",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/night-valley-and-green-tent/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/09/free_hdr_148-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "blenderkit:823d0f03-9dd1-423f-8416-e39c33c19299",
+      "provider": "blenderkit",
+      "title": "Aurora Dark Night Clouds",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/823d0f03-9dd1-423f-8416-e39c33c19299/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/29063b8976f94b49a280e87b42145927/files/thumbnail_20f5c932-bf8b-411f-8d57-5c0bd3e69def.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Free poly",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -741,15 +623,138 @@
       "formats": [
         "exr"
       ],
-      "maxResolution": "16k"
+      "maxResolution": "8k"
     },
     {
-      "id": "hdrmaps:theatre-de-verdure-at-night",
+      "id": "hdrmaps:starry-night-by-hangmans-tree",
       "provider": "hdrmaps",
-      "title": "Theatre de Verdure at night",
+      "title": "Starry night by hangman’s tree",
       "type": "hdri",
-      "url": "https://hdrmaps.com/freebies/theatre-de-verdure-at-night/",
-      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2024/04/free_hdr_158_night_square_concrete_hdri-560x280.jpg",
+      "url": "https://hdrmaps.com/freebies/starry-night-by-hangmans-tree/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/09/free_hdr_147-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:garden-at-night",
+      "provider": "hdrmaps",
+      "title": "Garden at night",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/garden-at-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/07/free_hdr_133_thumb-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:juden-platz-at-night",
+      "provider": "hdrmaps",
+      "title": "Juden Platz at Night",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/juden-platz-at-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2022/10/free_hdr_124_night_vienna_platz-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "blenderkit:96a597ae-72fd-43de-ac9b-ff3399d8cd0e",
+      "provider": "blenderkit",
+      "title": "Planet Space Horizon Sunrise Stars Sky Night",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/96a597ae-72fd-43de-ac9b-ff3399d8cd0e/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/769c01f9d48b4239918fae520611b6ab/files/thumbnail_6c17ff8d-2c1c-4444-b0e6-790f1aa8d2e7.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:gothic-bridge-in-glatz-at-night",
+      "provider": "hdrmaps",
+      "title": "Gothic bridge in Glatz at night",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/gothic-bridge-in-glatz-at-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2022/03/free_hdr_118_night_klodzko-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "blenderkit:fd728906-5eda-42c1-96ec-21a55758bdc4",
+      "provider": "blenderkit",
+      "title": "Garden Summer Backdrop Night",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/fd728906-5eda-42c1-96ec-21a55758bdc4/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/953fc24730554751bac24c5502d2488c/files/thumbnail_955249c2-cbc8-4c5e-9de2-802a1cf5b313.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Blender Akademie",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:railway-station-at-night",
+      "provider": "hdrmaps",
+      "title": "Railway Station at Night",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/railway-station-at-night/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2022/01/free_hdr_116_night_train_station-560x280.jpg",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",

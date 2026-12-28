@@ -10,7 +10,7 @@
       "cannon"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:11.570Z",
+  "updatedAt": "2026-12-28T13:39:32.334Z",
   "assets": [
     {
       "id": "polyhaven:overcast_soil_puresky",
@@ -155,26 +155,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI047B",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 047 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI047B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI047B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "threedtexel:park-path-fork-overcast-hdri",
       "provider": "threedtexel",
       "title": "Park Path Fork Overcast – HDRI",
@@ -235,26 +215,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI047A",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 047 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI047A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI047A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "threedtexel:canalbank_overcast-hdri",
       "provider": "threedtexel",
       "title": "Canal Bank Overcast – HDRI",
@@ -289,26 +249,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI068B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 068 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI068B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI068B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -374,26 +314,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:DaySkyHDRI068A",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 068 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI068A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI068A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "threedtexel:harbor_cloudy-hdri",
       "provider": "threedtexel",
       "title": "Harbor Overcast – HDRI",
@@ -455,26 +375,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI045B",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 045 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI045B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI045B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:overcast_industrial_courtyard",
       "provider": "polyhaven",
       "title": "Overcast Industrial Courtyard",
@@ -518,26 +418,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI109",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 109",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI109",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI109.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "blenderkit:6ea18090-f509-4552-99b6-1327fb35c9dd",
       "provider": "blenderkit",
       "title": "Overcast Forest Clearing (Netherlands)",
@@ -557,26 +437,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:MorningSkyHDRI014B",
-      "provider": "ambientcg",
-      "title": "Morning Sky HDRI 014 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/MorningSkyHDRI014B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/MorningSkyHDRI014B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "blenderkit:3ebfca8c-6905-433a-8f9c-4453562c3414",
@@ -600,26 +460,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:MorningSkyHDRI014A",
-      "provider": "ambientcg",
-      "title": "Morning Sky HDRI 014 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/MorningSkyHDRI014A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/MorningSkyHDRI014A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "blenderkit:bac3254b-d3d3-4086-beed-d0c00e58b616",
       "provider": "blenderkit",
       "title": "High Noon Bright Overcast Skydome",
@@ -640,26 +480,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:DayEnvironmentHDRI067",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 067",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI067",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI067.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "blenderkit:7d49cac7-78af-48df-96ab-3f767125ee05",
@@ -745,6 +565,158 @@
         "exr"
       ],
       "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:92b924be-a226-4d1b-b6e4-c5dc7ed3cdde",
+      "provider": "blenderkit",
+      "title": "Dry Meadow Grassland Overcast",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/92b924be-a226-4d1b-b6e4-c5dc7ed3cdde/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5c29cc5c31da4e2fbabcb09209990d8a/files/thumbnail_2341cbcd-ca17-4123-bc24-51315962dff3.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Soran Mohammadi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "polyhaven:ivy_beach_overcast",
+      "provider": "polyhaven",
+      "title": "Ivy Beach Overcast",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/ivy_beach_overcast",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/ivy_beach_overcast.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Jarod Guest, Dimitrios Savva",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "blenderkit:d937ad00-4837-44c5-9350-32c2263b7499",
+      "provider": "blenderkit",
+      "title": "Coconut Palms Dirt Ground Overcast Sky",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/d937ad00-4837-44c5-9350-32c2263b7499/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/bd2854eb9a704d56af08e617acdeae7c/files/thumbnail_0acd2ba4-3651-417d-97c1-1795575486ea.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "polyhaven:snowy_park_01",
+      "provider": "polyhaven",
+      "title": "Snowy Park 01",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/snowy_park_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/snowy_park_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Oliksiy Yakovlyev",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "polyhaven:tiergarten",
+      "provider": "polyhaven",
+      "title": "Tiergarten",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/tiergarten",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/tiergarten.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Greg Zaal",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "polyhaven:urban_street_01",
+      "provider": "polyhaven",
+      "title": "Urban Street 01",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/urban_street_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/urban_street_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Andreas Mischok",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "polyhaven:paul_lobe_haus",
+      "provider": "polyhaven",
+      "title": "Paul Lobe Haus",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/paul_lobe_haus",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/paul_lobe_haus.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Greg Zaal",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
     }
   ]
 }

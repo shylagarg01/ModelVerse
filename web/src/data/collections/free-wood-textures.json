@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:35.028Z",
+  "updatedAt": "2026-12-28T13:39:53.438Z",
   "assets": [
     {
       "id": "polyhaven:wood_table_001",
@@ -34,27 +34,6 @@
         "gltf"
       ],
       "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:Wood096",
-      "provider": "ambientcg",
-      "title": "Wood 096",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood096",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood096.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:591",
@@ -132,27 +111,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Wood095",
-      "provider": "ambientcg",
-      "title": "Wood 095",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood095",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood095.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "texturecan:590",
       "provider": "texturecan",
       "title": "Cross Section of Wood Log Texture",
@@ -224,27 +182,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Wood094",
-      "provider": "ambientcg",
-      "title": "Wood 094",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood094",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood094.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -322,27 +259,6 @@
         "gltf"
       ],
       "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:Wood092",
-      "provider": "ambientcg",
-      "title": "Wood 092",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood092",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood092.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "blenderkit:a739a62b-a0ed-4dc4-9c6f-c51912e9b167",
@@ -441,27 +357,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:WoodFloor051",
-      "provider": "ambientcg",
-      "title": "Wood Floor 051",
-      "type": "material",
-      "url": "https://ambientcg.com/a/WoodFloor051",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor051.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "polyhaven:plywood",
       "provider": "polyhaven",
       "title": "Plywood",
@@ -518,27 +413,6 @@
       "maxResolution": "2k"
     },
     {
-      "id": "ambientcg:Wood099",
-      "provider": "ambientcg",
-      "title": "Wood 099",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood099",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood099.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:wooden-plates-floor-01",
       "provider": "cgbookcase",
       "title": "Wooden Plates Floor 01",
@@ -572,27 +446,6 @@
       "free": true
     },
     {
-      "id": "ambientcg:Wood098",
-      "provider": "ambientcg",
-      "title": "Wood 098",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood098",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood098.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "opengameart:free-texture-resource-pack-metal-nature-wood-and-structures",
       "provider": "opengameart",
       "title": "Free texture resource pack: metal, nature, wood and structures",
@@ -601,27 +454,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/tex-res-prev_2.JPG",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "ambientcg:Wood097",
-      "provider": "ambientcg",
-      "title": "Wood 097",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Wood097",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wood097.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "freestylized:material:wood_planks_25",
@@ -690,6 +522,123 @@
         "blend"
       ],
       "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:wood-base-walnut-001",
+      "provider": "threedtextures",
+      "title": "Wood Base Walnut 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/11/02/wood-base-walnut-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/11/Material_2005.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:juliovii/woodpk02",
+      "provider": "itchio",
+      "title": "Texture Pack: Wood 02",
+      "type": "texture",
+      "url": "https://juliovii.itch.io/woodpk02",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzUzODUxNDMuanBn/315x250%23c/EkB5%2B0.jpg",
+      "downloadable": false,
+      "author": "JulioVII",
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-base-pine-001",
+      "provider": "threedtextures",
+      "title": "Wood Base Pine 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/10/27/wood-base-pine-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/10/Material_2004.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:owletrius/wood-texture-pack",
+      "provider": "itchio",
+      "title": "Wood Texture Pack",
+      "type": "texture",
+      "url": "https://owletrius.itch.io/wood-texture-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwNzY4MDUucG5n/315x250%23c/8lIDIn.png",
+      "downloadable": false,
+      "author": "Owletrius",
+      "free": true
+    },
+    {
+      "id": "blenderkit:82eb786c-436c-4938-abc2-5c7316573d75",
+      "provider": "blenderkit",
+      "title": "Polished Oak Wood",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/82eb786c-436c-4938-abc2-5c7316573d75/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/947a6d904f56433b9a0515def0de5031/files/thumbnail_fc14ecfe-6a40-4f30-8a16-4ba9ddef7203.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "yossif kh",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:wood-base-ipe-001",
+      "provider": "threedtextures",
+      "title": "Wood Base Ipe 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/10/21/wood-base-ipe-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/10/Material_2003.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:wood_planks_24",
+      "provider": "freestylized",
+      "title": "Wood Planks 24",
+      "type": "material",
+      "url": "https://freestylized.com/material/wood_planks_24/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/wood_planks_24_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:wood-texture-tiles",
+      "provider": "opengameart",
+      "title": "Wood Texture Tiles",
+      "type": "texture",
+      "url": "https://opengameart.org/content/wood-texture-tiles",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/wood1.jpg",
+      "downloadable": true,
+      "free": true
     }
   ]
 }

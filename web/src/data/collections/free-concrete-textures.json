@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:45:42.011Z",
+  "updatedAt": "2026-12-28T13:38:52.176Z",
   "assets": [
     {
       "id": "polyhaven:concrete_floor_worn_001",
@@ -32,27 +32,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:Concrete034",
-      "provider": "ambientcg",
-      "title": "Concrete 034",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete034",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete034.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "16k"
     },
@@ -159,27 +138,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Concrete048",
-      "provider": "ambientcg",
-      "title": "Concrete 048",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete048",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete048.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:652",
       "provider": "texturecan",
       "title": "Damaged Concrete with Deep Cracks",
@@ -280,27 +238,6 @@
         "gltf"
       ],
       "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:Concrete047A",
-      "provider": "ambientcg",
-      "title": "Concrete 047 A",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete047A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete047A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:645",
@@ -405,27 +342,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Concrete046",
-      "provider": "ambientcg",
-      "title": "Concrete 046",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete046",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete046.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:641",
       "provider": "texturecan",
       "title": "Concrete Wall of Stacked Rectangular Stones",
@@ -500,27 +416,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Concrete042A",
-      "provider": "ambientcg",
-      "title": "Concrete 042 A",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete042A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete042A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "opengameart:seamless-concrete-tiles",
       "provider": "opengameart",
       "title": "Seamless Concrete Tiles",
@@ -529,27 +424,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/concrete_tiles.zip.preview.jpg",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "ambientcg:Concrete049",
-      "provider": "ambientcg",
-      "title": "Concrete 049",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Concrete049",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete049.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "blenderkit:3f5918cb-297d-45fa-a3aa-7d048725d894",
@@ -637,6 +511,100 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "opengameart:concrete-texture-0",
+      "provider": "opengameart",
+      "title": "Concrete texture",
+      "type": "texture",
+      "url": "https://opengameart.org/content/concrete-texture-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/concrete1-dif-1024.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "blenderkit:1d30963d-3b83-4a30-8e19-7570da9f775b",
+      "provider": "blenderkit",
+      "title": "Old concrete road",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/1d30963d-3b83-4a30-8e19-7570da9f775b/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/3b83b2cf739748729d045aef4c7d5fe4/files/thumbnail_ec3857aa-b817-438a-a1b2-52d8516a0fbf.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Matvey Sheyanov",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "freestylized:material:concrete_slab_05",
+      "provider": "freestylized",
+      "title": "Concrete Slabs 05",
+      "type": "material",
+      "url": "https://freestylized.com/material/concrete_slab_05/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/05/concrete_slabs_05_preview_hex151515_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:f16224e8-b7d1-42bb-916c-c6c37ee0715f",
+      "provider": "blenderkit",
+      "title": "Stylized Concrete",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f16224e8-b7d1-42bb-916c-c6c37ee0715f/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/3e5b6ed8aece46f796fe6c27ce153091/files/thumbnail_5d53a029-e971-40e4-9906-73335691b938.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Matheus Godoi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "freestylized:material:concrete_slab_04",
+      "provider": "freestylized",
+      "title": "Concrete Slabs 04",
+      "type": "material",
+      "url": "https://freestylized.com/material/concrete_slab_04/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/05/concrete_slabs_04_preview_hex151515_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:rough-coloured-concrete",
+      "provider": "opengameart",
+      "title": "Rough Coloured Concrete",
+      "type": "texture",
+      "url": "https://opengameart.org/content/rough-coloured-concrete",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/%28Concrete%2022%29%20Granite%20rough%20dirty%20concrete%20stone%20seamless%20texture%202048x2048.jpg",
+      "downloadable": true,
       "free": true
     }
   ]

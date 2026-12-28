@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:45:50.447Z",
+  "updatedAt": "2026-12-28T13:39:03.455Z",
   "assets": [
     {
       "id": "polyhaven:autumn_forest_04",
@@ -169,26 +169,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI107",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 107",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI107",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI107.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "threedtexel:brick-gazebo-hdri",
       "provider": "threedtexel",
       "title": "Brick Gazebo In Forest – HDRI",
@@ -249,26 +229,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI087",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 087",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI087",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI087.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:snowy_forest_path_01",
       "provider": "polyhaven",
       "title": "Snowy Forest Path 01",
@@ -286,26 +246,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DayEnvironmentHDRI078",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 078",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI078",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI078.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -333,26 +273,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI067",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 067",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI067",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI067.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:monks_forest",
       "provider": "polyhaven",
       "title": "Monk's forest",
@@ -370,26 +290,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DayEnvironmentHDRI091",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 091",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI091",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI091.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -438,26 +338,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI061",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 061",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI061",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI061.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:autumn_forest_01",
       "provider": "polyhaven",
       "title": "Autumn Forest 01",
@@ -499,26 +379,6 @@
         "exr"
       ],
       "maxResolution": "4k"
-    },
-    {
-      "id": "ambientcg:DayEnvironmentHDRI003",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 003",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI003",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI003.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "polyhaven:epping_forest_01",
@@ -564,26 +424,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:DayEnvironmentHDRI076",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 076",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI076",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI076.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:sunset_forest",
       "provider": "polyhaven",
       "title": "Sunset Forest",
@@ -625,26 +465,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:DayEnvironmentHDRI015",
-      "provider": "ambientcg",
-      "title": "Day Environment HDRI 015",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DayEnvironmentHDRI015",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DayEnvironmentHDRI015.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "polyhaven:forest_cave",
@@ -750,6 +570,195 @@
         "exr"
       ],
       "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:june-in-forest-at-polish-coast",
+      "provider": "hdrmaps",
+      "title": "June in forest at Polish coast",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/june-in-forest-at-polish-coast/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2020/06/hdrmaps_com_free_045_bg-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:cave-entry-in-the-forest",
+      "provider": "hdrmaps",
+      "title": "Cave entry in the forest",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/cave-entry-in-the-forest/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2020/06/hdrmaps_com_free_036_tonemapped_1-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "blenderkit:34ba00bb-5be0-4064-8c6f-52893a431b08",
+      "provider": "blenderkit",
+      "title": "City Forest Road",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/34ba00bb-5be0-4064-8c6f-52893a431b08/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a9e4a669da36457b93f1147aedb2f2b8/files/thumbnail_e1d784f1-0104-4e36-9e2b-1e0a5ff064c1.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Free poly",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "blenderkit:d6a7e2cd-e8f6-4638-bcdf-7a8179c687b3",
+      "provider": "blenderkit",
+      "title": "Morning on the forest",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/d6a7e2cd-e8f6-4638-bcdf-7a8179c687b3/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/462f10e900cf4f28981e6f57f91ccec3/files/thumbnail_46730b4f-53c1-40d9-aaee-d69c56480b7d.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "antoine f",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:43cf4166-d7b4-4e9d-a063-f5a7a9d6b990",
+      "provider": "blenderkit",
+      "title": "Pine forest 10k, unclipped",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/43cf4166-d7b4-4e9d-a063-f5a7a9d6b990/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/fa99112d281a4b0fa34e41ebea0524b8/files/thumbnail_7108ebf3-b2d3-4b48-ab7d-f3081a81d2e9_CzMx9as.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Paweł Wałasiewicz",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "blenderkit:27f7a963-c894-4f52-a698-a6bae025e597",
+      "provider": "blenderkit",
+      "title": "Forest Trees Plantation Aerial Nature",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/27f7a963-c894-4f52-a698-a6bae025e597/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/3dd58ff7e375487dbe572ec15e658534/files/thumbnail_f91bfc3e-057a-4ce0-9c87-34bccf4b5813.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:d5062143-af2b-4a4b-a7f0-d497921706c4",
+      "provider": "blenderkit",
+      "title": "Misty Jungle Forest Trees Mountain",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/d5062143-af2b-4a4b-a7f0-d497921706c4/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5a59cbc1970842a69b0d8a1c60f91c14/files/thumbnail_18438bbd-3785-400b-b0f8-85a9bd563267.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:5a873e3f-e4c1-4349-b2b1-b426ded2d0e1",
+      "provider": "blenderkit",
+      "title": "Jungle Forest Trail Dry Leaves Red Soil",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/5a873e3f-e4c1-4349-b2b1-b426ded2d0e1/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/f2d34e9894e2491a89b0b347d0301713/files/thumbnail_438adf22-678a-43c1-a34b-980ac774eec3.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "polyhaven:snowy_forest",
+      "provider": "polyhaven",
+      "title": "Snowy Forest",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/snowy_forest",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/snowy_forest.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Adrian Kubasa",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
     }
   ]
 }

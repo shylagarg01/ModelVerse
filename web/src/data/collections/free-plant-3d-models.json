@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-27T11:25:29.427Z",
+  "updatedAt": "2026-12-28T13:39:35.349Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -589,7 +589,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 802
+      "polyCount": 904
     },
     {
       "id": "polyfork:blue-lotus-plant-d1c92b",

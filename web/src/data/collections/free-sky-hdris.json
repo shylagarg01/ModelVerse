@@ -17,7 +17,7 @@
       "moon"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:26.458Z",
+  "updatedAt": "2026-12-28T13:39:44.957Z",
   "assets": [
     {
       "id": "polyhaven:kloofendal_48d_partly_cloudy_puresky",
@@ -100,26 +100,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:DaySkyHDRI071B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 071 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI071B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI071B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "hdrmaps:turnberg-sky-8",
       "provider": "hdrmaps",
       "title": "Turnberg Sky 8",
@@ -174,26 +154,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI069A",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 069 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI069A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI069A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -314,26 +274,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:DaySkyHDRI071A",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 071 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI071A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI071A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:citrus_orchard_road_puresky",
       "provider": "polyhaven",
       "title": "Citrus Orchard Road (Pure Sky)",
@@ -351,26 +291,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI070B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 070 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI070B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI070B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -434,26 +354,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI069B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 069 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI069B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI069B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -562,26 +462,6 @@
       "maxResolution": "10k"
     },
     {
-      "id": "ambientcg:DaySkyHDRI063B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 063 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI063B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI063B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "hdrmaps:turnberg-sky-4",
       "provider": "hdrmaps",
       "title": "Turnberg Sky 4",
@@ -624,26 +504,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:DaySkyHDRI067B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 067 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI067B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI067B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "hdrmaps:turnberg-sky-3",
       "provider": "hdrmaps",
       "title": "Turnberg Sky 3",
@@ -662,46 +522,6 @@
         "exr"
       ],
       "maxResolution": "10k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI072B",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 072 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI072B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI072B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:DaySkyHDRI072A",
-      "provider": "ambientcg",
-      "title": "Day Sky HDRI 072 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/DaySkyHDRI072A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/DaySkyHDRI072A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "hdrmaps:turnberg-sky-2",
@@ -743,6 +563,194 @@
         "exr"
       ],
       "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:1a5217ba-b6bf-43a5-811d-731541ecd84d",
+      "provider": "blenderkit",
+      "title": "Ocean Cloudy Sky Clouds Sunny Water Sea",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/1a5217ba-b6bf-43a5-811d-731541ecd84d/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/d5c74a48facd419fb73359c9512c3b63/files/thumbnail_6d5b7f11-e27b-49a9-9b7e-2f99a9dd18d3.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:52d6002b-5936-41b5-90f9-b218a6a9fce6",
+      "provider": "blenderkit",
+      "title": "Nature Sunny Ocean Cloudy Sky Clouds Sea",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/52d6002b-5936-41b5-90f9-b218a6a9fce6/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/b1ce3fb54d4544b2a1c4c08c213d8c0c/files/thumbnail_9136ee08-0d34-47f7-9b7e-a8e2984fc591.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:turnberg-sky-1",
+      "provider": "hdrmaps",
+      "title": "Turnberg Sky 1",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/turnberg-sky-1/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/09/free_hdr_140-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "polyhaven:citrus_orchard_puresky",
+      "provider": "polyhaven",
+      "title": "Citrus Orchard (Pure Sky)",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/citrus_orchard_puresky",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/citrus_orchard_puresky.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Dimitrios Savva, Jarod Guest",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "hdrmaps:altewalde-sky-dome",
+      "provider": "hdrmaps",
+      "title": "Altewalde Sky Dome",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/altewalde-sky-dome/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2023/02/free_hdr_130_sky_hdri_map-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "polyhaven:kloppenheim_02_puresky",
+      "provider": "polyhaven",
+      "title": "Kloppenheim 02 (Pure Sky)",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/kloppenheim_02_puresky",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/kloppenheim_02_puresky.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Greg Zaal, Jarod Guest",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "polyhaven:rustig_koppie_puresky",
+      "provider": "polyhaven",
+      "title": "Rustig Koppie (Pure Sky)",
+      "type": "hdri",
+      "url": "https://polyhaven.com/a/rustig_koppie_puresky",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/rustig_koppie_puresky.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Greg Zaal, Jarod Guest",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "hdr",
+        "exr"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "blenderkit:8f4d1449-b832-4039-9763-df2924e97d49",
+      "provider": "blenderkit",
+      "title": "Sunny Sky Ocean Horizon Cloudy Water Sea",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8f4d1449-b832-4039-9763-df2924e97d49/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/cf247fa689d246f6aa31e7502193ed77/files/thumbnail_22d9049b-2185-46f2-b46e-a60edb095fd6.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:free-sky-dome-timelapse-1",
+      "provider": "hdrmaps",
+      "title": "Free Sky Dome Timelapse 1",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/free-sky-dome-timelapse-1/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2022/07/free_sky_dome_tl1_001_thumb-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ]
     }
   ]
 }

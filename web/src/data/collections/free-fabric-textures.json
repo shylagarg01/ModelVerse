@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:45:46.413Z",
+  "updatedAt": "2026-12-28T13:38:57.360Z",
   "assets": [
     {
       "id": "polyhaven:fabric_pattern_07",
@@ -55,27 +55,6 @@
         "blend"
       ],
       "maxResolution": "4k"
-    },
-    {
-      "id": "ambientcg:Fabric081C",
-      "provider": "ambientcg",
-      "title": "Fabric 081 C",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric081C",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric081C.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "cgbookcase:fabric-10-small",
@@ -176,27 +155,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Fabric061",
-      "provider": "ambientcg",
-      "title": "Fabric 061",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric061",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric061.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -324,27 +282,6 @@
       "maxResolution": "2k"
     },
     {
-      "id": "ambientcg:Fabric066",
-      "provider": "ambientcg",
-      "title": "Fabric 066",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric066",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric066.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:fabric-10-large",
       "provider": "cgbookcase",
       "title": "Fabric 10 large",
@@ -447,27 +384,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Fabric083",
-      "provider": "ambientcg",
-      "title": "Fabric 083",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric083",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric083.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:fabric-09",
       "provider": "cgbookcase",
       "title": "Fabric 09",
@@ -545,69 +461,6 @@
       "free": true
     },
     {
-      "id": "ambientcg:Fabric085",
-      "provider": "ambientcg",
-      "title": "Fabric 085",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric085",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric085.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Fabric086",
-      "provider": "ambientcg",
-      "title": "Fabric 086",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric086",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric086.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Fabric087",
-      "provider": "ambientcg",
-      "title": "Fabric 087",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Fabric087",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Fabric087.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "opengameart:steampunk-coordinates-fabric",
       "provider": "opengameart",
       "title": "Steampunk Coordinates Fabric",
@@ -647,6 +500,114 @@
         "blend"
       ],
       "maxResolution": "2k"
+    },
+    {
+      "id": "opengameart:fabric-flowers-seamless-texture-with-normalmap-0",
+      "provider": "opengameart",
+      "title": "Fabric - Flowers - Seamless Texture With Normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/fabric-flowers-seamless-texture-with-normalmap-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Flowers2_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "itchio:k2studio/fabric-pbr-textures-10-seamless-2k-denim-leather-linen-tweed",
+      "provider": "itchio",
+      "title": "Fabric PBR Textures 10 Seamless 2K Denim Leather Linen Tweed",
+      "type": "material",
+      "url": "https://k2studio.itch.io/fabric-pbr-textures-10-seamless-2k-denim-leather-linen-tweed",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MDU5NDA3LmpwZw==/315x250%23c/QET78y.jpg",
+      "downloadable": false,
+      "author": "k2studio",
+      "free": true
+    },
+    {
+      "id": "blenderkit:1995ff6a-0f29-4be0-8c2d-5b6eba6e9242",
+      "provider": "blenderkit",
+      "title": "Fluffy Velvet Fabric",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/1995ff6a-0f29-4be0-8c2d-5b6eba6e9242/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/b195316050b1416a8768db072f70f42e/files/thumbnail_620052cc-6c7a-4208-8e47-4c0fa734383c.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:fabric-stripes-seamless-texture-with-normalmap",
+      "provider": "opengameart",
+      "title": "Fabric - Stripes - Seamless Texture With Normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/fabric-stripes-seamless-texture-with-normalmap",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/FabricStripy_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "itchio:hbqe/meadow-fabrics-procreate-brushes",
+      "provider": "itchio",
+      "title": "Meadow Fabrics Vol. 1 - 21 Seamless Fabric Brushes for Procreate",
+      "type": "texture",
+      "url": "https://hbqe.itch.io/meadow-fabrics-procreate-brushes",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0NzU5MTE1LmpwZw==/315x250%23c/1y%2BU3t.jpg",
+      "downloadable": false,
+      "author": "hbqe",
+      "free": true
+    },
+    {
+      "id": "polyhaven:denim_fabric",
+      "provider": "polyhaven",
+      "title": "Denim Fabric",
+      "type": "material",
+      "url": "https://polyhaven.com/a/denim_fabric",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/denim_fabric.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:ee1988a3-9dbb-4b5e-b5af-20b77d8fbf88",
+      "provider": "blenderkit",
+      "title": "Medieval Fabric - Castle Pattern",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/ee1988a3-9dbb-4b5e-b5af-20b77d8fbf88/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/adce2199cdbb45ceb6a4e5e11786e106/files/thumbnail_ced5e38e-cb82-4fda-b1db-ca42312b7fa9.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Take Refuge TV",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }

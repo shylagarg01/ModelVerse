@@ -12,7 +12,7 @@
       "dungeon and dragons"
     ]
   },
-  "updatedAt": "2026-12-25T11:45:44.288Z",
+  "updatedAt": "2026-12-28T13:38:55.663Z",
   "assets": [
     {
       "id": "blenderkit:bb93c779-bf60-439b-96d2-99167435443d",
@@ -532,17 +532,19 @@
     {
       "id": "cgtrader:stylized-dungeon-kit-free-sample-6-modular-low-poly-pieces",
       "provider": "cgtrader",
-      "title": "Stylized Dungeon Kit FREE Sample 6 Modular Low Poly Pieces",
+      "title": "Free Stylized Dungeon Sample 24 Modular Pieces Unity and Godot",
       "type": "model",
       "url": "https://www.cgtrader.com/free-3d-models/exterior/historic-exterior/stylized-dungeon-kit-free-sample-6-modular-low-poly-pieces",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/6jbbk4t5qscxxcdxmr4rg5t9smai/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/sample-cover-1920x1080.jpg",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/0vvnbvpia8sbykfmspguuyawenui/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/00-cover.jpg",
       "downloadable": false,
       "free": true,
       "formats": [
+        "unitypackage",
         "obj",
         "png",
         "fbx",
-        "gltf"
+        "blend",
+        "uasset"
       ]
     },
     {

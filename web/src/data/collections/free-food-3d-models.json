@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-27T11:24:53.425Z",
+  "updatedAt": "2026-12-28T13:39:01.349Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -210,17 +210,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 1348
-    },
-    {
-      "id": "itchio:binbun3d/food-mega-pack",
-      "provider": "itchio",
-      "title": "Food Mega Pack - 3D Asset Pack",
-      "type": "model",
-      "url": "https://binbun3d.itch.io/food-mega-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI0OTU2NTMzLmpwZw==/315x250%23c/o768W5.jpg",
-      "downloadable": false,
-      "author": "Binbun",
-      "free": true
     },
     {
       "id": "polyhaven:food_avocado_01",
@@ -691,6 +680,29 @@
         "glb"
       ],
       "polyCount": 112
+    },
+    {
+      "id": "sketchfab:81983aad41fe4981b06dd2f26d98213c",
+      "provider": "sketchfab",
+      "title": "Gui (Chinese food vessel)",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-81983aad41fe4981b06dd2f26d98213c",
+      "thumbnailUrl": "https://media.sketchfab.com/models/81983aad41fe4981b06dd2f26d98213c/thumbnails/55f69ec0051d44dc9d2de16056c4f231/2e18bfc75dad4e49a464f2f592070288.jpeg",
+      "downloadable": false,
+      "author": "Minneapolis Institute of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 63936
     }
   ]
 }

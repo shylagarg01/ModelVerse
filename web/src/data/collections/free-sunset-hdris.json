@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:31.790Z",
+  "updatedAt": "2026-12-28T13:39:49.838Z",
   "assets": [
     {
       "id": "polyhaven:belfast_sunset_puresky",
@@ -173,26 +173,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI046B",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 046 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI046B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI046B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "threedtexel:break-area-sunset-hdri",
       "provider": "threedtexel",
       "title": "Park Break Area Sunset – HDRI",
@@ -251,26 +231,6 @@
         "exr"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:EveningSkyHDRI046A",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 046 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI046A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI046A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
     },
     {
       "id": "threedtexel:stationlot_subsetclear-hdri",
@@ -333,26 +293,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI032A",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 032 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI032A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI032A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:sunset_fairway",
       "provider": "polyhaven",
       "title": "Sunset Fairway",
@@ -397,26 +337,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:EveningSkyHDRI044B",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 044 B",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI044B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI044B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
       "id": "polyhaven:industrial_sunset_02_puresky",
       "provider": "polyhaven",
       "title": "Industrial Sunset 02 (Pure Sky)",
@@ -434,26 +354,6 @@
       "free": true,
       "formats": [
         "hdr",
-        "exr"
-      ],
-      "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:EveningSkyHDRI045A",
-      "provider": "ambientcg",
-      "title": "Evening Sky HDRI 045 A",
-      "type": "hdri",
-      "url": "https://ambientcg.com/a/EveningSkyHDRI045A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/EveningSkyHDRI045A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
         "exr"
       ],
       "maxResolution": "16k"
@@ -752,6 +652,108 @@
         "exr"
       ],
       "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:509bfba5-796c-45af-9c41-9200889feb71",
+      "provider": "blenderkit",
+      "title": "Blue Hour Pink Sunset Evening Twilight",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/509bfba5-796c-45af-9c41-9200889feb71/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/7daa4d7ff975488f942aada5dc7d818c/files/thumbnail_237b9828-a678-44ca-b406-f71c546458f7.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:b9108ac4-fd4d-438c-8f5f-4450652d5bba",
+      "provider": "blenderkit",
+      "title": "Golden Sunset Clouds",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/b9108ac4-fd4d-438c-8f5f-4450652d5bba/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/12edf06cd0b0444184c805abc756c6d9/files/thumbnail_0fb11825-fee2-4e8e-bb36-1a222b23a790.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "ANOOP syam",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "hdrmaps:sunset-at-watchtower",
+      "provider": "hdrmaps",
+      "title": "Sunset at watchtower",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/sunset-at-watchtower/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2020/06/free_hdr_098-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:sunset-over-cabo-de-gata",
+      "provider": "hdrmaps",
+      "title": "Sunset over Cabo de Gata",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/sunset-over-cabo-de-gata/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2020/06/free_hdr_094_thumb-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
+    },
+    {
+      "id": "hdrmaps:free-hdri-sunset-over-field",
+      "provider": "hdrmaps",
+      "title": "Free HDRI sunset over field",
+      "type": "hdri",
+      "url": "https://hdrmaps.com/freebies/free-hdri-sunset-over-field/",
+      "thumbnailUrl": "https://hdrmaps.com/wp-content/uploads/2020/06/hdrmaps_com_free_079-560x280.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://hdrmaps.com/terms-of-use/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "10k"
     }
   ]
 }

@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:08.591Z",
+  "updatedAt": "2026-12-28T13:39:28.931Z",
   "assets": [
     {
       "id": "polyhaven:metal_plate",
@@ -55,27 +55,6 @@
         "blend"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "ambientcg:Metal063",
-      "provider": "ambientcg",
-      "title": "Metal 063",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal063",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal063.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:657",
@@ -153,27 +132,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Metal049A",
-      "provider": "ambientcg",
-      "title": "Metal 049 A",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal049A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal049A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:648",
       "provider": "texturecan",
       "title": "Woven Steel Metal",
@@ -245,27 +203,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Metal055A",
-      "provider": "ambientcg",
-      "title": "Metal 055 A",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal055A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal055A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -366,27 +303,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:Metal046B",
-      "provider": "ambientcg",
-      "title": "Metal 046 B",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal046B",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal046B.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:635",
       "provider": "texturecan",
       "title": "Silver Metal Plate with Scratches, Rust and Dents",
@@ -462,27 +378,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "ambientcg:Metal048A",
-      "provider": "ambientcg",
-      "title": "Metal 048 A",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal048A",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal048A.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:628",
       "provider": "texturecan",
       "title": "Hexagonal Metal Frames with Concave Rubber",
@@ -534,27 +429,6 @@
       "formats": [
         "blend"
       ]
-    },
-    {
-      "id": "ambientcg:Metal064",
-      "provider": "ambientcg",
-      "title": "Metal 064",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Metal064",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Metal064.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "opengameart:free-texture-resource-pack-metal-nature-wood-and-structures",
@@ -670,6 +544,97 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/metalpreview.png",
       "downloadable": true,
       "free": true
+    },
+    {
+      "id": "threedtextures:metal-iron-guard-005",
+      "provider": "threedtextures",
+      "title": "Metal Iron Guard 005",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/12/17/metal-iron-guard-005/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/12/Material_2000.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/metalgrate-vol1",
+      "provider": "itchio",
+      "title": "Metal Grates Vol.1",
+      "type": "texture",
+      "url": "https://tempisq.itch.io/metalgrate-vol1",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MDk0LnBuZw==/315x250%23c/8kVVMA.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/metal-vol1",
+      "provider": "itchio",
+      "title": "Metal Plates Vol.1",
+      "type": "texture",
+      "url": "https://tempisq.itch.io/metal-vol1",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MDg3LnBuZw==/315x250%23c/nj1GAS.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "threedtextures:metal-base-scratched-001",
+      "provider": "threedtextures",
+      "title": "Metal Base Scratched 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/09/30/metal-base-scratched-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2001.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:metal_pattern_07",
+      "provider": "freestylized",
+      "title": "Metal Pattern 07",
+      "type": "material",
+      "url": "https://freestylized.com/material/metal_pattern_07/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/metal_pattern_07_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:8239609b-3100-4033-b0ef-71cd45207a4a",
+      "provider": "blenderkit",
+      "title": "Polished Silver Metal",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8239609b-3100-4033-b0ef-71cd45207a4a/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/4302517506454a30a9f1f73584f06a75/files/thumbnail_798edc89-9842-487b-b756-40201831da65.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "KID",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
     }
   ]
 }

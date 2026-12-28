@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:33.434Z",
+  "updatedAt": "2026-12-28T13:39:51.544Z",
   "assets": [
     {
       "id": "polyhaven:floor_tiles_06",
@@ -55,27 +55,6 @@
         "blend"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "ambientcg:Tiles141",
-      "provider": "ambientcg",
-      "title": "Tiles 141",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Tiles141",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Tiles141.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:656",
@@ -173,27 +152,6 @@
       ]
     },
     {
-      "id": "ambientcg:Tiles139",
-      "provider": "ambientcg",
-      "title": "Tiles 139",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Tiles139",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Tiles139.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:black-tiles-06",
       "provider": "cgbookcase",
       "title": "Black Tiles 06",
@@ -269,27 +227,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Tiles143",
-      "provider": "ambientcg",
-      "title": "Tiles 143",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Tiles143",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Tiles143.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:651",
       "provider": "texturecan",
       "title": "Severely Damaged Grey Tile Paving",
@@ -361,27 +298,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Tiles140",
-      "provider": "ambientcg",
-      "title": "Tiles 140",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Tiles140",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Tiles140.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -478,27 +394,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Tiles142",
-      "provider": "ambientcg",
-      "title": "Tiles 142",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Tiles142",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Tiles142.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -656,6 +551,86 @@
       "url": "https://opengameart.org/content/seamless-concrete-tiles",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/concrete_tiles.zip.preview.jpg",
       "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtextures:tiles-073",
+      "provider": "threedtextures",
+      "title": "Tiles 073",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/09/18/tiles-073/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2005.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:terracotta-floor-tiles-009",
+      "provider": "threedtextures",
+      "title": "Terracotta Floor Tiles 009",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/09/14/terracotta-floor-tiles-009/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2004.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:terracotta-floor-tiles-008",
+      "provider": "threedtextures",
+      "title": "Terracotta Floor Tiles 008",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/09/08/terracotta-floor-tiles-008/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/09/Material_2003.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-tiles-005",
+      "provider": "threedtextures",
+      "title": "Wood Tiles 005",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/08/24/wood-tiles-005/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/08/Material_2003.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:floor_tiles_34",
+      "provider": "freestylized",
+      "title": "Floor Tiles 34",
+      "type": "material",
+      "url": "https://freestylized.com/material/floor_tiles_34/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/floor_tiles_34_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
       "free": true
     }
   ]

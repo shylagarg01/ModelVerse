@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:04.640Z",
+  "updatedAt": "2026-12-28T13:39:18.371Z",
   "assets": [
     {
       "id": "polyhaven:marble_01",
@@ -55,27 +55,6 @@
         "blend"
       ],
       "maxResolution": "4k"
-    },
-    {
-      "id": "ambientcg:Marble012",
-      "provider": "ambientcg",
-      "title": "Marble 012",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Marble012",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Marble012.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:603",
@@ -153,27 +132,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "ambientcg:Marble016",
-      "provider": "ambientcg",
-      "title": "Marble 016",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Marble016",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Marble016.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:586",
       "provider": "texturecan",
       "title": "3D Illusion Marble Tiles",
@@ -245,27 +203,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Marble021",
-      "provider": "ambientcg",
-      "title": "Marble 021",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Marble021",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Marble021.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -347,27 +284,6 @@
         "blend"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "ambientcg:Marble006",
-      "provider": "ambientcg",
-      "title": "Marble 006",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Marble006",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Marble006.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:415",
@@ -464,27 +380,6 @@
         "blend"
       ],
       "maxResolution": "4k"
-    },
-    {
-      "id": "ambientcg:Marble014",
-      "provider": "ambientcg",
-      "title": "Marble 014",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Marble014",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Marble014.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:334",
@@ -667,6 +562,72 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/marble-palace-clear-pbr",
+      "provider": "itchio",
+      "title": "Marble Palace Clear PBR Materials",
+      "type": "material",
+      "url": "https://tempisq.itch.io/marble-palace-clear-pbr",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIyODkxLnBuZw==/315x250%23c/1k%2F2YX.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "threedtextures:white-marble-006",
+      "provider": "threedtextures",
+      "title": "White Marble 006",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/05/07/white-marble-006/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/05/Material_1937.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/marble-palace-decay-pbr",
+      "provider": "itchio",
+      "title": "Marble Palace Decay PBR Materials",
+      "type": "material",
+      "url": "https://tempisq.itch.io/marble-palace-decay-pbr",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIzMTMxLnBuZw==/315x250%23c/8WaZDp.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "threedtextures:marble-white-008",
+      "provider": "threedtextures",
+      "title": "Marble White 008",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/06/20/marble-white-008/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/06/Material_2084.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "itchio:tempisq/marble-palace-storm-pbr",
+      "provider": "itchio",
+      "title": "Marble Palace Storm PBR Materials",
+      "type": "material",
+      "url": "https://tempisq.itch.io/marble-palace-storm-pbr",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNjIzMTA2LnBuZw==/315x250%23c/r0HpIk.png",
+      "downloadable": false,
+      "author": "tempisq",
       "free": true
     }
   ]

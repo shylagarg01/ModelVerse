@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:21.794Z",
+  "updatedAt": "2026-12-28T13:39:41.408Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -166,27 +166,6 @@
       "free": true
     },
     {
-      "id": "ambientcg:Rust009",
-      "provider": "ambientcg",
-      "title": "Rust 009",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust009",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust009.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "blenderkit:fb174a99-e74c-4e3f-814a-96af6822c1a6",
       "provider": "blenderkit",
       "title": "Painted metal with rust",
@@ -234,27 +213,6 @@
       "free": true
     },
     {
-      "id": "ambientcg:Rust010",
-      "provider": "ambientcg",
-      "title": "Rust 010",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust010",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust010.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:rusty-painted-metal-02",
       "provider": "cgbookcase",
       "title": "Rusty Painted Metal 02",
@@ -272,27 +230,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:Rust007",
-      "provider": "ambientcg",
-      "title": "Rust 007",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust007",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust007.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:rusty-painted-metal-01",
       "provider": "cgbookcase",
       "title": "Rusty Painted Metal 01",
@@ -308,27 +245,6 @@
       },
       "free": true,
       "maxResolution": "4k"
-    },
-    {
-      "id": "ambientcg:Rust008",
-      "provider": "ambientcg",
-      "title": "Rust 008",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust008",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust008.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "opengameart:rust-semi-seamless",
@@ -406,27 +322,6 @@
         "gltf"
       ],
       "maxResolution": "16k"
-    },
-    {
-      "id": "ambientcg:Rust004",
-      "provider": "ambientcg",
-      "title": "Rust 004",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust004",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust004.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "cgbookcase:rusty-corrugated-metal-panel-02",
@@ -669,6 +564,92 @@
       "downloadable": false,
       "author": "JKXT",
       "free": true
+    },
+    {
+      "id": "blenderkit:12fe20d4-fe61-4b9f-85d7-c58c40a38a2f",
+      "provider": "blenderkit",
+      "title": "Rusted Bronze",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/12fe20d4-fe61-4b9f-85d7-c58c40a38a2f/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/0584b2c23b5f4ed3b46af13bd18d5e27/files/thumbnail_8cc38611-af46-4916-9e37-d04f5a203672.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Jair Del Real",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "blenderkit:b0da3ff4-6dad-4667-b8c4-c6a6a9cfafa2",
+      "provider": "blenderkit",
+      "title": "Rust",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/b0da3ff4-6dad-4667-b8c4-c6a6a9cfafa2/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6911dc45d1854c6c89fe41aa91ffab30/files/thumbnail_fbf0d014-35b2-4987-9032-d52a807f0b5b.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Linka Palm",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:metal-rusted-010",
+      "provider": "threedtextures",
+      "title": "Metal Rusted 010",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/03/27/metal-rusted-010/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/03/Material_2060.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "opengameart:8-seamless-procedural-textures-marble-moss-lava-stone-sand-ice-rust-wood",
+      "provider": "opengameart",
+      "title": "8 Seamless Procedural Textures (marble, moss, lava, stone, sand, ice, rust, wood)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/8-seamless-procedural-textures-marble-moss-lava-stone-sand-ice-rust-wood",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/cover-1280x720.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtexel:manhole-rusty-decals-2",
+      "provider": "threedtexel",
+      "title": "Rusty Square Manhole Cover – Decal",
+      "type": "texture",
+      "url": "https://3dtexel.com/product/manhole-rusty-decals-2/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/05/Untitled_Face-234-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
     }
   ]
 }

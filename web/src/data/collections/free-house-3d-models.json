@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-27T11:25:08.249Z",
+  "updatedAt": "2026-12-28T13:39:11.980Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -444,77 +444,6 @@
       "polyCount": 4738
     },
     {
-      "id": "polyfork:small-detached-house-36b4fa",
-      "provider": "polyfork",
-      "title": "Small Detached House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/small-detached-house-36b4fa",
-      "thumbnailUrl": "https://polyfork.dev/files/small-detached-house-36b4fa/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2122,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:beaux-arts-granite-clock-8bd713",
-      "provider": "polyfork",
-      "title": "Custom House, The Bund, Shanghai",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713",
-      "thumbnailUrl": "https://polyfork.dev/files/beaux-arts-granite-clock-8bd713/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3927
-    },
-    {
-      "id": "polyfork:japanese-suburban-house-0d0479",
-      "provider": "polyfork",
-      "title": "Japanese Suburban House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/japanese-suburban-house-0d0479",
-      "thumbnailUrl": "https://polyfork.dev/files/japanese-suburban-house-0d0479/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2788,
-      "rigged": true
-    },
-    {
       "id": "threedassets:christmas-storybook-iced-gingerbread-house-ae97e043",
       "provider": "threedassets",
       "title": "Iced gingerbread house (Christmas Storybook)",
@@ -665,6 +594,77 @@
       "downloadable": false,
       "author": "maschiaT",
       "free": true
+    },
+    {
+      "id": "polyfork:house-of-world-cultures-2c6f79",
+      "provider": "polyfork",
+      "title": "House of World Cultures, Berlin Tiergarten",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/house-of-world-cultures-2c6f79",
+      "thumbnailUrl": "https://polyfork.dev/files/house-of-world-cultures-2c6f79/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 5901
+    },
+    {
+      "id": "polyfork:floating-raft-house-d15cbf",
+      "provider": "polyfork",
+      "title": "Floating Raft House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/floating-raft-house-d15cbf",
+      "thumbnailUrl": "https://polyfork.dev/files/floating-raft-house-d15cbf/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3664,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:kyoto-low-fronted-machiya-0061f6",
+      "provider": "polyfork",
+      "title": "Kyoto Low-Fronted Machiya House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/kyoto-low-fronted-machiya-0061f6",
+      "thumbnailUrl": "https://polyfork.dev/files/kyoto-low-fronted-machiya-0061f6/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4345,
+      "rigged": true
     }
   ]
 }

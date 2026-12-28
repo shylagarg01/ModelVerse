@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:45:56.264Z",
+  "updatedAt": "2026-12-28T13:39:09.178Z",
   "assets": [
     {
       "id": "polyhaven:aerial_grass_rock",
@@ -55,27 +55,6 @@
         "blend"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "ambientcg:Grass005",
-      "provider": "ambientcg",
-      "title": "Grass 005",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Grass005",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass005.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
     },
     {
       "id": "texturecan:469",
@@ -174,27 +153,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:Grass001",
-      "provider": "ambientcg",
-      "title": "Grass 001",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Grass001",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass001.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:468",
       "provider": "texturecan",
       "title": "Square Concrete Tiles with Grass",
@@ -291,27 +249,6 @@
       "maxResolution": "2k"
     },
     {
-      "id": "ambientcg:Grass004",
-      "provider": "ambientcg",
-      "title": "Grass 004",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Grass004",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass004.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:287",
       "provider": "texturecan",
       "title": "Stylized Meadow Grass Texture",
@@ -391,27 +328,6 @@
       "maxResolution": "2k"
     },
     {
-      "id": "ambientcg:Grass008",
-      "provider": "ambientcg",
-      "title": "Grass 008",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Grass008",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass008.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "texturecan:242",
       "provider": "texturecan",
       "title": "Long Grass Texture",
@@ -449,27 +365,6 @@
         "exr",
         "blend",
         "gltf"
-      ],
-      "maxResolution": "8k"
-    },
-    {
-      "id": "ambientcg:Grass006",
-      "provider": "ambientcg",
-      "title": "Grass 006",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Grass006",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass006.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
       ],
       "maxResolution": "8k"
     },
@@ -690,6 +585,93 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNTQ5MDQzLnBuZw==/315x250%23c/DQ0SbG.png",
       "downloadable": false,
       "author": "Heartbeast",
+      "free": true
+    },
+    {
+      "id": "texturescom:132474",
+      "provider": "texturescom",
+      "title": "Grass",
+      "type": "texture",
+      "url": "https://www.textures.com/download/3d-scanned-grass-atlas-12/132474",
+      "thumbnailUrl": "https://www.textures.com/system/gallery/photos/Nature/114636-Grass/ps132474/132474_thumbnail_small.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "Textures.com License",
+        "url": "https://www.textures.com/about/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "8K"
+    },
+    {
+      "id": "blenderkit:20c71b41-b5d7-40f0-917d-36b93ce50941",
+      "provider": "blenderkit",
+      "title": "Grass",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/20c71b41-b5d7-40f0-917d-36b93ce50941/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/95942d35f6134288886f5e4a16e07624/files/thumbnail_520aca01-8fa7-4ef8-afdd-e40596e2aad5.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "z1",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "freestylized:material:grass_10",
+      "provider": "freestylized",
+      "title": "Grass 10",
+      "type": "material",
+      "url": "https://freestylized.com/material/grass_10/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/grass_10_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:grass-005",
+      "provider": "threedtextures",
+      "title": "Grass 005",
+      "type": "material",
+      "url": "https://3dtextures.me/2020/08/28/grass-005/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/08/Material_1617.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "texturecan:258",
+      "provider": "texturecan",
+      "title": "Pond Side Grassy and Muddy Land",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/258/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/ground_0032/ground_0032_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
       "free": true
     }
   ]

@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-27T11:25:38.343Z",
+  "updatedAt": "2026-12-28T13:39:47.141Z",
   "assets": [
     {
       "id": "blenderkit:e7be3287-3f58-4d12-8111-84e69f60e858",
@@ -540,7 +540,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 480
+      "polyCount": 663
     },
     {
       "id": "kenney:space-station-kit",
@@ -588,7 +588,7 @@
       "title": "Space Kit",
       "type": "model",
       "url": "https://kenney.nl/assets/space-kit",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzY3ODAzMzAucG5n/315x250%23c/i3iwZw.png",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Preview_184.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
