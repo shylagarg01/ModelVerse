@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-28T13:39:06.916Z",
+  "updatedAt": "2026-12-29T13:00:36.264Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -242,17 +242,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 196
-    },
-    {
-      "id": "itchio:kaylousberg/furniture-bits",
-      "provider": "itchio",
-      "title": "KayKit : Furniture Bits",
-      "type": "model",
-      "url": "https://kaylousberg.itch.io/furniture-bits",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MTI2MTkzLnBuZw==/315x250%23c/s2twR7.png",
-      "downloadable": false,
-      "author": "Kay Lousberg",
-      "free": true
     },
     {
       "id": "polyhaven:sofa_03",
@@ -640,6 +629,26 @@
         "usdz"
       ],
       "polyCount": 1044
+    },
+    {
+      "id": "threedassets:bedroom-and-living-room-furniture-dining-table-round-4-31267413",
+      "provider": "threedassets",
+      "title": "Dining Table Round 4seat (Bedroom and Living Room Furniture)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/bedroom-and-living-room-furniture-dining-table-round-4-31267413",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/38792/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 464
     }
   ]
 }

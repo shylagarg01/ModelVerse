@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-28T13:39:11.980Z",
+  "updatedAt": "2026-12-29T13:00:42.063Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -504,53 +504,6 @@
       "polyCount": 3716
     },
     {
-      "id": "polyfork:bixiga-italian-cantina-house-4d28dd",
-      "provider": "polyfork",
-      "title": "Bixiga Italian Cantina House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd",
-      "thumbnailUrl": "https://polyfork.dev/files/bixiga-italian-cantina-house-4d28dd/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4132
-    },
-    {
-      "id": "polyfork:beijing-hutong-courtyard-house-d3e162",
-      "provider": "polyfork",
-      "title": "Beijing Hutong Courtyard House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162",
-      "thumbnailUrl": "https://polyfork.dev/files/beijing-hutong-courtyard-house-d3e162/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4400,
-      "rigged": true
-    },
-    {
       "id": "itchio:evarrrt/house-3d-assets",
       "provider": "itchio",
       "title": "House 3D Assets",
@@ -560,29 +513,6 @@
       "downloadable": false,
       "author": "Evarrrt",
       "free": true
-    },
-    {
-      "id": "polyfork:la-boca-painted-tin-5d9144",
-      "provider": "polyfork",
-      "title": "La Boca Painted Tin House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/la-boca-painted-tin-5d9144",
-      "thumbnailUrl": "https://polyfork.dev/files/la-boca-painted-tin-5d9144/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3578
     },
     {
       "id": "itchio:maschiat/house-3d-model",
@@ -665,6 +595,76 @@
       ],
       "polyCount": 4345,
       "rigged": true
+    },
+    {
+      "id": "polyfork:stilt-house-a4d4b6",
+      "provider": "polyfork",
+      "title": "Stilt House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/stilt-house-a4d4b6",
+      "thumbnailUrl": "https://polyfork.dev/files/stilt-house-a4d4b6/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3284,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:two-storey-merchant-house-90c7cb",
+      "provider": "polyfork",
+      "title": "Two-Storey Merchant House with Shops",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/two-storey-merchant-house-90c7cb",
+      "thumbnailUrl": "https://polyfork.dev/files/two-storey-merchant-house-90c7cb/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4037
+    },
+    {
+      "id": "polyfork:berlin-new-build-apartment-1e19e9",
+      "provider": "polyfork",
+      "title": "Berlin New-Build Apartment House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9",
+      "thumbnailUrl": "https://polyfork.dev/files/berlin-new-build-apartment-1e19e9/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4367
     }
   ]
 }

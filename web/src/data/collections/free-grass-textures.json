@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-28T13:39:09.178Z",
+  "updatedAt": "2026-12-29T13:00:38.570Z",
   "assets": [
     {
       "id": "polyhaven:aerial_grass_rock",
@@ -642,23 +642,6 @@
       "free": true
     },
     {
-      "id": "threedtextures:grass-005",
-      "provider": "threedtextures",
-      "title": "Grass 005",
-      "type": "material",
-      "url": "https://3dtextures.me/2020/08/28/grass-005/",
-      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/08/Material_1617.jpg?fit=600%2C800&ssl=1",
-      "downloadable": false,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "maxResolution": "1k"
-    },
-    {
       "id": "texturecan:258",
       "provider": "texturecan",
       "title": "Pond Side Grassy and Muddy Land",
@@ -673,6 +656,27 @@
         "attributionRequired": false
       },
       "free": true
+    },
+    {
+      "id": "ambientcg:Grass005",
+      "provider": "ambientcg",
+      "title": "Grass 005",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Grass005",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Grass005.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }

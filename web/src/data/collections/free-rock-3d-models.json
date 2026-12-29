@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-28T13:39:39.371Z",
+  "updatedAt": "2026-12-29T13:01:09.750Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -248,7 +248,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 140
+      "polyCount": 274
     },
     {
       "id": "blenderkit:8ab9b241-1d30-41a8-8673-2a5aa4f8ef47",
@@ -319,7 +319,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 430
+      "polyCount": 318
     },
     {
       "id": "blenderkit:4391bbfc-5ecf-4cbc-91f4-ba7caa2b7d05",
