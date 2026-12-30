@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-28T13:39:01.349Z",
+  "updatedAt": "2026-12-30T12:12:53.182Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -429,26 +429,6 @@
       "rigged": true
     },
     {
-      "id": "threedassets:pets-and-companions-hd-feeding-bowls-f3651043",
-      "provider": "threedassets",
-      "title": "Food And Water Bowls (Pets and Companions HD)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/pets-and-companions-hd-feeding-bowls-f3651043",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28175/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2768
-    },
-    {
       "id": "opengameart:food-pack-0",
       "provider": "opengameart",
       "title": "Food Pack",
@@ -457,47 +437,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/foodPackPreview.png",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
-      "provider": "threedassets",
-      "title": "Gondola Run Pet Food (Pixel Modern Supermarket)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27981/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1056
-    },
-    {
-      "id": "threedassets:street-food-market-and-food-trucks-food-truck-serving--504d5172",
-      "provider": "threedassets",
-      "title": "Food Truck Serving Open (Street Food Market and Food Trucks)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/street-food-market-and-food-trucks-food-truck-serving--504d5172",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/34278/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 868,
-      "animated": true
     },
     {
       "id": "cgtrader:hamburger-e9ac7341-5964-4eaa-bd35-e4dfa46f87f4",
@@ -517,17 +456,6 @@
         "fbx"
       ],
       "animated": true
-    },
-    {
-      "id": "itchio:godzillanaynay/random-foods",
-      "provider": "itchio",
-      "title": "random foods",
-      "type": "model",
-      "url": "https://godzillanaynay.itch.io/random-foods",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzE5NjA4NDM3LnBuZw==/315x250%23c/p07u5j.png",
-      "downloadable": false,
-      "author": "godzillanaynay",
-      "free": true
     },
     {
       "id": "cgtrader:free-stylized-food-pack-20-low-poly-foods",
@@ -642,46 +570,6 @@
       "free": true
     },
     {
-      "id": "threedassets:survival-food-and-preservation-hanging-food-basket-e32954b7",
-      "provider": "threedassets",
-      "title": "Hanging Food Basket (Survival Food and Preservation)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/survival-food-and-preservation-hanging-food-basket-e32954b7",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/21798/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 448
-    },
-    {
-      "id": "threedassets:supermarket-operations-pet-food-sack-59723f4e",
-      "provider": "threedassets",
-      "title": "Pet Food Sack (Supermarket Operations)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/supermarket-operations-pet-food-sack-59723f4e",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26948/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 112
-    },
-    {
       "id": "sketchfab:81983aad41fe4981b06dd2f26d98213c",
       "provider": "sketchfab",
       "title": "Gui (Chinese food vessel)",
@@ -703,6 +591,107 @@
         "usdz"
       ],
       "polyCount": 63936
+    },
+    {
+      "id": "sketchfab:c3fbe533144e41feb66876ede6118c1d",
+      "provider": "sketchfab",
+      "title": "Ding food vessel, 12th C BCE",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-c3fbe533144e41feb66876ede6118c1d",
+      "thumbnailUrl": "https://media.sketchfab.com/models/c3fbe533144e41feb66876ede6118c1d/thumbnails/876f20fcd2a343b7bb4f801ed5442c4e/dad9ea88a1fc489ca3f7496cb4a45eb7.jpeg",
+      "downloadable": false,
+      "author": "Minneapolis Institute of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 64000
+    },
+    {
+      "id": "itchio:donut2d3d/food-pack-3d-free-cc0",
+      "provider": "itchio",
+      "title": "Food Pack 3D free cc0",
+      "type": "model",
+      "url": "https://donut2d3d.itch.io/food-pack-3d-free-cc0",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM1NDA0Mjg1LnBuZw==/315x250%23c/%2B4uWDt.png",
+      "downloadable": false,
+      "author": "DonutBoy",
+      "free": true
+    },
+    {
+      "id": "opengameart:food-pack-cooking",
+      "provider": "opengameart",
+      "title": "Food Pack: Cooking",
+      "type": "model",
+      "url": "https://opengameart.org/content/food-pack-cooking",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/food_cooking_render.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sketchfab:8f45c5ab58794f4faca0c242f89fdf22",
+      "provider": "sketchfab",
+      "title": "Shengding Food Vessel, around 575 BCE",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-8f45c5ab58794f4faca0c242f89fdf22",
+      "thumbnailUrl": "https://media.sketchfab.com/models/8f45c5ab58794f4faca0c242f89fdf22/thumbnails/b285535261be440c9777bd265857a939/1e6a55aa01584b4e8b3c491df5053bc6.jpeg",
+      "downloadable": false,
+      "author": "Minneapolis Institute of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 64178
+    },
+    {
+      "id": "itchio:motion3dfilm/stylized-ramen-street-food-stall-free-3d-game-asset-glb-fbx-obj-blend",
+      "provider": "itchio",
+      "title": "FREE Stylized Ramen Street Food Stall — 3D Game Asset (GLB, FBX, OBJ, Blend)",
+      "type": "model",
+      "url": "https://motion3dfilm.itch.io/stylized-ramen-street-food-stall-free-3d-game-asset-glb-fbx-obj-blend",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0NzI2NjE5LmpwZw==/315x250%23c/TanDsK.jpg",
+      "downloadable": false,
+      "author": "GIZMO 3D",
+      "free": true
+    },
+    {
+      "id": "polyfork:soviet-era-district-food-ee0b80",
+      "provider": "polyfork",
+      "title": "Soviet-Era District Food Store Pavilion",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/soviet-era-district-food-ee0b80",
+      "thumbnailUrl": "https://polyfork.dev/files/soviet-era-district-food-ee0b80/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4255
     }
   ]
 }

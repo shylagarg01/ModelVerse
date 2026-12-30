@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-29T13:00:42.063Z",
+  "updatedAt": "2026-12-30T12:13:03.084Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -117,48 +117,6 @@
       "polyCount": 41991
     },
     {
-      "id": "threedassets:medieval-mmo-starter-realm-timber-house-small-25223f49",
-      "provider": "threedassets",
-      "title": "Timber House Small (Medieval MMO Starter Realm)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-timber-house-small-25223f49",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28757/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2564,
-      "animated": true
-    },
-    {
-      "id": "threedassets:medieval-mmo-starter-realm-timber-house-large-4ffa48c3",
-      "provider": "threedassets",
-      "title": "Timber House Large (Medieval MMO Starter Realm)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-timber-house-large-4ffa48c3",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28760/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 5800,
-      "animated": true
-    },
-    {
       "id": "opengameart:modular-house-3d-models",
       "provider": "opengameart",
       "title": "Modular House - 3D Models",
@@ -210,26 +168,6 @@
       "free": true
     },
     {
-      "id": "threedassets:voxel-city-districts-garage-house-6fa7e8ae",
-      "provider": "threedassets",
-      "title": "Garage House (Voxel City Districts)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/voxel-city-districts-garage-house-6fa7e8ae",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/24770/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 924
-    },
-    {
       "id": "opengameart:simple-house",
       "provider": "opengameart",
       "title": "Simple house",
@@ -240,27 +178,6 @@
       "free": true
     },
     {
-      "id": "threedassets:korean-hanok-village-and-street-village-gate-house-94dd896b",
-      "provider": "threedassets",
-      "title": "Village Gate House (Korean Hanok Village and Street)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/korean-hanok-village-and-street-village-gate-house-94dd896b",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/38032/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 6400,
-      "animated": true
-    },
-    {
       "id": "opengameart:ordinary-house",
       "provider": "opengameart",
       "title": "Ordinary House",
@@ -269,26 +186,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/9cb084584741f632608fe343c70e8efa.jpg",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:viking-age-longhouse-and-longship-turf-pit-house-0d532fe1",
-      "provider": "threedassets",
-      "title": "Turf Pit House (Viking Age Longhouse and Longship)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/viking-age-longhouse-and-longship-turf-pit-house-0d532fe1",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/30175/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 15208
     },
     {
       "id": "opengameart:modular-medieval-house-pack-06",
@@ -309,26 +206,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/house_preview_0.png",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:feudal-japan-castle-town-bath-house-f3524f03",
-      "provider": "threedassets",
-      "title": "Bath House (Feudal Japan Castle Town)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/feudal-japan-castle-town-bath-house-f3524f03",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26209/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2728
     },
     {
       "id": "cgtrader:modern-house-5-38935020-2410-474e-9f8c-047ceb667f9e",
@@ -442,66 +319,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 4738
-    },
-    {
-      "id": "threedassets:christmas-storybook-iced-gingerbread-house-ae97e043",
-      "provider": "threedassets",
-      "title": "Iced gingerbread house (Christmas Storybook)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/christmas-storybook-iced-gingerbread-house-ae97e043",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/18764/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1896
-    },
-    {
-      "id": "threedassets:storybook-christmas-market-iced-gingerbread-house-4dfd219b",
-      "provider": "threedassets",
-      "title": "Iced Gingerbread House (Storybook Christmas Market)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/storybook-christmas-market-iced-gingerbread-house-4dfd219b",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19722/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 3316
-    },
-    {
-      "id": "threedassets:feudal-japan-castle-town-tea-house-a168f962",
-      "provider": "threedassets",
-      "title": "Tea House (Feudal Japan Castle Town)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/feudal-japan-castle-town-tea-house-a168f962",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26208/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 3716
     },
     {
       "id": "itchio:evarrrt/house-3d-assets",
@@ -665,6 +482,181 @@
         "obj"
       ],
       "polyCount": 4367
+    },
+    {
+      "id": "polyfork:san-francisco-sunset-district-8d2199",
+      "provider": "polyfork",
+      "title": "San Francisco Sunset District Stucco Row House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/san-francisco-sunset-district-8d2199",
+      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-sunset-district-8d2199/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3426,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:san-francisco-queen-anne-4a67ea",
+      "provider": "polyfork",
+      "title": "San Francisco Queen Anne Painted Lady House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/san-francisco-queen-anne-4a67ea",
+      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-queen-anne-4a67ea/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "polyfork:san-francisco-italianate-bay-373ce0",
+      "provider": "polyfork",
+      "title": "San Francisco Italianate Bay-Window Row House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/san-francisco-italianate-bay-373ce0",
+      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-italianate-bay-373ce0/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3676
+    },
+    {
+      "id": "polyfork:hong-kong-new-territories-007e72",
+      "provider": "polyfork",
+      "title": "Hong Kong New Territories Village House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/hong-kong-new-territories-007e72",
+      "thumbnailUrl": "https://polyfork.dev/files/hong-kong-new-territories-007e72/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3985
+    },
+    {
+      "id": "itchio:motion3dfilm/stylized-mushroom-house-free-3d-game-asset-glb-fbx-obj-blend",
+      "provider": "itchio",
+      "title": "FREE Stylized Mushroom House — 3D Game Asset (GLB, FBX, OBJ, Blend)",
+      "type": "model",
+      "url": "https://motion3dfilm.itch.io/stylized-mushroom-house-free-3d-game-asset-glb-fbx-obj-blend",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0NzYxMzg5LmpwZw==/315x250%23c/XQdg%2Fw.jpg",
+      "downloadable": false,
+      "author": "GIZMO 3D",
+      "free": true
+    },
+    {
+      "id": "polyfork:de-pijp-tenement-house-f52238",
+      "provider": "polyfork",
+      "title": "De Pijp Tenement House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/de-pijp-tenement-house-f52238",
+      "thumbnailUrl": "https://polyfork.dev/files/de-pijp-tenement-house-f52238/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4076
+    },
+    {
+      "id": "itchio:geminivillain/cute-simple-house-3d",
+      "provider": "itchio",
+      "title": "Cute & Simple House 3D",
+      "type": "model",
+      "url": "https://geminivillain.itch.io/cute-simple-house-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI1NTMwNjkyLnBuZw==/315x250%23c/bfNV21.png",
+      "downloadable": false,
+      "author": "GeminiVillain",
+      "free": true
+    },
+    {
+      "id": "polyfork:jardine-house-hong-kong-045171",
+      "provider": "polyfork",
+      "title": "Jardine House, Hong Kong",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/jardine-house-hong-kong-045171",
+      "thumbnailUrl": "https://polyfork.dev/files/jardine-house-hong-kong-045171/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4164
+    },
+    {
+      "id": "cgtrader:building-house-two-story-villa-with-garage",
+      "provider": "cgtrader",
+      "title": "Building house two-story villa with garage",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/house/building-house-two-story-villa-with-garage",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/bbbiSAexFZx1c1VeFc3J1oZw/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/2.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "fbx",
+        "obj"
+      ]
     }
   ]
 }

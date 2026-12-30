@@ -12,7 +12,7 @@
       "dungeon and dragons"
     ]
   },
-  "updatedAt": "2026-12-29T13:00:27.818Z",
+  "updatedAt": "2026-12-30T12:12:47.767Z",
   "assets": [
     {
       "id": "blenderkit:bb93c779-bf60-439b-96d2-99167435443d",
@@ -415,7 +415,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 958
+      "polyCount": 1228
     },
     {
       "id": "threedassets:dungeon-room-builder-door-iron-3c2d55e9",

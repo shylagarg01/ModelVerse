@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-29T13:01:09.750Z",
+  "updatedAt": "2026-12-30T12:13:30.935Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -482,26 +482,6 @@
       "polyCount": 374
     },
     {
-      "id": "threedassets:wipe-day-survival-island-shoreline-rock-15780204",
-      "provider": "threedassets",
-      "title": "Shoreline Rock (Wipe Day Survival Island)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/wipe-day-survival-island-shoreline-rock-15780204",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27438/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 258
-    },
-    {
       "id": "opengameart:rock",
       "provider": "opengameart",
       "title": "Rock",
@@ -510,26 +490,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/screenshot003.jpg",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:wipe-day-survival-island-rock-8ac00412",
-      "provider": "threedassets",
-      "title": "Rock (Wipe Day Survival Island)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/wipe-day-survival-island-rock-8ac00412",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27479/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 66
     },
     {
       "id": "opengameart:desert-rock",
@@ -563,26 +523,6 @@
         "obj"
       ],
       "polyCount": 320
-    },
-    {
-      "id": "threedassets:amusement-arcade-and-seaside-pier-rock-and-sweet-stall-81d20bbb",
-      "provider": "threedassets",
-      "title": "Rock and sweet stall (Amusement Arcade and Seaside Pier)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/amusement-arcade-and-seaside-pier-rock-and-sweet-stall-81d20bbb",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/35419/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 3784
     },
     {
       "id": "polyfork:red-scoria-rock-35bb9c",
@@ -648,26 +588,6 @@
       "polyCount": 11866
     },
     {
-      "id": "threedassets:alpine-and-arctic-biomes-lichen-crusted-rock-94956233",
-      "provider": "threedassets",
-      "title": "Lichen-crusted rock (Snow, Ice and Mountain Nature)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/alpine-and-arctic-biomes-lichen-crusted-rock-94956233",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/20965/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 3248
-    },
-    {
       "id": "blenderkit:792f2c41-c506-46e9-ac2d-247c61f80379",
       "provider": "blenderkit",
       "title": "Beach Rock Formation Scan from Portugal",
@@ -724,26 +644,6 @@
       "polyCount": 702
     },
     {
-      "id": "threedassets:desert-canyons-and-oases-window-rock-0b2abe1d",
-      "provider": "threedassets",
-      "title": "Window rock (Desert Canyons and Oases)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/desert-canyons-and-oases-window-rock-0b2abe1d",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/20922/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 500
-    },
-    {
       "id": "polyfork:glow-lichen-basalt-rock-534a67",
       "provider": "polyfork",
       "title": "Glow-Lichen Basalt Rock",
@@ -765,6 +665,101 @@
         "obj"
       ],
       "polyCount": 659
+    },
+    {
+      "id": "sketchfab:8063692b097e48329a7f78069557f92c",
+      "provider": "sketchfab",
+      "title": "Inkwell from Bell Rock Lighthouse",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-8063692b097e48329a7f78069557f92c",
+      "thumbnailUrl": "https://media.sketchfab.com/models/8063692b097e48329a7f78069557f92c/thumbnails/2ba8b144e6d549e3a1116b6f55a98904/46a802ce521a4b93a8718223706f1c72.jpeg",
+      "downloadable": false,
+      "author": "Scottish Maritime Museum",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 37992
+    },
+    {
+      "id": "sketchfab:cbbe1e1ae71b4e44acc6bf1b5245f1bb",
+      "provider": "sketchfab",
+      "title": "Igneous rock: Basalt (A'a Lava Rock)",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-cbbe1e1ae71b4e44acc6bf1b5245f1bb",
+      "thumbnailUrl": "https://media.sketchfab.com/models/cbbe1e1ae71b4e44acc6bf1b5245f1bb/thumbnails/8d88b958c641495bac7de7c8b8654fb6/b24de0d8060b419b87725fabc7c2a695.jpeg",
+      "downloadable": false,
+      "author": "Digital Atlas of Ancient Life",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 363958
+    },
+    {
+      "id": "cgtrader:rock-boulder-10-rubble",
+      "provider": "cgtrader",
+      "title": "Rock Boulder 10 Rubble",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/landscape/rock-boulder-10-rubble",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/Pd1JzdhPwpp8aGAoSZNBvf9y/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/rock-boulder-10-rubble-3d-model-low-poly-max-obj-fbx.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "fbx",
+        "obj"
+      ]
+    },
+    {
+      "id": "itchio:sayah-hamza/realistic-rock-01",
+      "provider": "itchio",
+      "title": "Realistic Rock 01",
+      "type": "model",
+      "url": "https://sayah-hamza.itch.io/realistic-rock-01",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMyNzIzNjE2LnBuZw==/315x250%23c/Dwl%2FCj.png",
+      "downloadable": false,
+      "author": "sayah hamza",
+      "free": true
+    },
+    {
+      "id": "sketchfab:29d53ccb88dd4c058c44ea7d40a24ff4",
+      "provider": "sketchfab",
+      "title": "American Rock Salt Mine Pink Halite",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-29d53ccb88dd4c058c44ea7d40a24ff4",
+      "thumbnailUrl": "https://media.sketchfab.com/models/29d53ccb88dd4c058c44ea7d40a24ff4/thumbnails/a83a7d11a4874556a2bb318832984b94/bd84442a06da4637a26c829e80a6bf71.jpeg",
+      "downloadable": false,
+      "author": "Digital Atlas of Ancient Life",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 232450
     }
   ]
 }

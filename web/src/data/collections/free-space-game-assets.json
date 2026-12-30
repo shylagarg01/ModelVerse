@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-29T13:01:17.160Z",
+  "updatedAt": "2026-12-30T12:13:42.426Z",
   "assets": [
     {
       "id": "blenderkit:e7be3287-3f58-4d12-8111-84e69f60e858",
@@ -290,46 +290,6 @@
       "polyCount": 19
     },
     {
-      "id": "threedassets:interstellar-fleet-modular-starships-space-mine-4cafd369",
-      "provider": "threedassets",
-      "title": "Space mine (Modular Spaceships and Space Fleet)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-space-mine-4cafd369",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19217/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1136
-    },
-    {
-      "id": "threedassets:tabletop-game-components-score-track-2cba7038",
-      "provider": "threedassets",
-      "title": "Twenty space score track (Board Game Pieces, Dice and Tokens)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/tabletop-game-components-score-track-2cba7038",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/20890/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 252
-    },
-    {
       "id": "opengameart:5-space-ships",
       "provider": "opengameart",
       "title": "5 space ships",
@@ -338,26 +298,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/f01_0.png",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:university-lecture-hall-and-campus-accessible-space-ti-f06659f4",
-      "provider": "threedassets",
-      "title": "Accessible Space Marking Tile (University Lecture Hall and Campus)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/university-lecture-hall-and-campus-accessible-space-ti-f06659f4",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/34745/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 608
     },
     {
       "id": "opengameart:space-fighters",
@@ -379,26 +319,6 @@
       "downloadable": false,
       "author": "Quaternius",
       "free": true
-    },
-    {
-      "id": "threedassets:cinema-multiplex-and-foyer-wheelchair-space-tile-a6a67a60",
-      "provider": "threedassets",
-      "title": "Wheelchair Space Marking Tile (Cinema Multiplex and Foyer)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/cinema-multiplex-and-foyer-wheelchair-space-tile-a6a67a60",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/34657/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 544
     },
     {
       "id": "opengameart:space-ship-3d2d",
@@ -449,27 +369,6 @@
         "exr",
         "jpg"
       ]
-    },
-    {
-      "id": "threedassets:care-home-and-day-room-tilt-in-space-chair-01a6b3ce",
-      "provider": "threedassets",
-      "title": "Tilt In Space Chair (Care Home and Day Room)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/care-home-and-day-room-tilt-in-space-chair-01a6b3ce",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/35732/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 3052,
-      "animated": true
     },
     {
       "id": "opengameart:low-spec-airspace-fighter",
@@ -597,6 +496,102 @@
         "commercialUse": true,
         "attributionRequired": false
       },
+      "free": true
+    },
+    {
+      "id": "sketchfab:5f7176a2ae284d6b99fc970c9d265c04",
+      "provider": "sketchfab",
+      "title": "Orbiter Space Shuttle OV-103 Discovery",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-5f7176a2ae284d6b99fc970c9d265c04",
+      "thumbnailUrl": "https://media.sketchfab.com/models/5f7176a2ae284d6b99fc970c9d265c04/thumbnails/df091ab7da794d23bb5340ca74db8a50/67eae1f5830749cbbe4062bdbf7cdd25.jpeg",
+      "downloadable": false,
+      "author": "The Smithsonian Institution",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 150000
+    },
+    {
+      "id": "kenney:modular-space-kit",
+      "provider": "kenney",
+      "title": "Modular Space Kit",
+      "type": "model",
+      "url": "https://kenney.nl/assets/modular-space-kit",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1363.png",
+      "downloadable": true,
+      "author": "Kenney",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "sketchfab:601fbbed8c844d12af0515db6e25249b",
+      "provider": "sketchfab",
+      "title": "Space Stone",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-601fbbed8c844d12af0515db6e25249b",
+      "thumbnailUrl": "https://media.sketchfab.com/models/601fbbed8c844d12af0515db6e25249b/thumbnails/9611f44955da4ca194132bbf4ec95087/d0ae0f0a708a4478b09de6b6f668e016.jpeg",
+      "downloadable": false,
+      "author": "Northern Heritage Network",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 3810977
+    },
+    {
+      "id": "sketchfab:7e96eabb8b60400e9d9ca53a417297fc",
+      "provider": "sketchfab",
+      "title": "Space Shuttle orbiter — OV-103",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-7e96eabb8b60400e9d9ca53a417297fc",
+      "thumbnailUrl": "https://media.sketchfab.com/models/7e96eabb8b60400e9d9ca53a417297fc/thumbnails/23a6ea132f7e426a833f98533fe66ba9/c7d3dbfd0b654828bd9b1f1811415c2f.jpeg",
+      "downloadable": false,
+      "author": "mgg8",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 244452
+    },
+    {
+      "id": "opengameart:alien-space",
+      "provider": "opengameart",
+      "title": "Alien Space",
+      "type": "model",
+      "url": "https://opengameart.org/content/alien-space",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/alienspace.jpg",
+      "downloadable": true,
       "free": true
     }
   ]
