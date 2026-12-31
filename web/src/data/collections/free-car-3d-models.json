@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-29T13:00:23.750Z",
+  "updatedAt": "2026-12-31T12:40:44.780Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -575,30 +575,6 @@
       "animated": true
     },
     {
-      "id": "polyfork:cairo-metro-line-1-e362bf",
-      "provider": "polyfork",
-      "title": "Cairo Metro Line 1 Train Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/cairo-metro-line-1-e362bf",
-      "thumbnailUrl": "https://polyfork.dev/files/cairo-metro-line-1-e362bf/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3400,
-      "rigged": true
-    },
-    {
       "id": "sketchfab:6d678472e1b14d96ad9a214d03a25fb8",
       "provider": "sketchfab",
       "title": "Anadol A1 1966 - 1:24 Printable Classic Car",
@@ -667,6 +643,30 @@
         "obj"
       ],
       "polyCount": 4669,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:sydney-double-deck-suburban-bd930d",
+      "provider": "polyfork",
+      "title": "Sydney Double-Deck Suburban Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sydney-double-deck-suburban-bd930d",
+      "thumbnailUrl": "https://polyfork.dev/files/sydney-double-deck-suburban-bd930d/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4491,
       "rigged": true
     }
   ]

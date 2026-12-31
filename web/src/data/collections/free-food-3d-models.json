@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-30T12:12:53.182Z",
+  "updatedAt": "2026-12-31T12:40:54.946Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -405,30 +405,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "polyfork:bear-proof-food-locker-9144bb",
-      "provider": "polyfork",
-      "title": "Bear-Proof Food Locker",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/bear-proof-food-locker-9144bb",
-      "thumbnailUrl": "https://polyfork.dev/files/bear-proof-food-locker-9144bb/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 568,
-      "rigged": true
-    },
-    {
       "id": "opengameart:food-pack-0",
       "provider": "opengameart",
       "title": "Food Pack",
@@ -692,6 +668,29 @@
         "obj"
       ],
       "polyCount": 4255
+    },
+    {
+      "id": "polyfork:seoul-pojangmacha-food-tent-5fb8f1",
+      "provider": "polyfork",
+      "title": "Seoul Pojangmacha Food Tent",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/seoul-pojangmacha-food-tent-5fb8f1",
+      "thumbnailUrl": "https://polyfork.dev/files/seoul-pojangmacha-food-tent-5fb8f1/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1433
     }
   ]
 }

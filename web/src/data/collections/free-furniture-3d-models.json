@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-30T12:12:58.301Z",
+  "updatedAt": "2026-12-31T12:40:58.267Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -183,17 +183,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 2728
-    },
-    {
-      "id": "itchio:tmtenma/little-cozy-room",
-      "provider": "itchio",
-      "title": "Little Cozy Room — Cozy 3D Furniture & Decor + Matching Icons",
-      "type": "model",
-      "url": "https://tmtenma.itch.io/little-cozy-room",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwNDA2NDM5LnBuZw==/315x250%23c/GLM1Ip.png",
-      "downloadable": false,
-      "author": "TMTenma",
-      "free": true
     },
     {
       "id": "blenderkit:a9a7de3d-971c-4450-8aa2-0b2a273b617a",
@@ -621,6 +610,16 @@
         "fbx",
         "obj"
       ]
+    },
+    {
+      "id": "opengameart:wood-furniture",
+      "provider": "opengameart",
+      "title": "Wood furniture",
+      "type": "model",
+      "url": "https://opengameart.org/content/wood-furniture",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/wood%20furniture.jpg",
+      "downloadable": true,
+      "free": true
     }
   ]
 }

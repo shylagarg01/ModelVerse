@@ -12,7 +12,7 @@
       "dungeon and dragons"
     ]
   },
-  "updatedAt": "2026-12-30T12:12:47.767Z",
+  "updatedAt": "2026-12-31T12:40:50.797Z",
   "assets": [
     {
       "id": "blenderkit:bb93c779-bf60-439b-96d2-99167435443d",
@@ -391,7 +391,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2304,
+      "polyCount": 1578,
       "rigged": true
     },
     {

@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-30T12:13:03.084Z",
+  "updatedAt": "2026-12-31T12:41:03.434Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -343,77 +343,6 @@
       "free": true
     },
     {
-      "id": "polyfork:house-of-world-cultures-2c6f79",
-      "provider": "polyfork",
-      "title": "House of World Cultures, Berlin Tiergarten",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/house-of-world-cultures-2c6f79",
-      "thumbnailUrl": "https://polyfork.dev/files/house-of-world-cultures-2c6f79/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 5901
-    },
-    {
-      "id": "polyfork:floating-raft-house-d15cbf",
-      "provider": "polyfork",
-      "title": "Floating Raft House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/floating-raft-house-d15cbf",
-      "thumbnailUrl": "https://polyfork.dev/files/floating-raft-house-d15cbf/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3664,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:kyoto-low-fronted-machiya-0061f6",
-      "provider": "polyfork",
-      "title": "Kyoto Low-Fronted Machiya House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/kyoto-low-fronted-machiya-0061f6",
-      "thumbnailUrl": "https://polyfork.dev/files/kyoto-low-fronted-machiya-0061f6/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4345,
-      "rigged": true
-    },
-    {
       "id": "polyfork:stilt-house-a4d4b6",
       "provider": "polyfork",
       "title": "Stilt House",
@@ -657,6 +586,77 @@
         "fbx",
         "obj"
       ]
+    },
+    {
+      "id": "polyfork:insula-apartment-house-of-adf4bf",
+      "provider": "polyfork",
+      "title": "Insula Apartment House of Ancient Rome",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/insula-apartment-house-of-adf4bf",
+      "thumbnailUrl": "https://polyfork.dev/files/insula-apartment-house-of-adf4bf/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3801
+    },
+    {
+      "id": "polyfork:seoul-urban-hanok-house-f0be09",
+      "provider": "polyfork",
+      "title": "Seoul Urban Hanok House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/seoul-urban-hanok-house-f0be09",
+      "thumbnailUrl": "https://polyfork.dev/files/seoul-urban-hanok-house-f0be09/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4290,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:jordaan-narrow-shop-house-32b341",
+      "provider": "polyfork",
+      "title": "Jordaan Narrow Shop House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/jordaan-narrow-shop-house-32b341",
+      "thumbnailUrl": "https://polyfork.dev/files/jordaan-narrow-shop-house-32b341/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3143,
+      "rigged": true
     }
   ]
 }

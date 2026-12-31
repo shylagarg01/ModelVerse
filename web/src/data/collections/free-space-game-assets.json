@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-30T12:13:42.426Z",
+  "updatedAt": "2026-12-31T12:41:37.484Z",
   "assets": [
     {
       "id": "blenderkit:e7be3287-3f58-4d12-8111-84e69f60e858",
@@ -522,23 +522,6 @@
       "polyCount": 150000
     },
     {
-      "id": "kenney:modular-space-kit",
-      "provider": "kenney",
-      "title": "Modular Space Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/modular-space-kit",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1363.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "sketchfab:601fbbed8c844d12af0515db6e25249b",
       "provider": "sketchfab",
       "title": "Space Stone",
@@ -593,6 +576,29 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/alienspace.jpg",
       "downloadable": true,
       "free": true
+    },
+    {
+      "id": "sketchfab:1a394494f2274d1ca6903c9ea75170ae",
+      "provider": "sketchfab",
+      "title": "Space Cast One",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1a394494f2274d1ca6903c9ea75170ae",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1a394494f2274d1ca6903c9ea75170ae/thumbnails/81d4c51d62bb4ff3a4de5d4b88f9b3fb/640x360.jpeg",
+      "downloadable": false,
+      "author": "The Cable Center",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 6667
     }
   ]
 }
