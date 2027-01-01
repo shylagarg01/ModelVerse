@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-31T12:41:27.444Z",
+  "updatedAt": "2027-01-01T13:08:51.778Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -33,29 +33,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 69806
-    },
-    {
-      "id": "polyfork:wheat-plant-7f29a1",
-      "provider": "polyfork",
-      "title": "Wheat Plant",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/wheat-plant-7f29a1",
-      "thumbnailUrl": "https://polyfork.dev/files/wheat-plant-7f29a1/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 615
     },
     {
       "id": "blenderkit:65ea3e91-b091-4f2c-97a4-d118c594a537",
@@ -463,26 +440,6 @@
       "polyCount": 520
     },
     {
-      "id": "threedassets:alien-biosphere-brush-head-fb434803",
-      "provider": "threedassets",
-      "title": "Brush head plant (Alien Planet Plants and Terrain)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/alien-biosphere-brush-head-fb434803",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/22710/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1060
-    },
-    {
       "id": "polyfork:ti-plant-a7ad06",
       "provider": "polyfork",
       "title": "Ti Plant",
@@ -620,26 +577,6 @@
       ]
     },
     {
-      "id": "threedassets:pixel-modern-apartments-standing-plant-9d90c444",
-      "provider": "threedassets",
-      "title": "Standing Plant (Pixel Modern Apartments)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/pixel-modern-apartments-standing-plant-9d90c444",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/29825/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 264
-    },
-    {
       "id": "opengameart:free-plant-pack",
       "provider": "opengameart",
       "title": "free plant pack",
@@ -648,46 +585,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/plants_preview_1.png",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "threedassets:alien-biosphere-prism-leaves-e749aa2b",
-      "provider": "threedassets",
-      "title": "Prism leaf plant (Alien Planet Plants and Terrain)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/alien-biosphere-prism-leaves-e749aa2b",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/22706/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1060
-    },
-    {
-      "id": "threedassets:cozy-home-interiors-bath-plant-6fc45c9e",
-      "provider": "threedassets",
-      "title": "Bath Plant (Cozy Home Interiors)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/cozy-home-interiors-bath-plant-6fc45c9e",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/17198/v1/thumb.webp",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 304
     },
     {
       "id": "itchio:liefz-lily/3d-plant-low-poly-asset",
@@ -733,6 +630,121 @@
         "obj"
       ],
       "polyCount": 999
+    },
+    {
+      "id": "polyfork:sensitive-plant-8bd9f4",
+      "provider": "polyfork",
+      "title": "Sensitive Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sensitive-plant-8bd9f4",
+      "thumbnailUrl": "https://polyfork.dev/files/sensitive-plant-8bd9f4/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 982
+    },
+    {
+      "id": "polyfork:air-plant-1d5814",
+      "provider": "polyfork",
+      "title": "Air Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/air-plant-1d5814",
+      "thumbnailUrl": "https://polyfork.dev/files/air-plant-1d5814/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 963
+    },
+    {
+      "id": "polyfork:polka-dot-plant-e4f158",
+      "provider": "polyfork",
+      "title": "Polka Dot Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/polka-dot-plant-e4f158",
+      "thumbnailUrl": "https://polyfork.dev/files/polka-dot-plant-e4f158/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1000
+    },
+    {
+      "id": "sketchfab:0c16db638e0a45f2b4cbcb87fe455e6a",
+      "provider": "sketchfab",
+      "title": "A twin capital with decoration of plant motifs",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-0c16db638e0a45f2b4cbcb87fe455e6a",
+      "thumbnailUrl": "https://media.sketchfab.com/models/0c16db638e0a45f2b4cbcb87fe455e6a/thumbnails/634e64f97de7451c9cb618023b567c5d/00784916adac49ea8f8aea6b8f616acb.jpeg",
+      "downloadable": false,
+      "author": "Virtual Museums of Małopolska",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 268992
+    },
+    {
+      "id": "sketchfab:5ddbfff038924d6480bef72795fa18fe",
+      "provider": "sketchfab",
+      "title": "CC0 チャノキ 茶🍵 Tea Plant, Camellia sinensis",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-5ddbfff038924d6480bef72795fa18fe",
+      "thumbnailUrl": "https://media.sketchfab.com/models/5ddbfff038924d6480bef72795fa18fe/thumbnails/626327efad234b2f9fa3698248bdf63c/dc6b601efeae4bd793c1e507b777a761.jpeg",
+      "downloadable": false,
+      "author": "ffish.asia / floraZia.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 1550790
     }
   ]
 }

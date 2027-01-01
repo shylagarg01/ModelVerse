@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-31T12:41:03.434Z",
+  "updatedAt": "2027-01-01T13:08:33.781Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -343,168 +343,6 @@
       "free": true
     },
     {
-      "id": "polyfork:stilt-house-a4d4b6",
-      "provider": "polyfork",
-      "title": "Stilt House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/stilt-house-a4d4b6",
-      "thumbnailUrl": "https://polyfork.dev/files/stilt-house-a4d4b6/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3284,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:two-storey-merchant-house-90c7cb",
-      "provider": "polyfork",
-      "title": "Two-Storey Merchant House with Shops",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/two-storey-merchant-house-90c7cb",
-      "thumbnailUrl": "https://polyfork.dev/files/two-storey-merchant-house-90c7cb/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4037
-    },
-    {
-      "id": "polyfork:berlin-new-build-apartment-1e19e9",
-      "provider": "polyfork",
-      "title": "Berlin New-Build Apartment House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9",
-      "thumbnailUrl": "https://polyfork.dev/files/berlin-new-build-apartment-1e19e9/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4367
-    },
-    {
-      "id": "polyfork:san-francisco-sunset-district-8d2199",
-      "provider": "polyfork",
-      "title": "San Francisco Sunset District Stucco Row House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/san-francisco-sunset-district-8d2199",
-      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-sunset-district-8d2199/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3426,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:san-francisco-queen-anne-4a67ea",
-      "provider": "polyfork",
-      "title": "San Francisco Queen Anne Painted Lady House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/san-francisco-queen-anne-4a67ea",
-      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-queen-anne-4a67ea/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ]
-    },
-    {
-      "id": "polyfork:san-francisco-italianate-bay-373ce0",
-      "provider": "polyfork",
-      "title": "San Francisco Italianate Bay-Window Row House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/san-francisco-italianate-bay-373ce0",
-      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-italianate-bay-373ce0/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3676
-    },
-    {
-      "id": "polyfork:hong-kong-new-territories-007e72",
-      "provider": "polyfork",
-      "title": "Hong Kong New Territories Village House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/hong-kong-new-territories-007e72",
-      "thumbnailUrl": "https://polyfork.dev/files/hong-kong-new-territories-007e72/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3985
-    },
-    {
       "id": "itchio:motion3dfilm/stylized-mushroom-house-free-3d-game-asset-glb-fbx-obj-blend",
       "provider": "itchio",
       "title": "FREE Stylized Mushroom House — 3D Game Asset (GLB, FBX, OBJ, Blend)",
@@ -516,29 +354,6 @@
       "free": true
     },
     {
-      "id": "polyfork:de-pijp-tenement-house-f52238",
-      "provider": "polyfork",
-      "title": "De Pijp Tenement House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/de-pijp-tenement-house-f52238",
-      "thumbnailUrl": "https://polyfork.dev/files/de-pijp-tenement-house-f52238/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4076
-    },
-    {
       "id": "itchio:geminivillain/cute-simple-house-3d",
       "provider": "itchio",
       "title": "Cute & Simple House 3D",
@@ -548,29 +363,6 @@
       "downloadable": false,
       "author": "GeminiVillain",
       "free": true
-    },
-    {
-      "id": "polyfork:jardine-house-hong-kong-045171",
-      "provider": "polyfork",
-      "title": "Jardine House, Hong Kong",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/jardine-house-hong-kong-045171",
-      "thumbnailUrl": "https://polyfork.dev/files/jardine-house-hong-kong-045171/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4164
     },
     {
       "id": "cgtrader:building-house-two-story-villa-with-garage",
@@ -657,6 +449,202 @@
       ],
       "polyCount": 3143,
       "rigged": true
+    },
+    {
+      "id": "polyfork:ochre-palazzo-corner-house-20aa51",
+      "provider": "polyfork",
+      "title": "Ochre Palazzo Corner House, Rome",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/ochre-palazzo-corner-house-20aa51",
+      "thumbnailUrl": "https://polyfork.dev/files/ochre-palazzo-corner-house-20aa51/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4463
+    },
+    {
+      "id": "polyfork:ochre-palazzo-house-rome-59f45f",
+      "provider": "polyfork",
+      "title": "Ochre Palazzo House, Rome",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/ochre-palazzo-house-rome-59f45f",
+      "thumbnailUrl": "https://polyfork.dev/files/ochre-palazzo-house-rome-59f45f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3371
+    },
+    {
+      "id": "polyfork:sydney-opera-house-06bb1e",
+      "provider": "polyfork",
+      "title": "Sydney Opera House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sydney-opera-house-06bb1e",
+      "thumbnailUrl": "https://polyfork.dev/files/sydney-opera-house-06bb1e/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4294
+    },
+    {
+      "id": "polyfork:amsterdam-canal-house-13522b",
+      "provider": "polyfork",
+      "title": "Amsterdam Canal House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/amsterdam-canal-house-13522b",
+      "thumbnailUrl": "https://polyfork.dev/files/amsterdam-canal-house-13522b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4204
+    },
+    {
+      "id": "polyfork:dubai-al-fahidi-wind-cd5b3f",
+      "provider": "polyfork",
+      "title": "Dubai Al Fahidi Wind-Tower House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/dubai-al-fahidi-wind-cd5b3f",
+      "thumbnailUrl": "https://polyfork.dev/files/dubai-al-fahidi-wind-cd5b3f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3930
+    },
+    {
+      "id": "polyfork:singapore-landed-terrace-house-9112bf",
+      "provider": "polyfork",
+      "title": "Singapore Landed Terrace House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/singapore-landed-terrace-house-9112bf",
+      "thumbnailUrl": "https://polyfork.dev/files/singapore-landed-terrace-house-9112bf/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2215,
+      "rigged": true
+    },
+    {
+      "id": "itchio:duskrot/basic-house-3d",
+      "provider": "itchio",
+      "title": "basic house 3D",
+      "type": "model",
+      "url": "https://duskrot.itch.io/basic-house-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4MzY2Njg1LnBuZw==/315x250%23c/Db7qef.png",
+      "downloadable": false,
+      "author": "Duskrot",
+      "free": true
+    },
+    {
+      "id": "polyfork:trastevere-house-with-trattoria-1234b9",
+      "provider": "polyfork",
+      "title": "Trastevere House with Trattoria, Rome",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9",
+      "thumbnailUrl": "https://polyfork.dev/files/trastevere-house-with-trattoria-1234b9/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4280
+    },
+    {
+      "id": "blenderkit:fc4211f5-be5c-4b55-b4b2-3762fd3f97f0",
+      "provider": "blenderkit",
+      "title": "Medieval house",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/fc4211f5-be5c-4b55-b4b2-3762fd3f97f0/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a5ec89c2888e446fb3acbec318eb3811/files/thumbnail_5f754927-6fd0-4967-a6ab-7aaa1cf12e9f.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nana Nurzhau",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 16658
     }
   ]
 }
