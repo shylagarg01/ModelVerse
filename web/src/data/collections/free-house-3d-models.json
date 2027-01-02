@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2027-01-01T13:08:33.781Z",
+  "updatedAt": "2027-01-02T11:43:59.640Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -540,7 +540,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4204
+      "polyCount": 4208
     },
     {
       "id": "polyfork:dubai-al-fahidi-wind-cd5b3f",
